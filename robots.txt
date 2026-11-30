@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drizle.online/sitemap.xml
