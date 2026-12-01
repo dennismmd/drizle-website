@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://drizle.online/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://drizle.online/</loc></url>
+  <url><loc>https://drizle.online/about.html</loc></url>
+  <url><loc>https://drizle.online/tours.html</loc></url>
+  <url><loc>https://drizle.online/events.html</loc></url>
+  <url><loc>https://drizle.online/journal.html</loc></url>
+  <url><loc>https://drizle.online/partnerships.html</loc></url>
+  <url><loc>https://drizle.online/become-a-partner.html</loc></url>
+  <url><loc>https://drizle.online/our-partners.html</loc></url>
+  <url><loc>https://drizle.online/supplier-registration.html</loc></url>
+  <url><loc>https://drizle.online/advertise.html</loc></url>
+  <url><loc>https://drizle.online/corporate-partnerships.html</loc></url>
+  <url><loc>https://drizle.online/partnership-enquiry.html</loc></url>
+  <url><loc>https://drizle.online/editorial-policy.html</loc></url>
+  <url><loc>https://drizle.online/privacy.html</loc></url>
+  <url><loc>https://drizle.online/terms.html</loc></url>
 </urlset>
