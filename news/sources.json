@@ -1,7 +1,12 @@
 [
   {
-    "publisher": "EXAMPLE - verify publisher and feed permissions first",
-    "feed_url": "https://example.com/rss.xml",
-    "enabled": false
+    "publisher": "Skift",
+    "feed_url": "https://skift.com/feed/",
+    "enabled": true
+  },
+  {
+    "publisher": "Kenyapedia Travel and Tourism",
+    "feed_url": "https://www.kenyapedia.co.ke/rss/category/travel-and-tourism",
+    "enabled": true
   }
 ]
