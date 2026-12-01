@@ -1,0 +1,7 @@
+[
+  {
+    "publisher": "EXAMPLE - verify publisher and feed permissions first",
+    "feed_url": "https://example.com/rss.xml",
+    "enabled": false
+  }
+]
