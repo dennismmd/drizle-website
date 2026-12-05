@@ -10,7 +10,6 @@
     summary.textContent = form.getAttribute('data-accordion-title') || formTitles[form.getAttribute('name')] || (form.querySelector('h2,h3') ? form.querySelector('h2,h3').textContent.trim() : 'Open the form');
     form.parentNode.insertBefore(details, form);
     details.appendChild(summary);
-    details.appendChild(form);
   });
 
   // Keep only one enquiry panel open at a time within each accordion group.
@@ -25,6 +24,7 @@
     });
   });
 
+  // Send all website enquiries through Web3Forms instead of Netlify Forms.
   document.querySelectorAll('form[data-netlify="true"]').forEach(function (form) {
     form.addEventListener('submit', async function (event) {
       event.preventDefault();
@@ -33,13 +33,19 @@
       if (submit) { submit.disabled = true; submit.textContent = 'Sending…'; }
       try {
         var data = new FormData(form);
-        if (!data.has('form-name')) data.append('form-name', form.getAttribute('name') || 'website-enquiry');
-        var body = new URLSearchParams();
-        data.forEach(function (value, key) { body.append(key, value); });
-        var response = await fetch(form.getAttribute('action') || window.location.pathname, {
-          method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString()
+        data.append('access_key', '553361bc-e331-4b75-a5b6-68475315f0c9');
+        data.append('subject', 'New DRIZLE Travels website enquiry');
+        data.append('from_name', 'DRIZLE Travels Website');
+        var payload = {};
+        data.forEach(function (value, key) { payload[key] = value; });
+        var response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
         });
-        if (!response.ok) throw new Error('Submission was not accepted');
+        var result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message || 'Submission was not accepted');
+
         var panel = form.closest('details.form-accordion');
         var success = document.createElement('div');
         success.className = 'form-success';
