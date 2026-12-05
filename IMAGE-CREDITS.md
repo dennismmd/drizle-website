@@ -55,3 +55,5 @@ These images are linked from Wikimedia Commons using its Special:FilePath delive
 - **Register as a supplier — safari vehicles in Maasai Mara National Reserve** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Safari_vehicles_in_Maasai_Mara_National_Reserve,_Kenya.jpg). Check the file page for current reuse terms.
 - **Advertise with Drizle — Southern Palms coastal resort pool** — [Source file](https://commons.wikimedia.org/wiki/File:Southern_Palms_-_Pool_1.jpg). Check the file page for current reuse terms.
 - **Travel with us — Mount Kenya hike** — [Source file](https://commons.wikimedia.org/wiki/File:Mount_Kenya_hike.jpg). Check the file page for current reuse terms.
+
+- **Coastal destinations — dhow in full sail** — Tracy Anne Brooks. [Source file](https://commons.wikimedia.org/wiki/File:Full_sail.jpg) · Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
