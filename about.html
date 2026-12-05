@@ -25,10 +25,14 @@
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dennis Mukundi","jobTitle":"Founder of DRIZLE Travels","affiliation":{"@type":"CollegeOrUniversity","name":"Moi University"},"description":"Tourism and travel operations student and founder of DRIZLE Travels, a Kenyan tourism discovery and destination-promotion initiative.","url":"https://drizle.online/about.html"}</script>
 <style>
-.founder-story{max-width:100%;margin-top:1.5rem}
+.founder-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,270px);gap:1.25rem;align-items:center;margin-top:1.5rem}
+.founder-story{max-width:100%;margin-top:0}
 .founder-story h2{max-width:850px}
 .founder-story p{max-width:900px;line-height:1.75}
 .founder-details .page-card{height:100%}
+.founder-portrait{display:flex;justify-content:center;align-items:center;min-width:0;background:transparent;border:0;box-shadow:none;padding:0}
+.founder-portrait img{display:block;width:min(100%,270px);height:auto;object-fit:contain;background:transparent;border:0;border-radius:0;box-shadow:none}
+@media(max-width:760px){.founder-layout{grid-template-columns:1fr;gap:.4rem}.founder-portrait{grid-row:1;justify-content:flex-end;margin:0 .5rem -.4rem 0}.founder-portrait img{width:min(42vw,190px)}}
 @media(max-width:700px){.founder-story{padding:1.2rem}.founder-story p{font-size:.98rem}}
 </style>
 </head>
@@ -51,6 +55,8 @@
 <article class="page-card"><h2>Our approach</h2><p>We bring destination storytelling, travel information, events and tourism partnerships together in one accessible platform.</p></article>
 <article class="page-card"><h2>Our commitment</h2><p>We aim to communicate clearly, credit original sources, respect local communities and work transparently with tourism suppliers.</p></article>
 </div>
+<div class="founder-layout">
+<div class="founder-copy">
 <section class="page-hero founder-story" aria-labelledby="founder-heading">
 <p class="eyebrow">The person behind the platform</p>
 <h2 id="founder-heading">A vision shaped by curiosity and a love of travel.</h2>
@@ -62,6 +68,9 @@
 <article class="page-card"><h2>Education</h2><p>Bachelor of Travel and Tours and Operational Management at Moi University — currently studying.</p></article>
 <article class="page-card"><h2>Languages</h2><p>English, Swahili and German.</p></article>
 <article class="page-card"><h2>Areas of interest</h2><p>Destination marketing, tourism and travel operations, event coordination, front-office support and hospitality.</p></article>
+</div>
+</div>
+<aside class="founder-portrait" aria-label="Founder portrait illustration"><img src="images/drizle-founder-cutout.webp" alt="Graphite pencil illustration of Dennis Mukundi seated at his office desk with his Dell laptop and Lenovo monitor" width="420" height="384" loading="lazy" decoding="async"></aside>
 </div>
 <section class="page-card" aria-labelledby="attachment-heading" style="margin-top:1.5rem">
 <h2 id="attachment-heading">Open to attachment and internship opportunities</h2>
