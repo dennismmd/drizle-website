@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Publish attributed tourism-news links from configured RSS/Atom feeds.
+"""Publish Kenya-focused, attributed tourism headlines from RSS/Atom sources.
 
-This workflow does not call a paid AI API and does not copy article bodies.
-It stores the headline, publisher, publication date and original source URL.
+Only headline, publisher, date and source link are stored. Article bodies are not copied.
+The rolling six-month window keeps useful recent context without filling the Journal
+with unrelated international travel headlines.
 """
 import datetime
 import email.utils
@@ -18,13 +19,14 @@ ROOT = Path(__file__).resolve().parents[1]
 NEWS = ROOT / "news"
 SOURCES = json.loads((NEWS / "sources.json").read_text(encoding="utf-8"))
 OUT = NEWS / "articles.json"
-MAX_PER_SOURCE = 5
+MAX_PER_SOURCE = 12
 MAX_TOTAL = 150
+LOOKBACK_DAYS = 180
 
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\s+", " ", html.unescape(value)).strip()
+    return re.sub(r"\\s+", " ", html.unescape(value)).strip()
 
 
 def text_of(node, names):
@@ -41,22 +43,22 @@ def safe_source_url(value):
     return value if parsed.scheme == "https" and parsed.netloc else ""
 
 
-def normalise_date(value):
+def parse_date(value):
     if not value:
-        return datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        return None
     try:
         parsed = email.utils.parsedate_to_datetime(value)
         if parsed.tzinfo is None:
             parsed = parsed.replace(tzinfo=datetime.timezone.utc)
-        return parsed.astimezone(datetime.timezone.utc).date().isoformat()
+        return parsed.astimezone(datetime.timezone.utc).date()
     except (TypeError, ValueError, OverflowError):
         try:
             parsed = datetime.datetime.fromisoformat(value.replace("Z", "+00:00"))
             if parsed.tzinfo is None:
                 parsed = parsed.replace(tzinfo=datetime.timezone.utc)
-            return parsed.astimezone(datetime.timezone.utc).date().isoformat()
+            return parsed.astimezone(datetime.timezone.utc).date()
         except (TypeError, ValueError, OverflowError):
-            return datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+            return None
 
 
 def parse_feed(raw):
@@ -68,6 +70,7 @@ def parse_feed(raw):
                 "title": text_of(item, ["title"]),
                 "link": text_of(item, ["link"]),
                 "date": text_of(item, ["pubDate", "{http://purl.org/dc/elements/1.1/}date"]),
+                "description": text_of(item, ["description", "{http://purl.org/rss/1.0/modules/content/}encoded"]),
             }
         return
 
@@ -82,16 +85,31 @@ def parse_feed(raw):
             "title": text_of(item, [atom + "title"]),
             "link": link,
             "date": text_of(item, [atom + "published", atom + "updated"]),
+            "description": text_of(item, [atom + "summary", atom + "content"]),
         }
 
 
 def main():
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    cutoff = today - datetime.timedelta(days=LOOKBACK_DAYS)
     existing = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
     if not isinstance(existing, list):
         existing = []
-    known = {item.get("source_url") for item in existing if isinstance(item, dict)}
-    added = []
 
+    retained = []
+    known = set()
+    for item in existing:
+        if not isinstance(item, dict):
+            continue
+        date = parse_date(item.get("date", ""))
+        link = safe_source_url(item.get("source_url", ""))
+        if date and cutoff <= date <= today and link and link not in known:
+            item["date"] = date.isoformat()
+            item["source_url"] = link
+            retained.append(item)
+            known.add(link)
+
+    added = []
     for source in SOURCES:
         if not source.get("enabled", False):
             continue
@@ -103,7 +121,7 @@ def main():
         try:
             request = urllib.request.Request(
                 feed_url,
-                headers={"User-Agent": "DRIZLE-JournalBot/1.0 (+https://drizle.online)"}
+                headers={"User-Agent": "DRIZLE-JournalBot/2.0 (+https://drizle.online)"}
             )
             with urllib.request.urlopen(request, timeout=30) as response:
                 entries = list(parse_feed(response.read()))
@@ -112,31 +130,36 @@ def main():
             continue
 
         count = 0
+        keywords = [str(word).lower() for word in source.get("keywords_any", [])]
         for entry in entries:
             if count >= MAX_PER_SOURCE:
                 break
             title = clean(entry.get("title", ""))
             link = safe_source_url(entry.get("link", ""))
-            if not title or not link or link in known:
+            date = parse_date(entry.get("date", ""))
+            description = clean(entry.get("description", ""))
+            haystack = (title + " " + description).lower()
+            if not title or not link or not date or date < cutoff or date > today:
                 continue
+            if link in known:
+                continue
+            if keywords and not any(word in haystack for word in keywords):
+                continue
+
             added.append({
                 "title": title,
                 "source": publisher or "Original publisher",
                 "source_url": link,
-                "date": normalise_date(entry.get("date", "")),
-                "summary": "Open the original publisher’s report for the complete story and context.",
+                "date": date.isoformat(),
+                "summary": "Open the original publisher’s report for the full story and context.",
                 "path": ""
             })
             known.add(link)
             count += 1
 
-    if added:
-        combined = (added + existing)[:MAX_TOTAL]
-        OUT.write_text(
-            json.dumps(combined, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8"
-        )
-    print("Published", len(added), "new DRIZLE Journal source links.")
+    combined = sorted(added + retained, key=lambda item: item.get("date", ""), reverse=True)[:MAX_TOTAL]
+    OUT.write_text(json.dumps(combined, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Published", len(added), "new Kenya-focused DRIZLE Journal links; retained", len(retained), "recent links.")
 
 
 if __name__ == "__main__":
