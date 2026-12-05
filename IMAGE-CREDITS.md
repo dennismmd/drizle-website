@@ -27,3 +27,16 @@ All new external photographs below were found on Unsplash and their individual p
 - Unsplash licence: https://unsplash.com/license
 - Unsplash explains that images can be used for commercial and non-commercial projects without attribution. Some depicted people, brands, artwork or private property may still carry separate rights; the chosen hero images are used as destination/editorial-style travel imagery and are not presented as endorsements or as Drizle-owned photographs.
 - Photographer credits and original-photo links are retained here for traceability. If a photographer or rights-holder raises a concern, replace the affected image promptly.
+
+
+## Additional homepage photographs — Wikimedia Commons
+
+The following photographs are used by direct Wikimedia Commons image URLs. Each image remains credited to its original author and linked to its source page. The photographs are used under their stated Creative Commons licences; image cropping/resizing for display may be applied by the browser.
+
+- **Wildlife & Safari — male lion resting in the Maasai Mara** — Svein Magne Tunli (Smtunli). [Source file](https://commons.wikimedia.org/wiki/File:Male_lion_resting_Maasai_Mara_Kenya.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Wildlife & Safari — elephants in Amboseli** — Action4ifaw. [Source file](https://commons.wikimedia.org/wiki/File:Elephants_in_Amboseli_Kenya.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Nature & Adventure — Great Rift Valley view from Kiambu County** — Renvoy. [Source file](https://commons.wikimedia.org/wiki/File:Great_Rift_Valley_in_Kenya_by_Renvoy_(1).jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Culture & Heritage — Maasai dance and traditional outfit, Turkana Cultural Festival** — Marta Panco. [Source file](https://commons.wikimedia.org/wiki/File:Massai_dance_and_traditional_outfit.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Events & Experiences — Hot Air Balloon Safari in the Maasai Mara** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Events & Experiences — flamingoes in Lake Nakuru National Park** — BIT1982. [Source file](https://commons.wikimedia.org/wiki/File:Flamingoes_in_Lake_Nakuru_National_Park.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Events & Experiences — elephants beneath Mount Kilimanjaro, Amboseli** — Ninaras. [Source file](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
