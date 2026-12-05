@@ -40,3 +40,18 @@ The following photographs are used by direct Wikimedia Commons image URLs. Each 
 - **Events & Experiences — Hot Air Balloon Safari in the Maasai Mara** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Events & Experiences — flamingoes in Lake Nakuru National Park** — BIT1982. [Source file](https://commons.wikimedia.org/wiki/File:Flamingoes_in_Lake_Nakuru_National_Park.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Events & Experiences — elephants beneath Mount Kilimanjaro, Amboseli** — Ninaras. [Source file](https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+
+## Latest photography replacements — Wikimedia Commons
+
+These images are linked from Wikimedia Commons using its Special:FilePath delivery endpoint. Please retain the source links and licence details when reusing them.
+
+- **Wildlife — rhinoceros in Nairobi National Park** — Cactus0625. [Source file](https://commons.wikimedia.org/wiki/File:Rhinoc%C3%A9ros,_Nairobi_National_Park,_Kenya.jpg) · Creative Commons Attribution-ShareAlike 4.0.
+- **Wildlife — migrating zebras in Maasai Mara** — see the [source file and licence details](https://commons.wikimedia.org/wiki/File:Migration_of_zebras_in_Maasai_Mara.jpg).
+- **Nature — Mount Kenya panorama above the tree line** — L. Shyamal. [Source file](https://commons.wikimedia.org/wiki/File:Mount_Kenya_pano.jpg) · Creative Commons Attribution-ShareAlike 4.0.
+- **Nature — montane forest at Mount Kenya** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Montane_forest_with_understory,_Mount_Kenya.jpg) · Creative Commons Attribution-ShareAlike 4.0.
+- **Culture — Maasai men performing a traditional jumping ritual** — Lali.dee. [Source file](https://commons.wikimedia.org/wiki/File:Masai_tribe_men,_during_traditional_jumping_ritual,_Kenya.jpg) · Creative Commons Attribution-ShareAlike 4.0.
+- **Become a partner — Fairmont Mount Kenya Safari Club Resort** — [Source file](https://commons.wikimedia.org/wiki/File:Fairmont_Mount_Kenya_Safari_Club_Resort.jpg). Check the file page for current reuse terms.
+- **Register as a supplier — safari vehicles in Maasai Mara National Reserve** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Safari_vehicles_in_Maasai_Mara_National_Reserve,_Kenya.jpg). Check the file page for current reuse terms.
+- **Advertise with Drizle — Southern Palms coastal resort pool** — [Source file](https://commons.wikimedia.org/wiki/File:Southern_Palms_-_Pool_1.jpg). Check the file page for current reuse terms.
+- **Travel with us — Mount Kenya hike** — [Source file](https://commons.wikimedia.org/wiki/File:Mount_Kenya_hike.jpg). Check the file page for current reuse terms.
