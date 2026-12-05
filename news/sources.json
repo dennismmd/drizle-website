@@ -1,12 +1,92 @@
 [
   {
-    "publisher": "Skift",
-    "feed_url": "https://skift.com/feed/",
-    "enabled": true
+    "publisher": "Kenya News Agency",
+    "feed_url": "https://www.kenyanews.go.ke/feed/",
+    "enabled": true,
+    "keywords_any": [
+      "tourism",
+      "tourist",
+      "travel",
+      "safari",
+      "wildlife",
+      "conservation",
+      "hotel",
+      "hospitality",
+      "destination",
+      "mice",
+      "cruise",
+      "heritage",
+      "national park",
+      "reserve",
+      "domestic air",
+      "airport",
+      "aviation",
+      "beach",
+      "coast",
+      "airline",
+      "cultural",
+      "festival",
+      "visitor arrivals",
+      "magical kenya",
+      "tourism sector",
+      "bed nights"
+    ]
   },
   {
-    "publisher": "Kenyapedia Travel and Tourism",
+    "publisher": "The Standard — Kenya",
+    "feed_url": "https://www.standardmedia.co.ke/rss/kenya.php",
+    "enabled": true,
+    "keywords_any": [
+      "tourism",
+      "tourist",
+      "travel",
+      "safari",
+      "wildlife",
+      "conservation",
+      "hotel",
+      "hospitality",
+      "destination",
+      "mice",
+      "cruise",
+      "heritage",
+      "national park",
+      "reserve",
+      "airport",
+      "aviation",
+      "beach",
+      "coast",
+      "airline",
+      "cultural",
+      "festival",
+      "magical kenya"
+    ]
+  },
+  {
+    "publisher": "The Standard — Business",
+    "feed_url": "https://www.standardmedia.co.ke/rss/business.php",
+    "enabled": true,
+    "keywords_any": [
+      "tourism",
+      "tourist",
+      "travel",
+      "safari",
+      "wildlife",
+      "hotel",
+      "hospitality",
+      "destination",
+      "mice",
+      "cruise",
+      "airport",
+      "aviation",
+      "airline",
+      "magical kenya",
+      "visitor arrivals"
+    ]
+  },
+  {
+    "publisher": "Kenyapedia — Travel & Tourism",
     "feed_url": "https://www.kenyapedia.co.ke/rss/category/travel-and-tourism",
-    "enabled": true
+    "enabled": true,
+    "keywords_any": []
   }
 ]
