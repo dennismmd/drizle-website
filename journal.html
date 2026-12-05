@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Read tourism news summaries, destination stories and travel updates from DRIZLE."><meta name="theme-color" content="#0c2e35"><title>Journal | DRIZLE Travels</title><link rel="canonical" href="https://drizle.online/journal.html"><link rel="stylesheet" href="site.css"></head><body><header class="site-head"><div class="inner"><a class="site-brand" href="index.html">DRIZLE <span style="font-weight:400">TRAVELS</span></a><button class="menu-toggle" type="button" aria-controls="drizle-menu" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button><div class="menu-panel" id="drizle-menu" hidden>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Follow tourism headlines, destination stories and travel updates from DRIZLE, with links to original publishers."><meta name="theme-color" content="#0c2e35"><title>Tourism News &amp; Travel Journal | DRIZLE Travels</title><link rel="canonical" href="https://drizle.online/journal.html"><meta property="og:type" content="website"><meta property="og:title" content="Tourism News &amp; Travel Journal | DRIZLE Travels"><meta property="og:description" content="Tourism headlines, destination stories and travel updates from original publishers."><meta property="og:url" content="https://drizle.online/journal.html"><meta property="og:image" content="https://drizle.online/og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="site.css"></head><body><header class="site-head"><div class="inner"><a class="site-brand" href="index.html">DRIZLE <span style="font-weight:400">TRAVELS</span></a><button class="menu-toggle" type="button" aria-controls="drizle-menu" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button><div class="menu-panel" id="drizle-menu" hidden>
 <a href="index.html">Home</a>
 <a href="index.html#explore">Explore Kenya</a>
 <a href="about.html">About DRIZLE</a>
@@ -9,9 +9,62 @@
 <a href="advertise.html">Advertise With Us</a>
 <a href="index.html#contact">Contact Us</a>
 </div></div></header><main class="page-shell">
-<div class="page-hero"><p class="eyebrow">DRIZLE Journal</p><h1>Tourism stories, updates and ideas.</h1><p>News summaries and insights about destinations, hospitality, travel trends, events and tourism business. Each source item links to the original publisher.</p></div>
-<div class="notice">Some Journal summaries may be generated automatically from configured feeds. They are informational summaries, not independent reporting. Open the original source for full context.</div>
+<div class="page-hero"><p class="eyebrow">DRIZLE Journal</p><h1>Tourism stories, updates and ideas.</h1><p>Headlines and updates about destinations, hospitality, travel trends, events and tourism business, collected from external publishers.</p></div>
+<div class="notice">The Journal links to headlines from configured RSS and Atom sources. DRIZLE does not reproduce full third-party articles. Open the original publisher for the complete report and context.</div>
 <div id="journal-list" class="article-list" aria-live="polite"><p>Loading the latest Journal updates…</p></div>
 <script>
-fetch('news/articles.json').then(r=>r.ok?r.json():[]).then(items=>{const box=document.getElementById('journal-list');if(!items.length){box.innerHTML='<p>No Journal updates have been published yet. Check back soon.</p>';return;}box.innerHTML=items.map(a=>`<article class="article-item"><p class="article-meta">${a.date||''} · ${a.source||'Source'}</p><h2><a href="${a.path}">${a.title}</a></h2><p>${a.summary}</p><p><a href="${a.source_url}" rel="noopener noreferrer" target="_blank">Read original source →</a></p></article>`).join('');}).catch(()=>{document.getElementById('journal-list').textContent='Journal updates are temporarily unavailable.'});
+(function () {
+  const box = document.getElementById('journal-list');
+  function addText(parent, tag, text, className) {
+    const node = document.createElement(tag);
+    node.textContent = text || '';
+    if (className) node.className = className;
+    parent.appendChild(node);
+    return node;
+  }
+  function safeHttps(value) {
+    try {
+      const url = new URL(value, window.location.href);
+      return url.protocol === 'https:' ? url.href : '';
+    } catch (_) { return ''; }
+  }
+  fetch('news/articles.json')
+    .then(response => response.ok ? response.json() : [])
+    .then(items => {
+      box.replaceChildren();
+      if (!Array.isArray(items) || !items.length) {
+        addText(box, 'p', 'No Journal updates have been published yet. Check back soon.');
+        return;
+      }
+      items.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'article-item';
+        const source = typeof item.source === 'string' ? item.source : 'Original publisher';
+        addText(card, 'p', [item.date, source].filter(Boolean).join(' · '), 'article-meta');
+        const heading = document.createElement('h2');
+        const sourceUrl = safeHttps(item.source_url);
+        const localPath = typeof item.path === 'string' && item.path && !item.path.startsWith('http') ? item.path : '';
+        const titleLink = document.createElement('a');
+        titleLink.href = localPath || sourceUrl || '#';
+        titleLink.textContent = typeof item.title === 'string' ? item.title : 'Tourism update';
+        if (!localPath && sourceUrl) { titleLink.target = '_blank'; titleLink.rel = 'noopener noreferrer'; }
+        heading.appendChild(titleLink);
+        card.appendChild(heading);
+        const summary = typeof item.summary === 'string' && item.summary.trim()
+          ? item.summary
+          : 'Open the original publisher’s report for the complete story and context.';
+        addText(card, 'p', summary);
+        if (sourceUrl) {
+          const link = document.createElement('a');
+          link.href = sourceUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = 'Read original source →';
+          card.appendChild(link);
+        }
+        box.appendChild(card);
+      });
+    })
+    .catch(() => { box.textContent = 'Journal updates are temporarily unavailable.'; });
+})();
 </script></main><footer class="page-foot"><div class="inner"><strong>DRIZLE Travels · Kenya, Staged Beautifully</strong><p><a href="index.html">Home</a><a href="journal.html">Journal</a><a href="partnerships.html">Partnerships</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="editorial-policy.html">Editorial policy</a></p><small>© 2026 DRIZLE Travels. All rights reserved.</small></div></footer><script src="menu.js" defer></script></body></html>
