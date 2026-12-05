@@ -144,3 +144,20 @@ footer{background:var(--deep);color:#cfe3e1;border:0}footer b{color:#fff}footer 
 .menu-panel a{display:block;padding:.7rem .85rem;color:#f2f7f6!important;text-decoration:none;border-radius:8px;font-size:1rem}
 .menu-panel a:hover,.menu-panel a:focus-visible{background:#ffffff16;color:#f2d79b!important}
 @media(max-width:600px){.site-head .inner{align-items:center}.site-brand{font-size:1.2rem}}
+
+
+/* Consistent landscape proportions for category and service photo banners.
+   The homepage hero slideshow is intentionally excluded. */
+.slideshow.category-slideshow,
+.slideshow.service-slideshow {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  height: auto;
+}
+@media (max-width: 42rem) {
+  .slideshow.category-slideshow,
+  .slideshow.service-slideshow {
+    aspect-ratio: 16 / 9;
+  }
+}
