@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NEWS = ROOT / "news"
 SOURCES = json.loads((NEWS / "sources.json").read_text(encoding="utf-8"))
 OUT = NEWS / "articles.json"
+ARCHIVE = NEWS / "archive.json"
 MAX_PER_SOURCE = 12
 MAX_TOTAL = 150
 LOOKBACK_DAYS = 180
@@ -93,21 +94,36 @@ def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     cutoff = today - datetime.timedelta(days=LOOKBACK_DAYS)
     existing = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
+    archived = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else []
     if not isinstance(existing, list):
         existing = []
+    if not isinstance(archived, list):
+        archived = []
+
+    archive_by_link = {}
+    for item in archived:
+        if isinstance(item, dict):
+            link = safe_source_url(item.get("source_url", ""))
+            if link:
+                item["source_url"] = link
+                archive_by_link[link] = item
 
     retained = []
-    known = set()
+    known = set(archive_by_link)
     for item in existing:
         if not isinstance(item, dict):
             continue
         date = parse_date(item.get("date", ""))
         link = safe_source_url(item.get("source_url", ""))
-        if date and cutoff <= date <= today and link and link not in known:
-            item["date"] = date.isoformat()
-            item["source_url"] = link
+        if not date or not link or link in known:
+            continue
+        item["date"] = date.isoformat()
+        item["source_url"] = link
+        known.add(link)
+        if date < cutoff:
+            archive_by_link[link] = item
+        elif date <= today:
             retained.append(item)
-            known.add(link)
 
     added = []
     for source in SOURCES:
@@ -157,9 +173,17 @@ def main():
             known.add(link)
             count += 1
 
-    combined = sorted(added + retained, key=lambda item: item.get("date", ""), reverse=True)[:MAX_TOTAL]
+    combined_all = sorted(added + retained, key=lambda item: item.get("date", ""), reverse=True)
+    combined = combined_all[:MAX_TOTAL]
+    for item in combined_all[MAX_TOTAL:]:
+        link = safe_source_url(item.get("source_url", ""))
+        if link:
+            archive_by_link[link] = item
+
+    archive_items = sorted(archive_by_link.values(), key=lambda item: item.get("date", ""), reverse=True)
+    ARCHIVE.write_text(json.dumps(archive_items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT.write_text(json.dumps(combined, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Published", len(added), "new Kenya-focused DRIZLE Journal links; retained", len(retained), "recent links.")
+    print("Published", len(added), "new Kenya-focused DRIZLE Journal links; retained", len(retained), "recent links; archived", len(archive_items), "older links.")
 
 
 if __name__ == "__main__":
