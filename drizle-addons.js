@@ -11,13 +11,14 @@ contactToggle.addEventListener('click',function(){var open=bar.classList.toggle(
 bar.querySelectorAll('.dz-contact-options a').forEach(function(a){a.addEventListener('click',closeContact)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeContact()});
 document.addEventListener('click',function(e){if(!bar.contains(e.target))closeContact()});
+if(document.querySelector('.exp-header'))return;
 /* Drag the contact launcher anywhere; remember its position on this device. */
 var dragMoved=false,dragStart=null,dragOffset=null,positionKey='drizle-contact-position-v1';
 function clamp(v,min,max){return Math.max(min,Math.min(max,v))}
 function placeContact(x,y){
  var size=contactToggle.getBoundingClientRect(),w=size.width||56,h=size.height||56;
  var left=clamp(x,8,window.innerWidth-w-8),top=clamp(y,8,window.innerHeight-h-8);
- bar.style.left=left+'px';bar.style.top=top+'px';bar.style.right='auto';bar.style.bottom='auto';
+ bar.classList.add('dz-user-positioned');bar.style.setProperty('--dz-left',left+'px');bar.style.setProperty('--dz-top',top+'px');
  bar.classList.toggle('menu-below',top<window.innerHeight/2);
  bar.classList.toggle('menu-left',left>window.innerWidth/2);
  try{localStorage.setItem(positionKey,JSON.stringify({left:left,top:top}))}catch(e){}
@@ -25,7 +26,7 @@ function placeContact(x,y){
 try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top))placeContact(saved.left,saved.top)}catch(e){}
 contactToggle.addEventListener('pointerdown',function(e){
  if(e.button!==undefined&&e.button!==0)return;
- dragMoved=false;dragStart={x:e.clientX,y:e.clientY};var r=bar.getBoundingClientRect();dragOffset={x:e.clientX-r.left,y:e.clientY-r.top};
+ dragMoved=false;dragStart={x:e.clientX,y:e.clientY};var r=contactToggle.getBoundingClientRect();dragOffset={x:e.clientX-r.left,y:e.clientY-r.top};
  contactToggle.setPointerCapture(e.pointerId);
 });
 contactToggle.addEventListener('pointermove',function(e){
