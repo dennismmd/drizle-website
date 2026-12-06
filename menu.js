@@ -71,6 +71,9 @@ document.addEventListener('DOMContentLoaded',()=>{
   var already=Array.prototype.some.call(document.scripts,function(s){
     return /(?:^|\/)drizle-addons\.js(?:\?|$)/.test(s.getAttribute('src')||'');
   });
+  if(!document.querySelector('link[href*="drizle-addons.css"]')){
+    var style=document.createElement('link');style.rel='stylesheet';style.href='/drizle-addons.css';document.head.appendChild(style);
+  }
   if(!already){
     var script=document.createElement('script');
     script.src='/drizle-addons.js';
