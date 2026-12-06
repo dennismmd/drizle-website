@@ -11,7 +11,7 @@ contactToggle.addEventListener('click',function(){var open=bar.classList.toggle(
 bar.querySelectorAll('.dz-contact-options a').forEach(function(a){a.addEventListener('click',closeContact)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeContact()});
 document.addEventListener('click',function(e){if(!bar.contains(e.target))closeContact()});
-if(document.querySelector('.exp-header'))return;
+if(document.querySelector('.exp-header')||!document.getElementById('explore'))return;
 /* Drag the contact launcher anywhere; remember its position on this device. */
 var dragMoved=false,dragStart=null,dragOffset=null,positionKey='drizle-contact-position-v1';
 function clamp(v,min,max){return Math.max(min,Math.min(max,v))}
