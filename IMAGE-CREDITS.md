@@ -60,3 +60,8 @@ These images are linked from Wikimedia Commons using its Special:FilePath delive
 
 - **Samburu National Reserve — Grevy’s zebras** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Grevy%27s_zebras_in_Samburu_National_Reserve,_Kenya.jpg) · CC BY-SA 4.0 and GFDL 1.2+.
 - **Events slideshow — hot-air balloon safari in the Maasai Mara** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · CC BY-SA 3.0.
+
+## Additional credits — December 2026
+
+- **Samburu National Reserve — Grevy’s zebras** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Grevy%27s_zebras_in_Samburu_National_Reserve,_Kenya.jpg) · CC BY-SA 4.0 and GFDL 1.2+.
+- **Maasai Mara — hot-air balloon safari** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · CC BY-SA 3.0.
