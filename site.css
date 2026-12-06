@@ -170,3 +170,19 @@ footer{background:var(--deep);color:#cfe3e1;border:0}footer b{color:#fff}footer 
 .page-card,.page-hero{background:var(--surface);border-color:var(--line)}
 .site-head{background:var(--deep);color:#fff}
 .page-foot{background:var(--deep);color:#d4e0de}
+
+:root{--bg:#f4f2ec;--surface:#eeece4;--ink:#19343a;--muted:#52676b;--line:#d4ddd8;--gold:#176f78;--deep:#103a42}
+:root[data-theme="light"]{--bg:#f4f2ec;--surface:#eeece4;--ink:#19343a;--muted:#52676b;--line:#d4ddd8;--gold:#176f78;--deep:#103a42}
+:root[data-theme="dark"]{--bg:#101b1e;--surface:#1a292c;--ink:#edf3f1;--muted:#b6c5c2;--line:#34474a;--gold:#8bc8c2;--deep:#081f24}
+body{background:var(--bg);color:var(--ink)}.page-shell{background:var(--bg)}
+.page-card,.article-item,.form-accordion{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.page-card p,.page-hero>p:not(.eyebrow),.article-item p{color:var(--muted)}.page-card h2,.page-card h3,.article-item h2{color:var(--ink)}.page-hero{border-color:var(--line)}
+.page-hero.has-photo,.events-hero.has-photo{position:relative;isolation:isolate;overflow:hidden;min-height:270px;padding:3rem 2rem 2.4rem;border:0;border-radius:1rem;margin:1.5rem 0 2rem;background-color:#103a42;background-position:center;background-size:cover;background-repeat:no-repeat}
+.page-hero.has-photo:before,.events-hero.has-photo:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#082b32e8 0%,#082b32b8 56%,#082b3240 100%)}
+.page-hero.has-photo h1,.page-hero.has-photo h2,.page-hero.has-photo p,.events-hero.has-photo h1,.events-hero.has-photo p{color:#fff}
+.page-hero.has-photo .eyebrow,.events-hero.has-photo .eyebrow{color:#f0cf86}.page-hero.has-photo h1 em,.events-hero.has-photo h1 em{color:#f0cf86}
+.page-hero.has-photo p:not(.eyebrow),.events-hero.has-photo p:not(.eyebrow){color:#edf3f1}
+.notice,.event-tools,.event-card,.events-footer{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.event-card h2{color:var(--ink)}.event-card p,.event-place{color:var(--muted)}
+.events-note{background:#f1e8d4;color:#394b56}:root[data-theme="dark"] .events-note{background:#302a1b;color:#f4e6c7}
+.page-foot{background:#103a42;color:#dce9e6}
