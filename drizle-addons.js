@@ -34,7 +34,7 @@ contactToggle.addEventListener('pointermove',function(e){
  if(!dragMoved&&Math.hypot(dx,dy)<7)return;
  dragMoved=true;placeContact(e.clientX-dragOffset.x,e.clientY-dragOffset.y);
 });
-function endDrag(){if(dragMoved){contactToggle.dataset.dragged='1';setTimeout(function(){delete contactToggle.dataset.dragged},0)}dragStart=null;dragOffset=null}
+function endDrag(){if(dragMoved){contactToggle.dataset.dragged='1';setTimeout(function(){delete contactToggle.dataset.dragged},350)}dragStart=null;dragOffset=null}
 contactToggle.addEventListener('pointerup',endDrag);contactToggle.addEventListener('pointercancel',endDrag);
 contactToggle.addEventListener('click',function(e){if(contactToggle.dataset.dragged){e.preventDefault();e.stopImmediatePropagation();delete contactToggle.dataset.dragged}},true);
 window.addEventListener('resize',function(){if(bar.style.left){var r=bar.getBoundingClientRect();placeContact(r.left,r.top)}});
