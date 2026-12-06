@@ -141,3 +141,18 @@ p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
 :root[data-theme="dark"] .gold-btn{background:#8bc8a8;color:#102d27;border:1px solid #8bc8a8}
 :root[data-theme="dark"] .outline-btn{color:#d4e8dc;border-color:#8bc8a8;background:#17272b}
 .gold-btn,.light-btn,.outline-btn{font-family:"DM Sans",Arial,sans-serif;font-weight:700;min-height:44px}
+
+
+/* Homepage menu, hero and section spacing refinements. */
+@media(min-width:651px){
+ .main-nav{display:none}
+ .main-nav.open{display:flex}
+}
+@media(max-width:650px){
+ .main-nav{display:none}
+ .main-nav.open{display:flex}
+}
+.hero-copy h1,.hero-copy h2{color:#fff!important}
+.hero-copy h1 em,.hero-copy h2 em{color:#f0c66f!important}
+.who-section{padding-bottom:28px!important}
+.who-section + .section-wrap{padding-top:28px!important}
