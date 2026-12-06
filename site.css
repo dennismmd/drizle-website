@@ -202,3 +202,88 @@ h1,h2,h3,h4,h5,h6,.logo,.site-brand,.card h3,.steps b,.q summary{font-family:"DM
 :root[data-theme="light"]{--ink:#17343a;--muted:#4c6267;--bg:#f4f2ec;--surface:#eeece4}
 :root[data-theme="light"] body{color:#17343a}
 :root[data-theme="light"] p,:root[data-theme="light"] li,:root[data-theme="light"] small,:root[data-theme="light"] label,:root[data-theme="light"] .lead,:root[data-theme="light"] .note{color:#4c6267}
+
+
+/* DRIZLE GLOBAL DESIGN SYSTEM — consistent contrast, controls and page rhythm. */
+:root{
+  --bg:#f4f2ec;
+  --surface:#ffffff;
+  --ink:#19343a;
+  --muted:#4d6266;
+  --line:#d6dfda;
+  --gold:#176447;
+  --deep:#082f38;
+}
+:root[data-theme="light"]{
+  --bg:#f4f2ec;--surface:#ffffff;--ink:#19343a;
+  --muted:#4d6266;--line:#d6dfda;--gold:#176447;--deep:#082f38;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#101b1e;--surface:#1a292c;--ink:#edf3f1;
+  --muted:#bdcbc7;--line:#3b5050;--gold:#8bc8a8;--deep:#081f24;
+  color-scheme:dark;
+}
+html,body,button,input,select,textarea{
+  font-family:"DM Sans",Arial,sans-serif;
+}
+body,.page-shell{background:var(--bg);color:var(--ink)}
+p,li,label,small,.lead,.note,.small-print{color:var(--muted)}
+h1,h2,h3,h4,h5,h6,.site-brand{color:var(--ink)}
+.page-card,.article-item,.form-accordion,.notice,.event-tools,.event-card,.events-footer{
+  background:var(--surface);color:var(--ink);border-color:var(--line);
+}
+.page-card h2,.page-card h3,.article-item h2,.event-card h2{color:var(--ink)}
+.page-card p,.article-item p,.event-card p,.event-place{color:var(--muted)}
+.page-shell a:not(.btn){color:var(--gold);text-underline-offset:3px}
+.page-shell .btn,.page-shell a.btn,.page-shell button.btn,
+.btn,.a.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:.72rem 1.2rem;border:1px solid #176447;
+  border-radius:999px;background:#176447;color:#fff!important;
+  font-family:"DM Sans",Arial,sans-serif;font-weight:700;line-height:1.25;
+  text-decoration:none;text-align:center;opacity:1;
+}
+.page-shell .btn:hover,.page-shell a.btn:hover,.btn:hover{background:#104d36;border-color:#104d36;color:#fff!important}
+.page-shell .btn.alt,.page-shell a.btn.alt,.page-shell button.btn.alt,
+.btn.alt,.a.btn.alt{
+  background:var(--surface);color:var(--ink)!important;
+  border:1px solid var(--muted);opacity:1;
+}
+.page-shell .btn.alt:hover,.page-shell a.btn.alt:hover,.btn.alt:hover{
+  background:var(--line);color:var(--ink)!important;
+}
+.page-shell input,.page-shell select,.page-shell textarea,
+input,select,textarea{
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+}
+.page-shell input::placeholder,input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+.page-foot{background:#082f38!important;color:#edf3f1!important;padding:1.7rem 1.2rem}
+.page-foot strong,.page-foot small,.page-foot p,.page-foot a{color:#edf3f1!important}
+.page-foot .inner{max-width:1120px;margin:auto}
+.page-foot p{display:flex;flex-wrap:wrap;gap:.55rem 1.1rem;margin:.75rem 0}
+.page-foot a{margin:0;text-decoration:underline;text-underline-offset:3px}
+.page-shell{padding-bottom:2.5rem}
+.page-shell>p:last-child{margin-bottom:0}
+:focus-visible{outline:3px solid #d49a36;outline-offset:3px}
+@media(max-width:600px){
+  .page-shell .btn,.page-shell a.btn,.btn{width:auto;max-width:100%;white-space:normal}
+  .page-shell p:has(>.btn){display:flex;flex-wrap:wrap;gap:.65rem}
+}
+/* Explicit theme overrides take precedence over legacy page-specific light text. */
+:root[data-theme="light"] .page-shell,
+:root[data-theme="light"] .page-shell p,
+:root[data-theme="light"] .page-shell li,
+:root[data-theme="light"] .page-shell label,
+:root[data-theme="light"] .page-shell small{color:var(--muted)}
+:root[data-theme="light"] .page-shell h1,
+:root[data-theme="light"] .page-shell h2,
+:root[data-theme="light"] .page-shell h3{color:var(--ink)}
+:root[data-theme="dark"] .page-shell,
+:root[data-theme="dark"] .page-shell p,
+:root[data-theme="dark"] .page-shell li,
+:root[data-theme="dark"] .page-shell label,
+:root[data-theme="dark"] .page-shell small{color:var(--muted)}
+:root[data-theme="dark"] .page-shell h1,
+:root[data-theme="dark"] .page-shell h2,
+:root[data-theme="dark"] .page-shell h3{color:var(--ink)}
