@@ -154,5 +154,6 @@ p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
 }
 .hero-copy h1,.hero-copy h2{color:#fff!important}
 .hero-copy h1 em,.hero-copy h2 em{color:#f0c66f!important}
-.who-section{padding-bottom:28px!important}
-.who-section + .section-wrap{padding-top:28px!important}
+.who-section{padding-bottom:22px!important}
+.who-section + .section-wrap{padding-top:22px!important}
+.who-image{height:145px!important;margin-top:-18px!important}
