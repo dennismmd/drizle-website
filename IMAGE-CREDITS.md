@@ -57,3 +57,6 @@ These images are linked from Wikimedia Commons using its Special:FilePath delive
 - **Travel with us — Mount Kenya hike** — [Source file](https://commons.wikimedia.org/wiki/File:Mount_Kenya_hike.jpg). Check the file page for current reuse terms.
 
 - **Coastal destinations — dhow in full sail** — Tracy Anne Brooks. [Source file](https://commons.wikimedia.org/wiki/File:Full_sail.jpg) · Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+- **Samburu National Reserve — Grevy’s zebras** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Grevy%27s_zebras_in_Samburu_National_Reserve,_Kenya.jpg) · CC BY-SA 4.0 and GFDL 1.2+.
+- **Events slideshow — hot-air balloon safari in the Maasai Mara** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · CC BY-SA 3.0.
