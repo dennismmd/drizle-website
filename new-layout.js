@@ -7,6 +7,6 @@ function restart(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:
 document.getElementById('hero-prev').addEventListener('click',()=>show(current-1));document.getElementById('hero-next').addEventListener('click',()=>show(current+1));show(0);
 document.querySelectorAll('.category-card').forEach(card=>{const imgs=[...card.querySelectorAll('img')];let i=0;setInterval(()=>{imgs[i].classList.remove('active');i=(i+1)%imgs.length;imgs[i].classList.add('active')},3400+Math.random()*500)});
 
-const theme=document.getElementById('theme-toggle');const saved=localStorage.getItem('drizle-theme');if(saved){document.documentElement.dataset.theme=saved;theme.textContent=saved==='dark'?'☀':'☾'}theme.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;localStorage.setItem('drizle-theme',next);theme.textContent=next==='dark'?'☀':'☾'});
+document.documentElement.dataset.theme='dark';
 const search=document.getElementById('site-search'),input=document.getElementById('destination-search');search.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();if(!q){location.href='destination-guides.html';return}const cards=[...document.querySelectorAll('.category-card,.featured-grid>a')];const hit=cards.find(c=>c.textContent.toLowerCase().includes(q)||c.querySelector('img')?.alt.toLowerCase().includes(q));if(hit){location.href=hit.href}else{location.href='destination-guides.html?search='+encodeURIComponent(q)}});
 })();
