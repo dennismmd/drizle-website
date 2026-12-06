@@ -20,3 +20,64 @@
 @media(max-width:700px){
   body:has(.site-footer){padding-bottom:0!important}
 }
+
+/* Expandable quick-contact control: keep the footer's social links unobstructed. */
+.dz-bar{
+  position:fixed!important;
+  left:auto!important;
+  right:16px!important;
+  top:auto!important;
+  bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-end!important;
+  gap:10px!important;
+  width:auto!important;
+  z-index:1300!important;
+}
+.dz-contact-options{
+  display:none;
+  flex-direction:column;
+  align-items:stretch;
+  gap:9px;
+  margin-bottom:2px;
+}
+.dz-bar.is-open .dz-contact-options{display:flex}
+.dz-bar .dz-contact-options a{
+  min-width:142px;
+  min-height:44px;
+  padding:10px 16px;
+  border-radius:999px;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:10px;
+  color:#fff;
+  font-size:14px;
+  line-height:1.2;
+  box-shadow:0 5px 18px #0005;
+  border:1px solid #ffffff45;
+}
+.dz-bar .dz-contact-options a span{width:20px;text-align:center;font-size:18px}
+.dz-contact-toggle{
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  border:1px solid #e7b957;
+  background:#062f3b;
+  color:#fff;
+  box-shadow:0 5px 20px #0006;
+  font-size:25px;
+  line-height:1;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  -webkit-tap-highlight-color:transparent;
+}
+.dz-contact-toggle:focus-visible,
+.dz-contact-options a:focus-visible{outline:3px solid #f2c14e;outline-offset:3px}
+.dz-bar.is-open .dz-contact-toggle{background:#e7b957;color:#092d38}
+@media(max-width:700px){
+  .dz-bar{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;left:auto!important}
+  .dz-contact-toggle{width:54px;height:54px}
+}
