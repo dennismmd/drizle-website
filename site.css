@@ -194,3 +194,11 @@ body{background:var(--bg);color:var(--ink)}.page-shell{background:var(--bg)}
 .event-card p{font-size:.94rem;line-height:1.5}
 @media(max-width:900px){.events-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.events-grid{grid-template-columns:1fr}}
+
+/* Site-wide typography and light-mode readability: one consistent sans-serif family. */
+:root{--serif:"DM Sans",Arial,sans-serif;--sans:"DM Sans",Arial,sans-serif;--ink:#17343a;--muted:#4c6267}
+html,body,button,input,select,textarea{font-family:"DM Sans",Arial,sans-serif}
+h1,h2,h3,h4,h5,h6,.logo,.site-brand,.card h3,.steps b,.q summary{font-family:"DM Sans",Arial,sans-serif}
+:root[data-theme="light"]{--ink:#17343a;--muted:#4c6267;--bg:#f4f2ec;--surface:#eeece4}
+:root[data-theme="light"] body{color:#17343a}
+:root[data-theme="light"] p,:root[data-theme="light"] li,:root[data-theme="light"] small,:root[data-theme="light"] label,:root[data-theme="light"] .lead,:root[data-theme="light"] .note{color:#4c6267}
