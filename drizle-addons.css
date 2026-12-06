@@ -81,3 +81,17 @@
   .dz-bar{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;left:auto!important}
   .dz-contact-toggle{width:54px;height:54px}
 }
+
+/* Contact launcher icon and draggable placement behaviour. */
+.dz-contact-toggle{
+  touch-action:none;
+  cursor:grab;
+  user-select:none;
+  -webkit-user-select:none;
+}
+.dz-contact-toggle:active{cursor:grabbing}
+.dz-contact-toggle svg{display:block;pointer-events:none}
+.dz-bar.menu-below{flex-direction:column-reverse!important}
+.dz-bar.menu-left{align-items:flex-start!important}
+.dz-bar.menu-left .dz-contact-options{align-items:flex-start}
+.dz-bar.menu-left .dz-contact-options a{align-self:flex-start}
