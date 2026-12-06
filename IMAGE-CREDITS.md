@@ -89,8 +89,9 @@ Unsplash License: https://unsplash.com/license
 
 
 ## Additional page-banner photography
-- Events page banner (hot-air balloon / open-air event atmosphere): Unsplash image source — https://unsplash.com/photos/1f2828052ddc
-- About DRIZLE page banner (Mount Kenya / mountain landscape): Unsplash image source — https://unsplash.com/photos/efba54891350
-- Partners page banner (people collaborating): Unsplash image source — https://unsplash.com/photos/1521737711867-e3b97375f902
-- Journal page banner (writing and editorial workspace): Unsplash image source — https://unsplash.com/photos/1499750310107-5fef28a66643
-All banner photographs are loaded from the Unsplash image CDN. Please retain the photographer/source credit links when reusing them.
+These four page banners are delivered from the Unsplash image CDN. The links below point to the exact image assets used on the site; the assets are used under the Unsplash License.
+
+- Events page — https://images.unsplash.com/photo-1790796616587-1f2828052ddc
+- About DRIZLE page — https://images.unsplash.com/photo-1785174566509-efba54891350
+- Partners page — https://images.unsplash.com/photo-1521737711867-e3b97375f902
+- Journal page — https://images.unsplash.com/photo-1499750310107-5fef28a66643
