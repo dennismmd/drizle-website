@@ -45,3 +45,20 @@
 .footer-bottom{padding:16px 0 4px}
 .footer-bottom .social{display:flex;gap:14px;flex-wrap:wrap}
 @media(max-width:650px){.footer-bottom{align-items:flex-start}.footer-bottom .social{width:auto;order:initial;gap:8px}.social-pill{padding:6px 8px}}
+
+/* Small Kenya flag-map emblem, based on the user's supplied reference. */
+.kenya-nav-icon{display:block;width:22px;height:24px;object-fit:contain;flex:0 0 auto}
+.main-nav .nav-home{display:inline-flex;align-items:center;gap:7px}
+.kenya-footer-icon{display:block;width:24px;height:26px;object-fit:contain;flex:0 0 auto;margin-left:12px}
+@media(max-width:650px){.kenya-nav-icon{width:19px;height:21px}.kenya-footer-icon{width:21px;height:23px;margin-left:4px}}
+/* Consistent, legible typography across the homepage and all page sections. */
+:root{--sans:"DM Sans",Arial,sans-serif;--ink:#17343a;--muted:#4c6267}
+body,button,input,select,textarea{font-family:"DM Sans",Arial,sans-serif}
+h1,h2,h3,h4,h5,h6,.brand-name,.site-brand,.card h3,.slide-caption{font-family:"DM Sans",Arial,sans-serif}
+body{color:#17343a}
+p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
+.brand-motto{color:#d9cba9!important}
+:root[data-theme="light"] body{color:#17343a}
+:root[data-theme="light"] p,:root[data-theme="light"] li,:root[data-theme="light"] small,:root[data-theme="light"] label{color:#4c6267}
+.site-header{background:#062c38 linear-gradient(90deg,rgba(3,31,42,.78),rgba(6,44,56,.32)),url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=2200&q=88") center 48%/cover no-repeat}
+.site-header:before{background:linear-gradient(90deg,#031f2bc9,#062c3870 58%,#062c3840)}
