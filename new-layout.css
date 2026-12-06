@@ -180,3 +180,32 @@ html,body{background:#101d22!important;color:#edf3f1!important;color-scheme:dark
 .book-copy>p:not(.eyebrow){color:#f0f4f2!important}
 .theme-toggle{display:none!important}
 .site-footer{background:#071e27!important}
+
+
+/* Editorial photography and tighter homepage rhythm */
+.who-section{padding-bottom:10px!important}
+.who-section + .featured{padding-top:10px!important}
+.site-footer.footer-photo{
+ background:#071e27 url("https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_and_clouds_over_Maasai_Mara_savanna_landscape,_Kenya.jpg?width=2200") center 52%/cover no-repeat!important;
+}
+.site-footer.footer-photo:before{
+ content:"";position:absolute;inset:0;z-index:0;
+ background:linear-gradient(100deg,rgba(3,25,32,.94),rgba(4,35,43,.84) 58%,rgba(4,35,43,.76));
+}
+.site-footer.footer-photo .footer-bottom{position:relative;z-index:1}
+body{font-family:"Manrope","DM Sans",Arial,sans-serif!important}
+h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-copy h2,.section-heading h2,.book-copy h2{font-family:"DM Serif Display","Playfair Display",Georgia,serif!important}
+.about-slideshow,.events-slideshow{position:relative;isolation:isolate;overflow:hidden}
+.about-slideshow{min-height:350px;display:flex;align-items:flex-end;padding:clamp(28px,5vw,58px)!important}
+.about-hero-slides,.events-hero-slides{position:absolute;inset:0;z-index:-2}
+.about-hero-slides img,.events-hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
+.about-hero-slides img.active,.events-hero-slides img.active{opacity:1}
+.about-hero-shade,.events-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(2,25,34,.88),rgba(3,31,41,.46) 58%,rgba(3,31,41,.18)),linear-gradient(0deg,rgba(1,20,27,.45),transparent 60%)}
+.about-hero-copy,.events-hero-copy{max-width:800px;position:relative;z-index:1}
+.about-slideshow h1,.events-slideshow h1{color:#fff!important;text-shadow:0 2px 20px #00151b80}
+.about-slideshow p:not(.eyebrow),.events-slideshow p:not(.eyebrow){color:#f1f5f4!important;text-shadow:0 1px 10px #00151b90}
+.about-slideshow .eyebrow,.events-slideshow .eyebrow{color:#f0c878!important}
+.about-hero-dots,.events-hero-dots{position:absolute;z-index:2;right:24px;bottom:22px;display:flex;gap:8px}
+.about-hero-dots button,.events-hero-dots button{width:9px;height:9px;padding:0;border:0;border-radius:20px;background:#ffffff80;cursor:pointer}
+.about-hero-dots button.active,.events-hero-dots button.active{width:25px;background:#efc36e}
+@media(max-width:650px){.about-slideshow{min-height:320px;padding:24px!important}.about-hero-dots,.events-hero-dots{right:16px;bottom:15px}}
