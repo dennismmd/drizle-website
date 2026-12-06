@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
   if(!already){
     var script=document.createElement('script');
-    script.src='drizle-addons.js';
+    script.src='/drizle-addons.js';
     script.defer=true;
     document.body.appendChild(script);
   }
