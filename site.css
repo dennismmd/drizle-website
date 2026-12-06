@@ -287,3 +287,39 @@ input,select,textarea{
 :root[data-theme="dark"] .page-shell h1,
 :root[data-theme="dark"] .page-shell h2,
 :root[data-theme="dark"] .page-shell h3{color:var(--ink)}
+
+
+/* DRIZLE DARK-ONLY DESIGN SYSTEM — all secondary pages */
+:root{
+ --bg:#101d22!important;--surface:#192a30!important;--ink:#edf3f1!important;
+ --muted:#bdcbc8!important;--line:#3a5055!important;--gold:#e7bd69!important;
+ --sand:#e7bd69!important;--sand-d:#e7bd69!important;--deep:#071e27!important;
+ color-scheme:dark!important;
+}
+html,body{background:#101d22!important;color:#edf3f1!important;color-scheme:dark!important}
+body,.page-shell,.events-shell{background:#101d22!important;color:#edf3f1!important}
+.page-card,.article-item,.event-tools,.event-card,.events-footer,.page-hero:not(.has-photo){
+ background:#192a30!important;color:#edf3f1!important;border-color:#3a5055!important;
+}
+.page-shell h1,.page-shell h2,.page-shell h3,.page-shell h4,
+.events-shell h1,.events-shell h2,.events-shell h3{color:#f1f4f2!important}
+.page-shell p,.page-shell li,.page-shell label,.page-shell small,
+.events-shell p,.events-shell label,.events-shell small{color:#bdcbc8!important}
+.page-shell a:not(.btn),.events-shell a:not(.btn){color:#e7c77f!important}
+.page-shell .btn,.page-shell a.btn,.events-shell .btn{
+ background:#176b52!important;color:#fff!important;border-color:#4c9b7c!important;
+}
+.page-shell .btn.alt,.page-shell a.btn.alt{
+ background:#192a30!important;color:#edf3f1!important;border-color:#a4b7b2!important;
+}
+.page-shell input,.page-shell select,.page-shell textarea,
+.events-shell input,.events-shell select{
+ background:#102329!important;color:#edf3f1!important;border-color:#496066!important;color-scheme:dark!important;
+}
+.page-shell input::placeholder,.page-shell textarea::placeholder{color:#aabbb7!important}
+.page-foot{background:#071e27!important;color:#edf3f1!important}
+.page-foot strong,.page-foot small,.page-foot p,.page-foot a{color:#edf3f1!important}
+.events-note{background:#302a1b!important;color:#f4e6c7!important}
+.event-badge{background:#302a1b!important;color:#f4e6c7!important;border-color:#8d7543!important}
+.event-date,.event-card a{color:#e7c77f!important}
+.page-hero.has-photo{background-position:center 48%!important;background-size:cover!important}
