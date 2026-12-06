@@ -65,3 +65,24 @@ These images are linked from Wikimedia Commons using its Special:FilePath delive
 
 - **Samburu National Reserve — Grevy’s zebras** — Daniel Case. [Source file](https://commons.wikimedia.org/wiki/File:Grevy%27s_zebras_in_Samburu_National_Reserve,_Kenya.jpg) · CC BY-SA 4.0 and GFDL 1.2+.
 - **Maasai Mara — hot-air balloon safari** — Wajahatmr. [Source file](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Safari_in_Maasai_Mara.jpg) · CC BY-SA 3.0.
+
+
+## New Unsplash photographs — December 2026
+
+These photographs are served from Unsplash's image CDN at a 2200px requested width for large displays. Each source page identifies the image as free to use under the Unsplash License.
+
+- **Maasai Mara lions** — Simone Dinoia. [Photo](https://unsplash.com/photos/a-group-of-lions-standing-on-top-of-a-grass-covered-field-FlWDisa06-s).
+- **Maasai Mara elephant** — Craig Stevenson. [Photo](https://unsplash.com/photos/an-elephant-stands-proudly-in-the-african-savanna-ltoD8LNvlxs).
+- **Maasai Mara zebra herd** — sutirta budiman. [Photo](https://unsplash.com/photos/group-of-zebra-walking-on-wheat-field-Jgiv1rSIpVM).
+- **Maasai Mara cheetah** — Dmitrii Zhodzishskii. [Photo](https://unsplash.com/photos/cheetah-with-amber-eyes-in-grass-k58ris_PH6Q).
+- **Diani Beach coastline** — Andrew Molo. [Photo](https://unsplash.com/photos/a-beach-with-trees-and-a-hill-in-the-background-PZ1HKuLdKAc).
+- **Diani dhow sailing** — Favour Anyula. [Photo](https://unsplash.com/photos/a-sailboat-with-two-people-on-it-in-the-ocean-_riRvDikb-Y).
+- **Mount Kenya forest waterfall** — Dwayne Joe. [Photo](https://unsplash.com/photos/a-waterfall-in-a-forest-VDgH4OennoQ).
+- **Maasai women in traditional attire, Amboseli** — Imani Manyara. [Photo](https://unsplash.com/photos/a-group-of-women-standing-next-to-each-other-in-a-field-JMz-UTimlu0).
+- **Rendille community gathering, Kargi** — Ian Macharia. [Photo](https://unsplash.com/photos/group-of-people-in-celebration-NRv8BsouFBQ).
+- **Rendille community life, Kargi** — Ian Macharia. [Photo](https://unsplash.com/photos/group-of-people-standing-on-brown-ground-7k91OUDYAQ0).
+- **Lamu waterfront** — Stanislav Lvovsky. [Photo](https://unsplash.com/photos/a-body-of-water-with-a-bunch-of-houses-on-it-I2JrrXqxsu0).
+- **Diani Beach sunrise** — Flo P. [Photo](https://unsplash.com/photos/the-sun-is-setting-over-the-beach-with-palm-trees-Z-yATRnA0es).
+- **Mount Kenya hiking experience** — Michael Odida. [Photo](https://unsplash.com/photos/hiker-sitting-on-a-stone-sign-at-marangu-gate-AhhZlxHx2-M).
+
+Unsplash License: https://unsplash.com/license
