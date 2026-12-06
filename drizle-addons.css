@@ -95,3 +95,12 @@
 .dz-bar.menu-left{align-items:flex-start!important}
 .dz-bar.menu-left .dz-contact-options{align-items:flex-start}
 .dz-bar.menu-left .dz-contact-options a{align-self:flex-start}
+
+
+/* Drag positioning must override the fixed corner defaults above. */
+.dz-bar.dz-user-positioned{
+  right:auto!important;
+  bottom:auto!important;
+  left:var(--dz-left)!important;
+  top:var(--dz-top)!important;
+}
