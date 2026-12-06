@@ -98,3 +98,13 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 
 
 - About page banner: [Acacia tree on Maasai Mara landscape, Kenya](https://commons.wikimedia.org/wiki/File:Acacia_tree_on_Maasai_Mara_landscape,_Kenya.jpg) by Daniel Case, CC BY-SA 4.0 / GFDL. The banner uses a resized Wikimedia Commons thumbnail.
+
+
+## Culture & Heritage image credits
+
+- **Bomas of Kenya, Nairobi (54078773523).jpg** — Wikimedia Commons, [source and reuse information](https://commons.wikimedia.org/wiki/File:Bomas_of_Kenya,_Nairobi_(54078773523).jpg).
+- **Traditional Kikuyu men and women dancing.jpg** — Isiyekala, Wikimedia Commons, CC BY-SA 4.0, [source](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_men_and_women_dancing.jpg).
+- **Traditional Kikuyu Women Dancers.jpg** — Isiyekala, Wikimedia Commons, CC BY-SA 4.0, [source](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg).
+- **Bukusu celebrating happily in Bungoma 02.jpg** — Wikimedia Commons, [source and reuse information](https://commons.wikimedia.org/wiki/File:Bukusu_celebrating_happily_in_Bungoma_02.jpg).
+- **Kenyan Traditional Dancers, Mijikenda Tribe, Kaya 11-27-25.jpg** — Wikimedia Commons, [source and reuse information](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg).
+- **Kenyan Cultural Dance.jpg** — Jnncreatives, Wikimedia Commons, CC BY-SA 4.0, [source](https://commons.wikimedia.org/wiki/File:Kenyan_Cultural_Dance.jpg).
