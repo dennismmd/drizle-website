@@ -157,3 +157,26 @@ p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
 .who-section{padding-bottom:22px!important}
 .who-section + .section-wrap{padding-top:22px!important}
 .who-image{height:145px!important;margin-top:-18px!important}
+
+
+/* DRIZLE DARK-ONLY VISUAL SYSTEM */
+:root{
+ --navy:#061f2a!important;--navy2:#0b3540!important;--gold:#e7bd69!important;
+ --cream:#101d22!important;--ink:#edf3f1!important;--muted:#b9c9c6!important;
+ --line:#354b50!important;color-scheme:dark!important;
+}
+html,body{background:#101d22!important;color:#edf3f1!important;color-scheme:dark!important}
+.section-wrap,.featured,.who-section{color:#edf3f1!important}
+.section-heading h2,.who-copy h2,.book-copy h2{color:#f1f4f2!important}
+.section-heading p:not(.eyebrow),.who-copy>p:not(.eyebrow),.values span,.quick-grid small{color:#bdcbc8!important}
+.values b,.quick-grid b{color:#f1f4f2!important}
+.quick-access{background:#172a30!important;border-color:#354b50!important}
+.quick-grid a{background:#102329!important;border-color:#40565a!important;color:#f1f4f2!important}
+.text-link,.outline-btn{color:#e7c77f!important;border-color:#b08b4c!important}
+.gold-btn{background:#e7bd69!important;color:#152b2d!important}
+.light-btn{background:#102329!important;color:#f1f4f2!important;border-color:#d5dfdc!important}
+.book-copy h2{color:#fff!important;text-shadow:0 2px 16px #00151bcc}
+.book-copy h2 em{color:#f3cb75!important}
+.book-copy>p:not(.eyebrow){color:#f0f4f2!important}
+.theme-toggle{display:none!important}
+.site-footer{background:#071e27!important}
