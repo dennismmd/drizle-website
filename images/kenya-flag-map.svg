@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" role="img" aria-label="Kenya silhouette in Kenyan flag colours with Maasai shield and spears">
+<defs><clipPath id="kenya"><path d="M52 4 84 0 99 20 123 22 151 35 181 30 202 50 187 78 196 105 184 132 203 155 187 178 171 210 151 238 126 220 102 204 73 190 46 177 18 160 8 139 18 116 14 93 31 73 28 48Z"/></clipPath></defs>
+<g clip-path="url(#kenya)">
+<rect width="220" height="240" fill="#090909"/>
+<rect y="80" width="220" height="9" fill="#fff"/>
+<rect y="89" width="220" height="72" fill="#bb0000"/>
+<rect y="161" width="220" height="9" fill="#fff"/>
+<rect y="170" width="220" height="70" fill="#006600"/>
+</g>
+<path d="M52 4 84 0 99 20 123 22 151 35 181 30 202 50 187 78 196 105 184 132 203 155 187 178 171 210 151 238 126 220 102 204 73 190 46 177 18 160 8 139 18 116 14 93 31 73 28 48Z" fill="none" stroke="#111" stroke-width="3"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M65 190 153 55"/><path d="M155 190 67 55"/></g>
+<path d="M110 54 C78 78 78 146 110 179 C142 146 142 78 110 54Z" fill="#090909" stroke="#fff" stroke-width="2"/>
+<path d="M110 59 C91 82 93 148 110 171 C127 148 129 82 110 59Z" fill="#bb0000"/>
+<path d="M110 61 110 170" stroke="#fff" stroke-width="5"/>
+<path d="M100 91 110 74 120 91 116 151 110 163 104 151Z" fill="#fff"/>
+<ellipse cx="110" cy="118" rx="5" ry="10" fill="#bb0000"/>
+</svg>
