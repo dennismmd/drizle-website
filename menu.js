@@ -49,3 +49,17 @@ document.addEventListener('DOMContentLoaded',()=>{
  setup('#about-hero','.about-hero-dots button');
  setup('#events-hero','.events-hero-dots button');
 });
+
+/* Homepage-style slideshows for About and Events */
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('.inner-page-hero').forEach(root=>{
+  const slides=[...root.querySelectorAll('.inner-hero-slide')],dots=root.querySelector('.inner-hero-dots'),prev=root.querySelector('.inner-hero-arrow.prev'),next=root.querySelector('.inner-hero-arrow.next');
+  if(slides.length<2||!dots||!prev||!next)return;
+  let current=0,timer;
+  slides.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show slide '+(i+1));b.addEventListener('click',()=>show(i));dots.appendChild(b)});
+  const buttons=[...dots.querySelectorAll('button')];
+  function show(n){current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===current));buttons.forEach((b,i)=>{b.classList.toggle('active',i===current);b.setAttribute('aria-current',i===current?'true':'false')});restart()}
+  function restart(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(current+1),6000)}
+  prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));show(0);
+ });
+});
