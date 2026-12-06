@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root{--bg:#ffffff;--surface:#f6f1e6;--ink:#0c2e35;--muted:#46646a;--line:#d6e2e1;--gold:#0b7280;--sand:#c9a05a;--sand-d:#8a6414;--deep:#0a3c44;--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="light"]){color-scheme:light}}:root[data-theme="dark"]{color-scheme:light}
@@ -323,3 +324,7 @@ body,.page-shell,.events-shell{background:#101d22!important;color:#edf3f1!import
 .event-badge{background:#302a1b!important;color:#f4e6c7!important;border-color:#8d7543!important}
 .event-date,.event-card a{color:#e7c77f!important}
 .page-hero.has-photo{background-position:center 48%!important;background-size:cover!important}
+
+/* Shared editorial typography */
+body{font-family:"Manrope","DM Sans",Arial,sans-serif!important}
+h1,h2,h3,h4,.site-brand,.page-hero h1,.events-hero h1{font-family:"DM Serif Display","Playfair Display",Georgia,serif!important}
