@@ -95,3 +95,6 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - About DRIZLE page — https://images.unsplash.com/photo-1785174566509-efba54891350
 - Partners page — https://images.unsplash.com/photo-1521737711867-e3b97375f902
 - Journal page — https://images.unsplash.com/photo-1499750310107-5fef28a66643
+
+
+- About page banner: [Acacia tree on Maasai Mara landscape, Kenya](https://commons.wikimedia.org/wiki/File:Acacia_tree_on_Maasai_Mara_landscape,_Kenya.jpg) by Daniel Case, CC BY-SA 4.0 / GFDL. The banner uses a resized Wikimedia Commons thumbnail.
