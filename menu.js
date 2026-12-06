@@ -63,3 +63,18 @@ document.addEventListener('DOMContentLoaded',()=>{
   prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));show(0);
  });
 });
+
+
+/* Load the floating contact shortcut across pages that share the site menu.
+   The homepage already includes this script directly. */
+(function(){
+  var already=Array.prototype.some.call(document.scripts,function(s){
+    return /(?:^|\/)drizle-addons\.js(?:\?|$)/.test(s.getAttribute('src')||'');
+  });
+  if(!already){
+    var script=document.createElement('script');
+    script.src='drizle-addons.js';
+    script.defer=true;
+    document.body.appendChild(script);
+  }
+})();
