@@ -93,3 +93,51 @@ p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
 :root[data-theme="dark"] .who-copy h2 em{color:#e7c77f}
 
 @media(max-width:650px){.site-header{min-height:148px}.site-header .header-main{min-height:88px}}
+
+
+/* HOMEPAGE THEME ACCESSIBILITY — match the secondary-page design system. */
+:root[data-theme="light"]{
+ --cream:#f4f2ec;--ink:#19343a;--muted:#4d6266;--line:#d6dfda;
+ --gold:#176447;--navy:#082f38;--navy2:#0a3e4b;
+ color-scheme:light;
+}
+:root[data-theme="dark"]{
+ --cream:#101b1e;--ink:#edf3f1;--muted:#bdcbc7;--line:#3b5050;
+ --gold:#8bc8a8;--navy:#081f24;--navy2:#103a42;
+ color-scheme:dark;
+}
+:root[data-theme="light"] body{background:#f4f2ec;color:#19343a}
+:root[data-theme="light"] .section-heading h2,
+:root[data-theme="light"] .who-copy h2,
+:root[data-theme="light"] .book-copy h2{color:#19343a}
+:root[data-theme="light"] .section-heading p:not(.eyebrow),
+:root[data-theme="light"] .who-copy>p:not(.eyebrow),
+:root[data-theme="light"] .values span,
+:root[data-theme="light"] .quick-grid small{color:#4d6266}
+:root[data-theme="light"] .values b,
+:root[data-theme="light"] .quick-grid b{color:#19343a}
+:root[data-theme="light"] .text-link,
+:root[data-theme="light"] .outline-btn{color:#14563d;border-color:#14563d}
+:root[data-theme="light"] .quick-access{background:#e9eee9;border-color:#d6dfda}
+:root[data-theme="light"] .quick-grid a{background:#fff;border-color:#d6dfda;color:#19343a}
+:root[data-theme="light"] .gold-btn{background:#176447;color:#fff;border:1px solid #176447}
+:root[data-theme="light"] .gold-btn:hover{background:#104d36;color:#fff}
+:root[data-theme="light"] .outline-btn{background:#fff}
+:root[data-theme="light"] .site-footer{background:#082f38;color:#edf3f1}
+:root[data-theme="light"] .footer-main a,
+:root[data-theme="light"] .footer-bottom,
+:root[data-theme="light"] .footer-brand small{color:#dce8e5}
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .who-copy h2,
+:root[data-theme="dark"] .book-copy h2{color:#edf3f1}
+:root[data-theme="dark"] .section-heading p:not(.eyebrow),
+:root[data-theme="dark"] .who-copy>p:not(.eyebrow),
+:root[data-theme="dark"] .values span,
+:root[data-theme="dark"] .quick-grid small{color:#bdcbc7}
+:root[data-theme="dark"] .values b,
+:root[data-theme="dark"] .quick-grid b{color:#edf3f1}
+:root[data-theme="dark"] .quick-access{background:#17272b;border-color:#3b5050}
+:root[data-theme="dark"] .quick-grid a{background:#101b1e;border-color:#3b5050;color:#edf3f1}
+:root[data-theme="dark"] .gold-btn{background:#8bc8a8;color:#102d27;border:1px solid #8bc8a8}
+:root[data-theme="dark"] .outline-btn{color:#d4e8dc;border-color:#8bc8a8;background:#17272b}
+.gold-btn,.light-btn,.outline-btn{font-family:"DM Sans",Arial,sans-serif;font-weight:700;min-height:44px}
