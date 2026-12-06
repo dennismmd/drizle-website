@@ -104,3 +104,37 @@
   left:var(--dz-left)!important;
   top:var(--dz-top)!important;
 }
+
+
+/* Drizle form and choice controls — consistent, polished on every page. */
+.dz-sec .dz-card{padding:clamp(1rem,3vw,1.6rem);border-radius:1.15rem;box-shadow:0 12px 32px #082f3810}
+.dz-opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem}
+.dz-sec .dz-opt{
+ min-height:54px;padding:.85rem 1.1rem;border:1px solid #c8d9d8;border-radius:999px;
+ background:#fff;color:#12343b;font:600 14px/1.35 "DM Sans",Arial,sans-serif;
+ box-shadow:0 3px 10px #062c3810;transition:background .18s,border-color .18s,transform .18s;
+}
+.dz-sec .dz-opt:hover{border-color:#0b6685;background:#eef8f8;transform:translateY(-1px)}
+.dz-sec .dz-opt:focus-visible,.dz-sec .dz-chip:focus-visible{outline:3px solid #e7b957;outline-offset:3px}
+.dz-sec .dz-chip{padding:.6rem 1rem;border-radius:999px;background:#fff;color:#12343b;font:600 13px "DM Sans",Arial,sans-serif}
+.dz-sec .dz-chip[aria-pressed=true]{background:#0b6685;color:#fff;border-color:#0b6685}
+.dz-form{display:grid;grid-template-columns:1fr;gap:.8rem;max-width:38rem}
+.dz-form .dz-email-label{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:-.45rem}
+.dz-form input[type=email]{
+ width:100%;min-height:50px;padding:.85rem 1rem;border:1px solid #b8cccb;border-radius:12px;
+ background:#fff;color:#173239;font:500 15px "DM Sans",Arial,sans-serif;box-shadow:inset 0 1px 2px #062c3808;
+}
+.dz-form input[type=email]:focus{outline:3px solid #0b668533;border-color:#0b6685}
+.dz-form .dz-consent{display:flex;align-items:flex-start;gap:.7rem;font-size:13px;line-height:1.55;color:var(--muted)}
+.dz-form .dz-consent input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:0 0 21px;width:21px;height:21px;margin:1px 0 0;border:1.5px solid #78908f;border-radius:6px;background:#fff;cursor:pointer;position:relative}
+.dz-form .dz-consent input[type=checkbox]:checked{background:#0b6685;border-color:#0b6685}
+.dz-form .dz-consent input[type=checkbox]:checked:after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid white;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.dz-form .dz-consent a{font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.dz-form .dz-btn{justify-self:start;min-height:48px;padding:.8rem 1.4rem;border:0;border-radius:999px;font:700 14px "DM Sans",Arial,sans-serif;cursor:pointer}
+.dz-bar .dz-contact-toggle{border-radius:50%;background:#062f3b;color:#fff;border:1px solid #e7b957;box-shadow:0 8px 22px #001a2260}
+.dz-bar .dz-contact-options a{font-family:"DM Sans",Arial,sans-serif}
+@media(max-width:600px){
+ .dz-opts{grid-template-columns:1fr}
+ .dz-sec .dz-opt{width:100%;text-align:center}
+ .dz-form .dz-btn{width:100%;justify-self:stretch}
+}
