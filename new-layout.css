@@ -28,7 +28,11 @@
 .kenya-flag svg{width:36px;height:25px;display:block;filter:drop-shadow(0 1px 2px #0006)}
 @media(max-width:650px){.dz-bar{bottom:calc(5.1rem + env(safe-area-inset-bottom,0px))!important}.footer-bottom{padding-bottom:12px}.social-pill{padding:7px 10px}.footer-photo{background-position:60% center}}
 
-/* Recognisable Kenyan flag mark in the primary navigation */
-.flag{width:22px;height:15px;margin-right:7px;box-shadow:0 1px 2px #0004}
-.flag:before{content:"";position:absolute;left:8px;top:2px;width:6px;height:10px;background:#b51f2a;border:1px solid #fff;border-radius:45% 45% 40% 40%;box-shadow:0 0 0 1px #111}
-.flag:after{left:10px;top:1px;width:2px;height:12px;border-left:1px solid #fff;border-right:1px solid #fff;border-radius:50%;box-shadow:-2px 1px 0 -1px #fff,2px 1px 0 -1px #fff}
+
+.site-header{background:#062c38 url("https://images.unsplash.com/photo-1785174566509-efba54891350?auto=format&fit=crop&w=2200&q=88") center 43%/cover no-repeat}
+.site-header:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#031f2bea,#062c38c9 55%,#062c3888);pointer-events:none}
+.site-header .header-main,.site-header .main-nav{position:relative;z-index:1}.main-nav{border-top:1px solid #ffffff20}
+.kenya-mark{display:inline-block;width:24px;height:27px;vertical-align:middle;flex:0 0 auto;filter:drop-shadow(0 1px 2px #0005)}
+.nav-kenya-mark{margin-right:7px}.footer-kenya-mark{width:36px;height:40px}
+.social-pill svg{width:17px;height:17px;display:block;flex:0 0 auto}.social-pill{gap:8px}
+@media(max-width:650px){.site-header{background-position:58% center}.header-main{background:#062c38a8}.dz-bar{bottom:calc(6.25rem + env(safe-area-inset-bottom,0px))!important}.dz-bar a{min-height:38px;padding:.55rem .75rem;font-size:12px}}
