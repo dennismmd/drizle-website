@@ -14,3 +14,16 @@
 :root[data-theme="light"] .quick-grid small,:root[data-theme="light"] .values span,:root[data-theme="light"] .section-heading p:not(.eyebrow),:root[data-theme="light"] .who-copy>p:not(.eyebrow){color:var(--muted)}
 :root[data-theme="light"] .values b{color:var(--ink)}
 :root[data-theme="light"] .outline-btn{color:#72551e;border-color:#a8874a}
+
+.site-header{z-index:1200}
+#find-trip,#newsletter,#dz-map{position:relative;z-index:0}
+#dz-map{isolation:isolate}
+.footer-photo{position:relative;isolation:isolate;overflow:hidden;background:#052936 url("https://images.unsplash.com/photo-1651860282131-e3257674ccd1?auto=format&fit=crop&w=2200&q=88") center 48%/cover no-repeat}
+.footer-photo:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,#031f2bee,#062c38e8 55%,#062c38b8)}
+.footer-main,.footer-bottom{position:relative;z-index:1}
+.social{display:flex;gap:8px;flex-wrap:wrap}
+.social-pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #ffffff55;border-radius:999px;padding:7px 12px;background:#ffffff12;color:#fff!important;font-size:10px;font-weight:600}
+.social-pill:hover{background:#ffffff28}
+.kenya-flag{display:inline-flex;width:36px;height:25px;align-items:center;justify-content:center;flex:0 0 auto;background:transparent!important;border-radius:0!important}
+.kenya-flag svg{width:36px;height:25px;display:block;filter:drop-shadow(0 1px 2px #0006)}
+@media(max-width:650px){.dz-bar{bottom:calc(5.1rem + env(safe-area-inset-bottom,0px))!important}.footer-bottom{padding-bottom:12px}.social-pill{padding:7px 10px}.footer-photo{background-position:60% center}}
