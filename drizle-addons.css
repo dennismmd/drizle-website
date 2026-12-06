@@ -92,9 +92,9 @@
 .dz-contact-toggle:active{cursor:grabbing}
 .dz-contact-toggle svg{display:block;pointer-events:none}
 .dz-bar.menu-below{flex-direction:column-reverse!important}
-.dz-bar.menu-left{align-items:flex-start!important}
-.dz-bar.menu-left .dz-contact-options{align-items:flex-start}
-.dz-bar.menu-left .dz-contact-options a{align-self:flex-start}
+.dz-bar.menu-left{align-items:flex-end!important}
+.dz-bar.menu-left .dz-contact-options{align-items:flex-end}
+.dz-bar.menu-left .dz-contact-options a{align-self:flex-end}
 
 
 /* Drag positioning must override the fixed corner defaults above. */
