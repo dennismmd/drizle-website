@@ -86,3 +86,11 @@ These photographs are served from Unsplash's image CDN at a 2200px requested wid
 - **Mount Kenya hiking experience** — Michael Odida. [Photo](https://unsplash.com/photos/hiker-sitting-on-a-stone-sign-at-marangu-gate-AhhZlxHx2-M).
 
 Unsplash License: https://unsplash.com/license
+
+
+## Additional page-banner photography
+- Events page banner (hot-air balloon / open-air event atmosphere): Unsplash image source — https://unsplash.com/photos/1f2828052ddc
+- About DRIZLE page banner (Mount Kenya / mountain landscape): Unsplash image source — https://unsplash.com/photos/efba54891350
+- Partners page banner (people collaborating): Unsplash image source — https://unsplash.com/photos/1521737711867-e3b97375f902
+- Journal page banner (writing and editorial workspace): Unsplash image source — https://unsplash.com/photos/1499750310107-5fef28a66643
+All banner photographs are loaded from the Unsplash image CDN. Please retain the photographer/source credit links when reusing them.
