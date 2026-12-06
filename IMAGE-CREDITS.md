@@ -108,3 +108,14 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - **Bukusu celebrating happily in Bungoma 02.jpg** — Wikimedia Commons, [source and reuse information](https://commons.wikimedia.org/wiki/File:Bukusu_celebrating_happily_in_Bungoma_02.jpg).
 - **Kenyan Traditional Dancers, Mijikenda Tribe, Kaya 11-27-25.jpg** — Wikimedia Commons, [source and reuse information](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg).
 - **Kenyan Cultural Dance.jpg** — Jnncreatives, Wikimedia Commons, CC BY-SA 4.0, [source](https://commons.wikimedia.org/wiki/File:Kenyan_Cultural_Dance.jpg).
+
+## New About and Events slideshow photographs
+- Maasai Mara sunset landscape — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sunset_and_clouds_over_Maasai_Mara_savanna_landscape,_Kenya.jpg), Daniel Case, CC BY-SA 4.0 / GFDL.
+- Hot-air balloons above the Mara River — [Wikimedia Commons aerial photographs category](https://commons.wikimedia.org/wiki/Category:Aerial_photographs_of_Kenya).
+- Flamingos at Lake Nakuru — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flamingoes-Lake_Nakuru.jpg), Lyfec.
+- Nairobi panorama — [Wikimedia Commons panoramas category](https://commons.wikimedia.org/wiki/Category:Panoramas_of_Kenya).
+- Amboseli aerial landscape — [Wikimedia Commons aerial photographs category](https://commons.wikimedia.org/wiki/Category:Aerial_photographs_of_Kenya).
+- Safari Rally Kenya action photograph — [Motorsport.com](https://www.motorsport.com/wrc/news/neuville-questions-10s-penalty-after-safari-rally-kenya-jump-start/10705580/).
+- Lamu Cultural Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-lamu-cultural-festival/).
+- Lewa Safari Marathon — [My Best Runs](https://mybestruns.com/running-news.php?r=SafaricomLewaMarathon).
+- Koroga Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-the-koroga-festival/).
