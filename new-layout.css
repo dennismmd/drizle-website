@@ -244,21 +244,52 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
 .drizle-christmas-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
 
 
-/* Refined hero message and clean footer framing */
+
+/* Homepage welcome panel: translucent, elegant and paired with the main slide. */
 .hero-stage{position:relative}
-.hero-seasonal-pair{position:absolute;z-index:5;left:clamp(24px,6vw,84px);right:clamp(24px,6vw,84px);bottom:58px;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;pointer-events:none}
-.hero-seasonal-pair h2{margin:0;color:#fff;font:600 clamp(23px,3vw,38px)/1.08 var(--serif);text-shadow:0 2px 16px #001a22}
-.hero-seasonal-pair h2 em{color:#e5c27d;font-style:normal}
-.hero-seasonal-pair p{margin:0;max-width:330px;color:#fff;text-align:right;font:500 clamp(15px,1.5vw,19px)/1.35 var(--sans);text-shadow:0 2px 12px #001a22}
-.footer-main{position:relative;grid-template-columns:minmax(220px,1fr) minmax(300px,1.35fr) minmax(210px,1fr);padding-left:54px;padding-right:54px}
-.footer-main:before,.footer-main:after{content:"";position:absolute;top:22%;bottom:22%;width:25px;opacity:.78;background:repeating-linear-gradient(125deg,transparent 0 7px,#c5a56e 7px 9px,transparent 9px 16px);pointer-events:none}
-.footer-main:before{left:8px}
-.footer-main:after{right:8px}
-@media(max-width:850px){.footer-main{padding-left:42px;padding-right:42px}.footer-main:before{left:4px}.footer-main:after{right:4px}}
+.hero-welcome-panel{position:absolute;z-index:6;top:50%;right:clamp(26px,7vw,100px);transform:translateY(-50%);width:min(36%,430px);padding:26px 30px 30px;background:rgba(245,249,245,.76);border:1px solid rgba(255,255,255,.68);border-radius:3px;box-shadow:0 12px 40px rgba(0,25,20,.13);backdrop-filter:blur(7px);pointer-events:none}
+.hero-welcome-panel h2{margin:0;color:#123e32;font:500 clamp(30px,3.5vw,49px)/1.08 var(--serif);letter-spacing:-.025em}
+.hero-welcome-panel p{display:table;position:relative;margin:13px 0 0;color:#244b3e;font:500 clamp(15px,1.45vw,19px)/1.35 var(--serif);font-style:italic}
+.hero-welcome-panel p:after{content:"";position:absolute;left:0;right:-8px;bottom:-9px;height:8px;border-bottom:2px solid #b58d4d;border-radius:50%;transform:rotate(-2deg)}
+.hero-slide:first-child .hero-copy h1{max-width:560px}
+.hero-slide:first-child .hero-copy h1 em{font-style:normal;color:#e8c77f}
+/* Three clear footer zones with a single slash-style divider between them. */
+.site-footer{background:#104b3c;color:#f2f5ef}
+.footer-main{max-width:1280px;margin:0 auto;padding:38px 44px 30px;display:grid;grid-template-columns:minmax(220px,1fr) minmax(300px,1.35fr) minmax(210px,1fr);align-items:center;gap:0}
+.footer-main>div{min-width:0}
+.footer-connect{padding-right:30px}
+.footer-connect h2{font:600 19px/1.25 var(--serif);margin:0 0 9px;color:#fff}
+.footer-connect p{font-size:12px;line-height:1.65;margin:0;color:#d4e2d9;max-width:290px}
+.footer-social{height:100%;display:flex;align-items:center;justify-content:center;padding:4px 28px;border-left:1px solid rgba(239,245,239,.42);border-right:1px solid rgba(239,245,239,.42);position:relative}
+.footer-social:before,.footer-social:after{content:"";position:absolute;top:12%;height:76%;width:2px;background:#d4b477}
+.footer-social:before{left:-2px;transform:skew(-17deg)}
+.footer-social:after{right:-2px;transform:skew(-17deg)}
+.footer-social .social{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.footer-signature{text-align:right;padding-left:30px;display:flex;flex-direction:column;gap:7px}
+.footer-signature strong{font:500 25px/1.1 var(--serif);color:#fff}
+.footer-signature span{font-size:11px;letter-spacing:.035em;color:#d4e2d9}
+.footer-bottom{max-width:1280px;margin:auto;border-top:1px solid #ffffff35;padding:14px 44px 0;display:flex;justify-content:space-between;gap:14px;color:#d4e2d9;font-size:10px}
+.social-pill svg{flex:0 0 17px}
+.social-instagram svg{color:#f17ca0}.social-tiktok svg{color:#fff}.social-youtube svg{color:#ff5555}
+.social-facebook svg{color:#8bbaff}.social-whatsapp svg{color:#6fe09a}.social-call svg{color:#f2d080}.social-email svg{color:#a9d8f4}
+@media(max-width:850px){
+ .hero-welcome-panel{right:24px;width:39%;padding:20px}
+ .footer-main{grid-template-columns:1fr 1.3fr 1fr;padding:30px 24px;gap:0}
+ .footer-connect{padding-right:18px}
+ .footer-social{padding:4px 17px}
+ .footer-signature{padding-left:18px}
+ .footer-bottom{padding-left:24px;padding-right:24px}
+}
 @media(max-width:650px){
- .hero-seasonal-pair{left:18px;right:18px;bottom:52px;gap:12px;align-items:flex-end}
- .hero-seasonal-pair h2{font-size:21px;max-width:48%}
- .hero-seasonal-pair p{font-size:12px;max-width:48%}
- .footer-main{padding:26px 34px 18px}
- .footer-main:before,.footer-main:after{top:12%;bottom:12%;width:17px}
+ .hero-welcome-panel{top:auto;right:18px;bottom:76px;transform:none;width:min(58%,270px);padding:14px 16px 18px;background:rgba(245,249,245,.82)}
+ .hero-welcome-panel h2{font-size:27px}
+ .hero-welcome-panel p{font-size:13px;margin-top:8px}
+ .footer-main{grid-template-columns:1fr;text-align:center;padding:27px 20px 20px;gap:20px}
+ .footer-connect{padding:0}
+ .footer-connect p{margin:0 auto}
+ .footer-social{border:0;border-top:1px solid #ffffff40;border-bottom:1px solid #ffffff40;padding:18px 4px}
+ .footer-social:before,.footer-social:after{display:none}
+ .footer-social .social{gap:8px}
+ .footer-signature{text-align:center;padding:0}
+ .footer-bottom{flex-direction:column;align-items:center;text-align:center;padding:13px 16px 0}
 }
