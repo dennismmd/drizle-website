@@ -2,44 +2,7 @@
 (function(){'use strict';var phone='+254182766481',email='hello.drizle@gmail.com';
 function node(t,a,h){var e=document.createElement(t);Object.keys(a||{}).forEach(function(k){e.setAttribute(k,a[k])});if(h!==undefined)e.innerHTML=h;return e}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var bar=node('nav',{class:'dz-bar','aria-label':'Quick contact'});
-bar.innerHTML='<div class="dz-contact-options" id="dz-contact-options"><a class="wa" href="https://wa.me/254182766481" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span> WhatsApp</a><a class="enq" href="#contact"><span aria-hidden="true">✉</span> Enquire</a></div><button class="dz-contact-toggle" type="button" aria-label="Open contact options" aria-expanded="false" aria-controls="dz-contact-options"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 18a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.2 3.2 2 2 0 0 1 4.2 1h3a2 2 0 0 1 2 1.7l.5 2.7a2 2 0 0 1-.6 1.9L7.8 8.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.9-.6l2.7.5a2 2 0 0 1 1.7 2z"/></svg></button>';
-document.body.appendChild(bar);
-var contactToggle=bar.querySelector('.dz-contact-toggle');
-function closeContact(){bar.classList.remove('is-open');contactToggle.setAttribute('aria-expanded','false');contactToggle.setAttribute('aria-label','Open contact options')}
-contactToggle.addEventListener('click',function(){var open=bar.classList.toggle('is-open');contactToggle.setAttribute('aria-expanded',String(open));contactToggle.setAttribute('aria-label',open?'Close contact options':'Open contact options')});
-bar.querySelectorAll('.dz-contact-options a').forEach(function(a){a.addEventListener('click',closeContact)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeContact()});
-document.addEventListener('click',function(e){if(!bar.contains(e.target))closeContact()});
-/* The contact launcher is global; homepage-only add-ons start after its drag handlers. */
-/* Drag the contact launcher anywhere; remember its position on this device. */
-var dragMoved=false,dragStart=null,dragOffset=null,positionKey='drizle-contact-position-v1';
-function clamp(v,min,max){return Math.max(min,Math.min(max,v))}
-function placeContact(x,y){
- var size=contactToggle.getBoundingClientRect(),w=size.width||56,h=size.height||56;
- var left=clamp(x,8,window.innerWidth-w-8),top=clamp(y,8,window.innerHeight-h-8);
- bar.classList.add('dz-user-positioned');bar.style.setProperty('--dz-left',left+'px');bar.style.setProperty('--dz-top',top+'px');
- bar.classList.toggle('menu-left',left>window.innerWidth/2);
- bar.classList.toggle('menu-right',left<=window.innerWidth/2);
- try{localStorage.setItem(positionKey,JSON.stringify({left:left,top:top}))}catch(e){}
-}
-function snapContact(){var r=contactToggle.getBoundingClientRect(),edge=window.innerWidth-r.width-8;placeContact(r.left<window.innerWidth/2?8:edge,r.top)}
-try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top)){placeContact(saved.left,saved.top);if(window.innerWidth<=700)snapContact()}else if(window.innerWidth<=700){var initial=contactToggle.getBoundingClientRect();placeContact(initial.left,initial.top)}}catch(e){}
-contactToggle.addEventListener('pointerdown',function(e){
- if(e.button!==undefined&&e.button!==0)return;
- dragMoved=false;dragStart={x:e.clientX,y:e.clientY};var r=contactToggle.getBoundingClientRect();dragOffset={x:e.clientX-r.left,y:e.clientY-r.top};
- contactToggle.setPointerCapture(e.pointerId);
-});
-contactToggle.addEventListener('pointermove',function(e){
- if(!dragStart)return;
- var dx=e.clientX-dragStart.x,dy=e.clientY-dragStart.y;
- if(!dragMoved&&Math.hypot(dx,dy)<7)return;
- dragMoved=true;placeContact(e.clientX-dragOffset.x,e.clientY-dragOffset.y);
-});
-function endDrag(){if(dragMoved){if(window.innerWidth<=700)snapContact();contactToggle.dataset.dragged='1';setTimeout(function(){delete contactToggle.dataset.dragged},350)}dragStart=null;dragOffset=null}
-contactToggle.addEventListener('pointerup',endDrag);contactToggle.addEventListener('pointercancel',endDrag);
-contactToggle.addEventListener('click',function(e){if(contactToggle.dataset.dragged){e.preventDefault();e.stopImmediatePropagation();delete contactToggle.dataset.dragged}},true);
-window.addEventListener('resize',function(){if(bar.classList.contains('dz-user-positioned')){var r=contactToggle.getBoundingClientRect();placeContact(r.left,r.top)}});
+/* Floating contact launcher removed; use footer and Contact navigation. */
 if(document.querySelector('.exp-header')||!document.getElementById('explore'))return;
 var section=node('section',{class:'dz-sec',id:'find-trip'});section.innerHTML='<div class="dz-wrap"><h2>Find your <em>Kenya trip</em></h2><p class="dz-lead">Choose the experience you want and discover places to explore.</p><div class="dz-card" id="dz-quiz" aria-live="polite"></div><div class="dz-chips" id="dz-chips"></div><div id="dz-map"><p class="dz-note">The map loads when you reach this section.</p></div><p class="dz-note">Map data © OpenStreetMap contributors. Locations are approximate.</p></div>';var anchor=document.getElementById('explore');if(anchor)anchor.closest('section').before(section);else document.querySelector('footer').before(section);
 var places=[['Maasai Mara','wild','guides/maasai-mara.html',-1.5,35.14],['Amboseli','wild','guides/amboseli.html',-2.65,37.26],['Tsavo','wild','guides/tsavo.html',-3,38.5],['Lake Nakuru','wild','guides/lake-nakuru.html',-.37,36.08],['Samburu','wild','guides/samburu.html',.57,37.55],['Diani Beach','coast','guides/diani-beach.html',-4.32,39.58],['Watamu','coast','guides/watamu.html',-3.35,40.02],['Lamu','coast','guides/lamu.html',-2.2,40.85],['Malindi','coast','guides/malindi.html',-3.22,40.12],['Mombasa','coast','guides/mombasa.html',-4.04,39.67],['Kerio Valley','nature','guides/kerio-valley.html',.6,35.6],['Mount Kenya','nature','guides/mount-kenya.html',-.15,37.31],['Hell’s Gate','nature','guides/hells-gate.html',-.9,36.32],['Lake Naivasha','nature','guides/lake-naivasha.html',-.77,36.35],['Aberdare','nature','guides/aberdare.html',-.4,36.7],['Nairobi National Museums','culture','guides/nairobi-museums.html',-1.274,36.814],['Lamu Old Town','culture','guides/lamu-old-town.html',-2.27,40.9],['Fort Jesus','culture','guides/fort-jesus.html',-4.063,39.68],['Bomas of Kenya','culture','guides/bomas-of-kenya.html',-1.34,36.76],['Maasai cultural experiences','culture','guides/maasai-cultural-experiences.html',-1.9,36.6]];
