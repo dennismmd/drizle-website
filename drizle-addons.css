@@ -156,3 +156,46 @@
 
 
 
+
+.dz-bar{display:none!important}
+.winter-snow{position:fixed;inset:0;z-index:1000;pointer-events:none;overflow:hidden}
+.winter-snow span{position:absolute;top:-30px;left:var(--x);font-size:var(--s);color:#eaf6ff;text-shadow:0 1px 5px #46739a88;opacity:.85;animation:drizle-snowfall var(--t) linear var(--d) infinite}
+.winter-snow span:nth-child(1){--x:0%;--s:12px;--t:12s;--d:-0s
+.winter-snow span:nth-child(2){--x:37%;--s:19px;--t:17s;--d:-3s
+.winter-snow span:nth-child(3){--x:74%;--s:26px;--t:22s;--d:-6s
+.winter-snow span:nth-child(4){--x:11%;--s:18px;--t:14s;--d:-9s
+.winter-snow span:nth-child(5){--x:48%;--s:25px;--t:19s;--d:-12s
+.winter-snow span:nth-child(6){--x:85%;--s:17px;--t:24s;--d:-15s
+.winter-snow span:nth-child(7){--x:22%;--s:24px;--t:16s;--d:-18s
+.winter-snow span:nth-child(8){--x:59%;--s:16px;--t:21s;--d:-1s
+.winter-snow span:nth-child(9){--x:96%;--s:23px;--t:13s;--d:-4s
+.winter-snow span:nth-child(10){--x:33%;--s:15px;--t:18s;--d:-7s
+.winter-snow span:nth-child(11){--x:70%;--s:22px;--t:23s;--d:-10s
+.winter-snow span:nth-child(12){--x:7%;--s:14px;--t:15s;--d:-13s
+.winter-snow span:nth-child(13){--x:44%;--s:21px;--t:20s;--d:-16s
+.winter-snow span:nth-child(14){--x:81%;--s:13px;--t:12s;--d:-19s
+.winter-snow span:nth-child(15){--x:18%;--s:20px;--t:17s;--d:-2s
+.winter-snow span:nth-child(16){--x:55%;--s:12px;--t:22s;--d:-5s
+.winter-snow span:nth-child(17){--x:92%;--s:19px;--t:14s;--d:-8s
+.winter-snow span:nth-child(18){--x:29%;--s:26px;--t:19s;--d:-11s
+.winter-snow span:nth-child(19){--x:66%;--s:18px;--t:24s;--d:-14s
+.winter-snow span:nth-child(20){--x:3%;--s:25px;--t:16s;--d:-17s
+.winter-snow span:nth-child(21){--x:40%;--s:17px;--t:21s;--d:-0s
+.winter-snow span:nth-child(22){--x:77%;--s:24px;--t:13s;--d:-3s
+.winter-snow span:nth-child(23){--x:14%;--s:16px;--t:18s;--d:-6s
+.winter-snow span:nth-child(24){--x:51%;--s:23px;--t:23s;--d:-9s
+@keyframes drizle-snowfall{0%{transform:translate3d(0,-5vh,0) rotate(0)}50%{transform:translate3d(18px,50vh,0) rotate(180deg)}100%{transform:translate3d(-12px,105vh,0) rotate(360deg)}}
+.santa-flight{position:fixed;top:105px;left:0;width:100%;height:100px;z-index:1002;pointer-events:none;overflow:visible}
+.santa-team{position:absolute;left:-230px;top:0;white-space:nowrap;font-size:clamp(30px,4vw,46px);line-height:1;filter:drop-shadow(0 2px 3px #26374799);animation:drizle-santa-cross 18s linear infinite,drizle-santa-wave 3s ease-in-out infinite}
+@keyframes drizle-santa-cross{from{left:-230px}to{left:calc(100vw + 240px)}}
+@keyframes drizle-santa-wave{0%,100%{transform:translateY(0) rotate(-3deg)}25%{transform:translateY(28px) rotate(3deg)}50%{transform:translateY(2px) rotate(-2deg)}75%{transform:translateY(25px) rotate(2deg)}}
+.santa-gifts{position:fixed;inset:0;z-index:1001;pointer-events:none;overflow:hidden}
+.santa-gifts span{position:absolute;top:170px;left:var(--gx);font-size:25px;opacity:0;animation:drizle-gift-fall 18s linear var(--gd) infinite}
+.santa-gifts span:nth-child(1){--gx:15%;--gd:3s
+.santa-gifts span:nth-child(2){--gx:32%;--gd:5.7s
+.santa-gifts span:nth-child(3){--gx:49%;--gd:8.4s
+.santa-gifts span:nth-child(4){--gx:66%;--gd:11.100000000000001s
+.santa-gifts span:nth-child(5){--gx:83%;--gd:13.8s
+@keyframes drizle-gift-fall{0%,15%{opacity:0;transform:translateY(-15px) rotate(0)}18%{opacity:1}90%{opacity:1;transform:translateY(calc(100vh - 190px)) rotate(250deg)}100%{opacity:0;transform:translateY(100vh) rotate(300deg)}}
+@media(max-width:700px){.santa-flight{top:95px}.santa-team{font-size:30px}.santa-gifts span{top:150px;font-size:21px}}
+@media(prefers-reduced-motion:reduce){.winter-snow,.santa-flight,.santa-gifts{display:none}}
