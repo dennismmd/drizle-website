@@ -242,3 +242,23 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
 @media(max-width:850px){.footer-main{grid-template-columns:1fr 1fr;gap:18px}.footer-social{grid-column:1/-1;grid-row:2}.footer-signature{text-align:right}.footer-social .social{justify-content:flex-start}}
 @media(max-width:600px){.destination-intro{padding:30px 16px 8px}.destination-intro>p{font-size:12px;line-height:1.6}.footer-main{grid-template-columns:1fr;text-align:center;padding:26px 16px 18px;gap:16px}.footer-connect p{margin:0 auto}.footer-social{grid-column:auto;grid-row:auto}.footer-social .social{justify-content:center;gap:8px}.footer-signature{text-align:center}.footer-bottom{flex-direction:column;align-items:center;text-align:center;gap:7px}}
 .drizle-christmas-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
+
+
+/* Refined hero message and clean footer framing */
+.hero-stage{position:relative}
+.hero-seasonal-pair{position:absolute;z-index:5;left:clamp(24px,6vw,84px);right:clamp(24px,6vw,84px);bottom:58px;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;pointer-events:none}
+.hero-seasonal-pair h2{margin:0;color:#fff;font:600 clamp(23px,3vw,38px)/1.08 var(--serif);text-shadow:0 2px 16px #001a22}
+.hero-seasonal-pair h2 em{color:#e5c27d;font-style:normal}
+.hero-seasonal-pair p{margin:0;max-width:330px;color:#fff;text-align:right;font:500 clamp(15px,1.5vw,19px)/1.35 var(--sans);text-shadow:0 2px 12px #001a22}
+.footer-main{position:relative;grid-template-columns:minmax(220px,1fr) minmax(300px,1.35fr) minmax(210px,1fr);padding-left:54px;padding-right:54px}
+.footer-main:before,.footer-main:after{content:"";position:absolute;top:22%;bottom:22%;width:25px;opacity:.78;background:repeating-linear-gradient(125deg,transparent 0 7px,#c5a56e 7px 9px,transparent 9px 16px);pointer-events:none}
+.footer-main:before{left:8px}
+.footer-main:after{right:8px}
+@media(max-width:850px){.footer-main{padding-left:42px;padding-right:42px}.footer-main:before{left:4px}.footer-main:after{right:4px}}
+@media(max-width:650px){
+ .hero-seasonal-pair{left:18px;right:18px;bottom:52px;gap:12px;align-items:flex-end}
+ .hero-seasonal-pair h2{font-size:21px;max-width:48%}
+ .hero-seasonal-pair p{font-size:12px;max-width:48%}
+ .footer-main{padding:26px 34px 18px}
+ .footer-main:before,.footer-main:after{top:12%;bottom:12%;width:17px}
+}
