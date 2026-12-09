@@ -19,11 +19,12 @@ function placeContact(x,y){
  var size=contactToggle.getBoundingClientRect(),w=size.width||56,h=size.height||56;
  var left=clamp(x,8,window.innerWidth-w-8),top=clamp(y,8,window.innerHeight-h-8);
  bar.classList.add('dz-user-positioned');bar.style.setProperty('--dz-left',left+'px');bar.style.setProperty('--dz-top',top+'px');
- bar.classList.toggle('menu-below',top<window.innerHeight/2);
  bar.classList.toggle('menu-left',left>window.innerWidth/2);
+ bar.classList.toggle('menu-right',left<=window.innerWidth/2);
  try{localStorage.setItem(positionKey,JSON.stringify({left:left,top:top}))}catch(e){}
 }
-try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top))placeContact(saved.left,saved.top)}catch(e){}
+function snapContact(){var r=contactToggle.getBoundingClientRect(),edge=window.innerWidth-r.width-8;placeContact(r.left<window.innerWidth/2?8:edge,r.top)}
+try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top)){placeContact(saved.left,saved.top);if(window.innerWidth<=700)snapContact()}}catch(e){}
 contactToggle.addEventListener('pointerdown',function(e){
  if(e.button!==undefined&&e.button!==0)return;
  dragMoved=false;dragStart={x:e.clientX,y:e.clientY};var r=contactToggle.getBoundingClientRect();dragOffset={x:e.clientX-r.left,y:e.clientY-r.top};
@@ -35,7 +36,7 @@ contactToggle.addEventListener('pointermove',function(e){
  if(!dragMoved&&Math.hypot(dx,dy)<7)return;
  dragMoved=true;placeContact(e.clientX-dragOffset.x,e.clientY-dragOffset.y);
 });
-function endDrag(){if(dragMoved){contactToggle.dataset.dragged='1';setTimeout(function(){delete contactToggle.dataset.dragged},350)}dragStart=null;dragOffset=null}
+function endDrag(){if(dragMoved){if(window.innerWidth<=700)snapContact();contactToggle.dataset.dragged='1';setTimeout(function(){delete contactToggle.dataset.dragged},350)}dragStart=null;dragOffset=null}
 contactToggle.addEventListener('pointerup',endDrag);contactToggle.addEventListener('pointercancel',endDrag);
 contactToggle.addEventListener('click',function(e){if(contactToggle.dataset.dragged){e.preventDefault();e.stopImmediatePropagation();delete contactToggle.dataset.dragged}},true);
 window.addEventListener('resize',function(){if(bar.classList.contains('dz-user-positioned')){var r=contactToggle.getBoundingClientRect();placeContact(r.left,r.top)}});
