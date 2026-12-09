@@ -23,6 +23,7 @@ ARCHIVE = NEWS / "archive.json"
 MAX_PER_SOURCE = 12
 MAX_TOTAL = 150
 LOOKBACK_DAYS = 180
+ARCHIVE_AFTER_DAYS = 30
 
 
 def clean(value):
@@ -93,6 +94,7 @@ def parse_feed(raw):
 def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     cutoff = today - datetime.timedelta(days=LOOKBACK_DAYS)
+    active_cutoff = today - datetime.timedelta(days=ARCHIVE_AFTER_DAYS)
     existing = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
     archived = json.loads(ARCHIVE.read_text(encoding="utf-8")) if ARCHIVE.exists() else []
     if not isinstance(existing, list):
@@ -120,7 +122,7 @@ def main():
         item["date"] = date.isoformat()
         item["source_url"] = link
         known.add(link)
-        if date < cutoff:
+        if date < active_cutoff:
             archive_by_link[link] = item
         elif date <= today:
             retained.append(item)
@@ -162,14 +164,18 @@ def main():
             if keywords and not any(word in haystack for word in keywords):
                 continue
 
-            added.append({
+            record = {
                 "title": title,
                 "source": publisher or "Original publisher",
                 "source_url": link,
                 "date": date.isoformat(),
                 "summary": "Open the original publisher’s report for the full story and context.",
                 "path": ""
-            })
+            }
+            if date < active_cutoff:
+                archive_by_link[link] = record
+            else:
+                added.append(record)
             known.add(link)
             count += 1
 
