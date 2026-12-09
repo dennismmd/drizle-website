@@ -155,9 +155,10 @@
 }
 
 
-/* Winter snowfall: decorative overlay inspired by animated winter scenes. */
-.winter-snow{position:fixed;inset:0;z-index:80;overflow:hidden;pointer-events:none;contain:strict}
-.winter-snow span{position:absolute;top:-8vh;left:var(--x);color:rgba(205,229,255,.9);font-size:var(--size);line-height:1;text-shadow:0 1px 5px rgba(110,160,205,.28);opacity:var(--opacity);animation:snowfall var(--duration) linear var(--delay) infinite}
+
+/* Seasonal winter scene: snowfall from the top and Santa's wavy header fly-by. */
+.winter-snow{position:fixed;inset:0;z-index:1100;overflow:hidden;pointer-events:none;contain:strict}
+.winter-snow span{position:absolute;top:-8vh;left:var(--x);color:rgba(218,237,255,.94);font-size:var(--size);line-height:1;text-shadow:0 1px 5px rgba(110,160,205,.3);opacity:var(--opacity);animation:snowfall var(--duration) linear var(--delay) infinite}
 .winter-snow span:nth-child(1){--x:4%;--size:17px;--duration:15s;--delay:-3s;--opacity:.75}
 .winter-snow span:nth-child(2){--x:10%;--size:12px;--duration:19s;--delay:-12s;--opacity:.6}
 .winter-snow span:nth-child(3){--x:17%;--size:22px;--duration:22s;--delay:-7s;--opacity:.8}
@@ -177,4 +178,17 @@
 .winter-snow span:nth-child(17){--x:14%;--size:10px;--duration:14s;--delay:-1s;--opacity:.45}
 .winter-snow span:nth-child(18){--x:74%;--size:10px;--duration:15s;--delay:-7s;--opacity:.5}
 @keyframes snowfall{0%{transform:translate3d(0,-8vh,0) rotate(0deg)}25%{transform:translate3d(18px,25vh,0) rotate(90deg)}50%{transform:translate3d(-12px,52vh,0) rotate(180deg)}75%{transform:translate3d(16px,78vh,0) rotate(270deg)}100%{transform:translate3d(-8px,112vh,0) rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.winter-snow{display:none}}
+.santa-flight{position:fixed;top:clamp(76px,10vh,116px);left:0;width:100%;height:104px;z-index:1201;pointer-events:none;overflow:visible}
+.santa-team{position:absolute;left:-210px;top:0;white-space:nowrap;font-size:clamp(27px,4vw,43px);line-height:1;filter:drop-shadow(0 3px 3px #001a2260);animation:santa-cross 21s linear infinite,santa-bob 2.8s ease-in-out infinite}
+@keyframes santa-cross{from{left:-210px}to{left:calc(100vw + 220px)}}
+@keyframes santa-bob{0%,100%{transform:translateY(0) rotate(-3deg)}25%{transform:translateY(25px) rotate(2deg)}50%{transform:translateY(2px) rotate(-2deg)}75%{transform:translateY(28px) rotate(3deg)}}
+.santa-gifts{position:fixed;inset:0;z-index:1101;pointer-events:none;overflow:hidden}
+.santa-gifts span{position:absolute;top:clamp(145px,19vh,215px);left:var(--gift-x);font-size:clamp(19px,2.5vw,27px);opacity:0;filter:drop-shadow(0 2px 3px #001a2240);animation:gift-fall 21s linear var(--gift-delay) infinite}
+.santa-gifts span:nth-child(1){--gift-x:17%;--gift-delay:3.8s}
+.santa-gifts span:nth-child(2){--gift-x:34%;--gift-delay:6.8s}
+.santa-gifts span:nth-child(3){--gift-x:52%;--gift-delay:9.8s}
+.santa-gifts span:nth-child(4){--gift-x:70%;--gift-delay:12.8s}
+.santa-gifts span:nth-child(5){--gift-x:87%;--gift-delay:15.8s}
+@keyframes gift-fall{0%,14%{opacity:0;transform:translate3d(0,-12px,0) rotate(0)}17%{opacity:1}90%{opacity:.9;transform:translate3d(22px,calc(100vh - 240px),0) rotate(240deg)}100%{opacity:0;transform:translate3d(30px,100vh,0) rotate(300deg)}}
+@media(max-width:650px){.santa-flight{top:75px;height:75px}.santa-team{font-size:27px}.santa-gifts span{top:145px;font-size:19px}}
+@media(prefers-reduced-motion:reduce){.winter-snow,.santa-flight,.santa-gifts{display:none}}
