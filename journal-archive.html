@@ -7,7 +7,7 @@
 <title>Journal Archive | DRIZLE Travels</title>
 <link rel="canonical" href="https://drizle.online/journal-archive.html">
 <link rel="stylesheet" href="site.css">
-</head>
+<style>.archive-tools{max-width:760px;margin:24px 0 12px}.archive-tools label{display:block;font-weight:700;margin-bottom:7px}.archive-tools input{width:100%;padding:12px 14px;border:1px solid #b8c8c5;border-radius:8px;font:inherit;background:#fff;color:#18343a}</style></head>
 <body>
 <header class="site-head"><div class="inner">
 <a class="site-brand" href="index.html">DRIZLE <span style="font-weight:400">TRAVELS</span></a>
@@ -19,28 +19,9 @@
 <div class="page-hero"><p class="eyebrow">DRIZLE Journal Library</p><h1>Stories worth keeping.</h1><p>Browse older tourism headlines and travel updates. Each story links back to its original publisher.</p></div>
 <div class="notice">The archive preserves older Journal entries as the latest updates change. DRIZLE links to original publishers and does not reproduce full third-party articles.</div>
 <p><a class="btn o" href="journal.html">← Back to Latest Journal</a></p>
-<div id="archive-list" class="article-list" aria-live="polite"><p>Loading archived stories…</p></div>
+<div class="archive-tools"><label for="archive-search">Search archived stories</label><input id="archive-search" type="search" placeholder="Search by title or publisher…"><p id="archive-count" class="article-meta" aria-live="polite"></p></div><div id="archive-list" class="article-list" aria-live="polite"><p>Loading archived stories…</p></div>
 </main>
 <footer><div class="wrap"><b>DRIZLE Travels</b> · Kenya <span> · <a href="journal.html">Latest Journal</a> · <a href="index.html">Home</a></span><p>© 2026 DRIZLE Travels.</p></div></footer>
-<script>
-(function(){
- const box=document.getElementById('archive-list');
- function add(parent,tag,value,cls){const el=document.createElement(tag);el.textContent=value||'';if(cls)el.className=cls;parent.appendChild(el);return el}
- function safe(url){try{const u=new URL(url,location.href);return u.protocol==='https:'?u.href:''}catch(e){return ''}}
- fetch('news/archive.json').then(r=>r.ok?r.json():[]).then(items=>{
-  box.replaceChildren();
-  if(!Array.isArray(items)||!items.length){add(box,'p','The archive is ready. Older stories will appear here as the Journal is updated.');return}
-  items.forEach(item=>{
-   const card=document.createElement('article');card.className='article-item';
-   add(card,'p',[item.date,item.source].filter(Boolean).join(' · '),'article-meta');
-   const h=document.createElement('h2');const link=safe(item.source_url);
-   if(link){const a=add(h,'a',item.title||'Travel story');a.href=link;a.target='_blank';a.rel='noopener noreferrer'}else add(h,'span',item.title||'Travel story');
-   card.appendChild(h);add(card,'p',item.summary||'Open the original publisher for the complete story and context.');
-   if(link){const a=add(card,'a','Read original source →');a.href=link;a.target='_blank';a.rel='noopener noreferrer'}
-   box.appendChild(card);
-  });
- }).catch(()=>{box.textContent='The archive could not be loaded right now. Please try again later.'});
-})();
-</script>
+<script>(function(){const box=document.getElementById('archive-list'),search=document.getElementById('archive-search'),count=document.getElementById('archive-count');let records=[];function add(p,t,v,c){const e=document.createElement(t);e.textContent=v||'';if(c)e.className=c;p.appendChild(e);return e}function safe(v){try{const u=new URL(v,location.href);return u.protocol==='https:'?u.href:''}catch(e){return ''}}function render(){const q=(search.value||'').trim().toLowerCase(),items=records.filter(x=>[x.title,x.source,x.date].join(' ').toLowerCase().includes(q));box.replaceChildren();count.textContent=items.length+' archived '+(items.length===1?'story':'stories');if(!items.length){add(box,'p',records.length?'No archived stories match your search.':'No archived stories yet. Stories move here automatically after 30 days in the latest Journal.');return}items.forEach(x=>{const card=document.createElement('article');card.className='article-item';add(card,'p',[x.date,x.source].filter(Boolean).join(' · '),'article-meta');const h=document.createElement('h2'),url=safe(x.source_url);if(url){const l=add(h,'a',x.title||'Travel story');l.href=url;l.target='_blank';l.rel='noopener noreferrer'}else add(h,'span',x.title||'Travel story');card.appendChild(h);add(card,'p',x.summary||'Open the original publisher for the complete story and context.');if(url){const l=add(card,'a','Read original source →');l.href=url;l.target='_blank';l.rel='noopener noreferrer'}box.appendChild(card)})}search.addEventListener('input',render);fetch('news/archive.json').then(r=>{if(!r.ok)throw Error('Archive unavailable');return r.json()}).then(x=>{records=Array.isArray(x)?x.filter(v=>v&&typeof v==='object'):[];records.sort((a,b)=>(b.date||'').localeCompare(a.date||''));render()}).catch(()=>{box.textContent='The archive could not be loaded right now.';count.textContent=''})})();</script>
 <script src="site.js"></script>
 </body></html>
