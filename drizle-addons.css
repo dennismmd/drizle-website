@@ -154,13 +154,27 @@
   .dz-bar.menu-right .dz-contact-options{align-items:stretch!important}
 }
 
-/* Subtle seasonal detail — temporary Christmas sleigh fly-by. */
-.holiday-flight{position:fixed;top:calc(5.5rem + env(safe-area-inset-top,0px));left:0;width:100%;height:1px;z-index:40;pointer-events:none;overflow:visible}
-.holiday-sleigh{position:absolute;left:-190px;top:0;white-space:nowrap;font-size:clamp(1.05rem,2.2vw,1.45rem);filter:drop-shadow(0 2px 3px #0005);animation:holiday-cross 24s linear infinite}
-.holiday-gift{position:absolute;left:72%;top:0;font-size:1rem;opacity:0;animation:holiday-drop 5.5s ease-in-out 7s infinite}
-.holiday-gift.second{left:79%;animation-delay:16s}
-.brand-name:after{content:" ✨";font-size:.72em;color:#e7bd69}
-@keyframes holiday-cross{0%{transform:translateX(0)}100%{transform:translateX(calc(100vw + 220px))}}
-@keyframes holiday-drop{0%,15%{opacity:0;transform:translateY(-8px) rotate(0)}25%{opacity:1}80%{opacity:1;transform:translateY(54px) rotate(35deg)}100%{opacity:0;transform:translateY(68px) rotate(55deg)}}
-@media(max-width:700px){.holiday-flight{top:5.1rem}.holiday-sleigh{font-size:1rem}.holiday-gift{font-size:.8rem}}
-@media(prefers-reduced-motion:reduce){.holiday-sleigh,.holiday-gift{animation:none;display:none}}
+
+/* Winter snowfall: decorative overlay inspired by animated winter scenes. */
+.winter-snow{position:fixed;inset:0;z-index:80;overflow:hidden;pointer-events:none;contain:strict}
+.winter-snow span{position:absolute;top:-8vh;left:var(--x);color:rgba(205,229,255,.9);font-size:var(--size);line-height:1;text-shadow:0 1px 5px rgba(110,160,205,.28);opacity:var(--opacity);animation:snowfall var(--duration) linear var(--delay) infinite}
+.winter-snow span:nth-child(1){--x:4%;--size:17px;--duration:15s;--delay:-3s;--opacity:.75}
+.winter-snow span:nth-child(2){--x:10%;--size:12px;--duration:19s;--delay:-12s;--opacity:.6}
+.winter-snow span:nth-child(3){--x:17%;--size:22px;--duration:22s;--delay:-7s;--opacity:.8}
+.winter-snow span:nth-child(4){--x:23%;--size:13px;--duration:17s;--delay:-15s;--opacity:.65}
+.winter-snow span:nth-child(5){--x:29%;--size:19px;--duration:24s;--delay:-5s;--opacity:.75}
+.winter-snow span:nth-child(6){--x:35%;--size:11px;--duration:16s;--delay:-9s;--opacity:.55}
+.winter-snow span:nth-child(7){--x:42%;--size:21px;--duration:20s;--delay:-18s;--opacity:.8}
+.winter-snow span:nth-child(8){--x:48%;--size:14px;--duration:18s;--delay:-4s;--opacity:.65}
+.winter-snow span:nth-child(9){--x:54%;--size:18px;--duration:23s;--delay:-13s;--opacity:.75}
+.winter-snow span:nth-child(10){--x:60%;--size:12px;--duration:16s;--delay:-8s;--opacity:.6}
+.winter-snow span:nth-child(11){--x:66%;--size:23px;--duration:21s;--delay:-16s;--opacity:.8}
+.winter-snow span:nth-child(12){--x:72%;--size:14px;--duration:18s;--delay:-2s;--opacity:.65}
+.winter-snow span:nth-child(13){--x:79%;--size:19px;--duration:25s;--delay:-11s;--opacity:.75}
+.winter-snow span:nth-child(14){--x:85%;--size:12px;--duration:17s;--delay:-6s;--opacity:.6}
+.winter-snow span:nth-child(15){--x:91%;--size:22px;--duration:22s;--delay:-19s;--opacity:.8}
+.winter-snow span:nth-child(16){--x:97%;--size:15px;--duration:19s;--delay:-10s;--opacity:.65}
+.winter-snow span:nth-child(17){--x:14%;--size:10px;--duration:14s;--delay:-1s;--opacity:.45}
+.winter-snow span:nth-child(18){--x:74%;--size:10px;--duration:15s;--delay:-7s;--opacity:.5}
+@keyframes snowfall{0%{transform:translate3d(0,-8vh,0) rotate(0deg)}25%{transform:translate3d(18px,25vh,0) rotate(90deg)}50%{transform:translate3d(-12px,52vh,0) rotate(180deg)}75%{transform:translate3d(16px,78vh,0) rotate(270deg)}100%{transform:translate3d(-8px,112vh,0) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.winter-snow{display:none}}
