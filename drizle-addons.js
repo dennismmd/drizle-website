@@ -24,7 +24,7 @@ function placeContact(x,y){
  try{localStorage.setItem(positionKey,JSON.stringify({left:left,top:top}))}catch(e){}
 }
 function snapContact(){var r=contactToggle.getBoundingClientRect(),edge=window.innerWidth-r.width-8;placeContact(r.left<window.innerWidth/2?8:edge,r.top)}
-try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top)){placeContact(saved.left,saved.top);if(window.innerWidth<=700)snapContact()}}catch(e){}
+try{var saved=JSON.parse(localStorage.getItem(positionKey)||'null');if(saved&&Number.isFinite(saved.left)&&Number.isFinite(saved.top)){placeContact(saved.left,saved.top);if(window.innerWidth<=700)snapContact()}else if(window.innerWidth<=700){var initial=contactToggle.getBoundingClientRect();placeContact(initial.left,initial.top)}}catch(e){}
 contactToggle.addEventListener('pointerdown',function(e){
  if(e.button!==undefined&&e.button!==0)return;
  dragMoved=false;dragStart={x:e.clientX,y:e.clientY};var r=contactToggle.getBoundingClientRect();dragOffset={x:e.clientX-r.left,y:e.clientY-r.top};
