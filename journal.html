@@ -50,7 +50,8 @@
         const card = document.createElement('article');
         card.className = 'article-item';
         const source = typeof item.source === 'string' ? item.source : 'Original publisher';
-        addText(card, 'p', [item.date, source].filter(Boolean).join(' · '), 'article-meta');
+        const region = item.region === 'International' ? 'International' : 'Kenya';
+        addText(card, 'p', [item.date, region, source].filter(Boolean).join(' · '), 'article-meta');
         const heading = document.createElement('h2');
         const sourceUrl = safeHttps(item.source_url);
         const localPath = typeof item.path === 'string' && item.path && !item.path.startsWith('http') ? item.path : '';
