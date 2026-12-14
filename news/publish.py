@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Publish Kenya-focused, attributed tourism headlines from RSS/Atom sources.
+"""Publish Kenya and international tourism headlines from attributed RSS/Atom sources.
 
 Only headline, publisher, date and source link are stored. Article bodies are not copied.
-The rolling six-month window keeps useful recent context without filling the Journal
-with unrelated international travel headlines.
+The rolling six-month window keeps useful recent context while source-level topic filters
+keep the Journal focused on tourism, travel and destination coverage.
 """
 import datetime
 import email.utils
@@ -28,7 +28,7 @@ ARCHIVE_AFTER_DAYS = 30
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\\s+", " ", html.unescape(value)).strip()
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 
 def text_of(node, names):
@@ -167,6 +167,7 @@ def main():
             record = {
                 "title": title,
                 "source": publisher or "Original publisher",
+                "region": source.get("region", "Kenya"),
                 "source_url": link,
                 "date": date.isoformat(),
                 "summary": "Open the original publisher’s report for the full story and context.",
@@ -189,7 +190,7 @@ def main():
     archive_items = sorted(archive_by_link.values(), key=lambda item: item.get("date", ""), reverse=True)
     ARCHIVE.write_text(json.dumps(archive_items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT.write_text(json.dumps(combined, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Published", len(added), "new Kenya-focused DRIZLE Journal links; retained", len(retained), "recent links; archived", len(archive_items), "older links.")
+    print("Published", len(added), "new DRIZLE Journal links across Kenya and international sources; retained", len(retained), "recent links; archived", len(archive_items), "older links.")
 
 
 if __name__ == "__main__":
