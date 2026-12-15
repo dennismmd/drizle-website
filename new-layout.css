@@ -332,3 +332,13 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
  .hero-welcome-panel p{font-size:15px;margin:6px 0 10px}
  .hero-welcome-panel>span{font-size:13px}
 }
+
+
+/* Keep the three desktop footer zones clean: use straight dividers, never crossing skewed lines. */
+@media(min-width:851px){
+ .footer-social:before,.footer-social:after{display:none!important}
+ .footer-social{border-left:1px solid rgba(239,245,239,.42);border-right:1px solid rgba(239,245,239,.42);min-width:0}
+ .footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr)}
+ .footer-connect,.footer-social,.footer-signature{min-width:0}
+ .footer-social .social{max-width:100%;gap:9px}
+}
