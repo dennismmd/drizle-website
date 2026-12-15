@@ -1,6 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap");
 
-:root{--bg:#ffffff;--surface:#f6f1e6;--ink:#0c2e35;--muted:#46646a;--line:#d6e2e1;--gold:#0b7280;--sand:#c9a05a;--sand-d:#8a6414;--deep:#0a3c44;--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#ffffff;--surface:#f6f1e6;--ink:#0c2e35;--muted:#46646a;--line:#d6e2e1;--gold:#0b7280;--sand:#c9a05a;--sand-d:#8a6414;--deep:#0a3c44;--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="light"]){color-scheme:light}}:root[data-theme="dark"]{color-scheme:light}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -349,7 +349,6 @@ h1,h2,h3,h4,.site-brand,.page-hero h1,.events-hero h1{font-family:"DM Serif Disp
 
 
 /* Responsive page frame, clear typography and bottom-positioned secondary hero controls. */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 html,body{min-height:100%;font-family:'Inter',Arial,sans-serif}
 body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
 body>main.page-shell,body>main.events-shell{flex:1 0 auto;width:100%}
