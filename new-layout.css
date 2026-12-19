@@ -342,3 +342,8 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
  .footer-connect,.footer-social,.footer-signature{min-width:0}
  .footer-social .social{max-width:100%;gap:9px}
 }
+
+/* Drizle identity: use the approved full wordmark at a readable size. */
+.brand img{width:clamp(150px,17vw,205px);height:auto;max-height:74px;object-fit:contain;flex:0 0 auto}
+.brand-motto{font-size:12px;letter-spacing:.01em}
+@media(max-width:650px){.header-main{gap:12px}.brand img{width:clamp(132px,42vw,170px);max-height:60px}.brand-motto{display:none}}
