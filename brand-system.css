@@ -246,3 +246,7 @@ h1,h2,h3,h4,.brand-name,.page-hero h1,.events-hero h1{font-family:var(--dz-headi
  .hero-copy h1,.hero-copy h2,.inner-hero-copy h1{font-size:clamp(2.45rem,11vw,4rem)!important}
 }
 @media(prefers-reduced-motion:reduce){.category-card,.beyond-card,.beyond-card img{transition:none!important}}
+
+/* The transparent white wordmark needs its navy brand panel in the light theme too. */
+.who-brand{background:#0D1B2A!important;color:#F4F6F8!important;border-radius:22px!important;padding:20px!important;display:flex!important;align-items:center!important;justify-content:center!important;min-height:150px;overflow:hidden}
+.who-brand img{display:block;margin:auto!important}
