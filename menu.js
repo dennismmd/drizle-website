@@ -94,10 +94,10 @@ document.addEventListener('DOMContentLoaded',()=>{
     css.rel='stylesheet';css.href='/brand-system.css';css.dataset.drizleBrandSystem='true';
     head.appendChild(css);
   }
-  let icon=document.querySelector('link[rel~="icon"]');
-  if(!icon){icon=document.createElement('link');icon.rel='icon';head.appendChild(icon)}
-  icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v2.svg';
-  document.querySelectorAll('link[rel="shortcut icon"]').forEach(el=>{el.href='/images/drizle-favicon-v2.svg';el.type='image/svg+xml'});
+  document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
+  const icon=document.createElement('link');
+  icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v2.svg?v=2';
+  head.appendChild(icon);
   document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
     img.src='/images/drizle-logo-v2.svg';
     img.alt='Drizle Travels — Discover, Connect, Create';
