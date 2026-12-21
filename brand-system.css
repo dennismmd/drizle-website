@@ -194,3 +194,6 @@ img{max-width:100%}
 :root[data-theme="dark"] .destination-facts span{color:#C4D0DB!important}
 :root[data-theme="dark"] .detail-actions a.secondary{background:#15283D!important;color:#F4F6F8!important;border-color:#91A5B8!important}
 :root[data-theme="dark"] .loading{color:#C4D0DB!important}
+
+/* The approved SVG already carries the tagline; prevent legacy duplicates. */
+.brand-motto,.who-brand p{display:none!important}
