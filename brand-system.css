@@ -209,13 +209,13 @@ h1,h2,h3,h4,.brand-name,.page-hero h1,.events-hero h1{font-family:var(--dz-headi
 .hero-copy p:not(.eyebrow),.inner-hero-copy p:not(.eyebrow){max-width:46ch!important;font-size:clamp(1rem,1.4vw,1.2rem)!important;color:#F4F6F8!important}
 .section-heading h2,.who-copy h2{font-size:clamp(2rem,4.4vw,3.65rem)!important;line-height:1.04!important}
 .section-heading p:not(.eyebrow){max-width:58ch}
-.category-grid{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(260px,1fr)!important;grid-template-columns:none!important;overflow-x:auto!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:4px 3px 18px!important;scrollbar-width:thin}
+.category-grid{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(280px,28vw)!important;grid-template-columns:none!important;overflow-x:auto!important;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:4px 3px 18px!important;scrollbar-width:thin}
 .category-card{min-height:390px!important;scroll-snap-align:start;transition:transform .35s ease,box-shadow .35s ease!important}
 .category-card:hover,.category-card:focus-visible{transform:translateY(-5px) scale(1.012)!important;box-shadow:0 24px 55px #06132140!important}
 .category-card .category-slides img{transition:transform .8s ease,opacity .5s ease!important}
 .category-card:hover .category-slides img.active{transform:scale(1.055)!important}
 .beyond-section{overflow:hidden}
-.beyond-section .beyond-grid{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(260px,1fr)!important;grid-template-columns:none!important;overflow-x:auto!important;gap:18px!important;scroll-snap-type:x mandatory;padding:4px 4px 18px!important;scrollbar-width:thin}
+.beyond-section .beyond-grid{display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(280px,28vw)!important;grid-template-columns:none!important;overflow-x:auto!important;gap:18px!important;scroll-snap-type:x mandatory;padding:4px 4px 18px!important;scrollbar-width:thin}
 .beyond-card{min-height:390px!important;position:relative;overflow:hidden;border-radius:20px!important;scroll-snap-align:start;transition:transform .35s ease,box-shadow .35s ease!important}
 .beyond-card img{height:100%!important;min-height:390px!important;transition:transform .7s ease!important}
 .beyond-card:hover img,.beyond-card:focus-visible img{transform:scale(1.07)!important}
