@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 /* Homepage-style slideshows for About and Events */
 document.addEventListener('DOMContentLoaded',()=>{
  document.querySelectorAll('.inner-page-hero').forEach(root=>{
-  const slides=[...root.querySelectorAll('.inner-hero-slide')],dots=root.querySelector('.inner-hero-dots'),prev=root.querySelector('.inner-hero-arrow.prev'),next=root.querySelector('.inner-hero-arrow.next');
+  const slides=[...root.querySelectorAll('.inner-hero-slide')],dots=root.querySelector('.inner-hero-dots');
   if(slides.length<2||!dots)return;
   let current=0,timer;
   slides.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show slide '+(i+1));b.addEventListener('click',()=>show(i));dots.appendChild(b)});
@@ -96,10 +96,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
-  icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v3.svg?v=3';
+  icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v2.svg?v=2';
   head.appendChild(icon);
   document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
-    img.src='/images/drizle-logo-v3.svg';
+    img.src='/images/drizle-logo-v2.svg';
     img.alt='Drizle Travels — Discover, Connect, Create';
   });
 
@@ -107,16 +107,16 @@ document.addEventListener('DOMContentLoaded',()=>{
   const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
   document.body.classList.add('dz-page-'+page);
   const pagePhotos={
-    journal:'/images/book-with-us-planning.webp',
-    'journal-archive':'/images/community-walk.webp',
-    partnerships:'/images/dhow-clear-water.webp',
-    'partnership-enquiry':'/images/amboseli-elephant.webp',
-    'become-a-partner':'/images/aberdare-falls.webp',
-    advertise:'/images/diani-beach.webp',
-    'our-partners':'/images/culture-maasai-jump-group.webp',
-    'supplier-registration':'/images/accommodation-tented-camp.webp',
-    tours:'/images/activities-balloon-safari.webp',
-    'corporate-partnerships':'/images/attractions-kilimanjaro.webp'
+    journal:'/images/travel-with-us-sunset.webp',
+    'journal-archive':'/images/lamu-dhow.webp',
+    partnerships:'/images/community-walk.webp',
+    'partnership-enquiry':'/images/book-with-us-planning.webp',
+    'become-a-partner':'/images/community-walk.webp',
+    advertise:'/images/lamu-old-town.webp',
+    'our-partners':'/images/travel-with-us-sunset.webp',
+    'supplier-registration':'/images/book-with-us.webp',
+    tours:'/images/book-with-us-planning.webp',
+    'corporate-partnerships':'/images/community-walk.webp'
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
