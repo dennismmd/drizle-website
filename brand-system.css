@@ -250,3 +250,42 @@ h1,h2,h3,h4,.brand-name,.page-hero h1,.events-hero h1{font-family:var(--dz-headi
 /* The transparent white wordmark needs its navy brand panel in the light theme too. */
 .who-brand{background:#0D1B2A!important;color:#F4F6F8!important;border-radius:22px!important;padding:20px!important;display:flex!important;align-items:center!important;justify-content:center!important;min-height:150px;overflow:hidden}
 .who-brand img{display:block;margin:auto!important}
+
+
+/* Sitewide visual corrections: restrained carousel controls, photo-led navigation, mobile footer. */
+.site-header,.site-head{
+ background-color:#0D1B2A!important;
+ background-image:linear-gradient(90deg,rgba(7,20,34,.94),rgba(9,30,48,.78)),url('/images/amboseli-elephant.webp')!important;
+ background-size:cover!important;background-position:center 42%!important;
+}
+.site-header .main-nav,.site-head .menu-panel{
+ background-image:linear-gradient(110deg,rgba(7,20,34,.96),rgba(10,36,57,.91)),url('/images/dhow-clear-water.webp')!important;
+ background-size:cover!important;background-position:center!important;
+}
+.inner-hero-arrow,.inner-hero-arrow.prev,.inner-hero-arrow.next,
+.about-hero-arrow,.events-hero-arrow,.hero-prev,.hero-next,
+button[aria-label*="Previous slide"],button[aria-label*="Next slide"],
+button[aria-label*="Previous image"],button[aria-label*="Next image"]{display:none!important}
+.hero-dots,.inner-hero-dots,.about-hero-dots,.events-hero-dots,
+.hero-pagination,.slider-dots,.carousel-dots{display:flex!important;align-items:center;gap:7px!important}
+.hero-dots button,.inner-hero-dots button,.about-hero-dots button,.events-hero-dots button,
+.hero-pagination button,.slider-dots button,.carousel-dots button{
+ width:18px!important;height:3px!important;min-width:18px!important;min-height:3px!important;
+ padding:0!important;border:0!important;border-radius:4px!important;background:#FFFFFF70!important;
+ box-shadow:none!important;transform:none!important;
+}
+.hero-dots button.active,.inner-hero-dots button.active,.about-hero-dots button.active,
+.events-hero-dots button.active,.hero-pagination button.active,.slider-dots button.active,
+.carousel-dots button.active{width:27px!important;background:#F2B957!important}
+@media(max-width:700px){
+ .hero-dots button,.inner-hero-dots button,.about-hero-dots button,.events-hero-dots button,
+ .hero-pagination button,.slider-dots button,.carousel-dots button{width:13px!important;min-width:13px!important}
+ .hero-dots button.active,.inner-hero-dots button.active,.about-hero-dots button.active,
+ .events-hero-dots button.active,.hero-pagination button.active,.slider-dots button.active,
+ .carousel-dots button.active{width:20px!important}
+ .site-footer,.page-foot,.events-footer{position:relative!important;bottom:auto!important;margin-top:0!important}
+}
+.page-shell,.events-shell{min-height:0!important}
+.page-hero.dz-wallpaper-hero{background-attachment:scroll!important}
+.page-hero.dz-wallpaper-hero:before{background:linear-gradient(90deg,rgba(5,17,29,.78),rgba(5,17,29,.30) 72%,rgba(5,17,29,.12))!important}
+.category-grid .category-card,.beyond-grid .beyond-card{background:#102238!important}
