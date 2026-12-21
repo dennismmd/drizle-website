@@ -118,7 +118,25 @@ document.addEventListener('DOMContentLoaded',()=>{
     tours:'/images/book-with-us-planning.webp',
     'corporate-partnerships':'/images/community-walk.webp'
   };
+  const pageCopy={
+    journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
+    'journal-archive':['A journal of journeys and ideas.','Explore earlier travel headlines, destination stories and inspiration.'],
+    partnerships:['Let’s make meaningful journeys possible.','Connect with Drizle on destination storytelling, supplier connections and tourism collaborations.'],
+    'partnership-enquiry':['Good journeys begin with good connections.','Tell us how you would like to collaborate with Drizle Travels.'],
+    'become-a-partner':['Build something worth discovering.','Bring your tourism experience, local knowledge or destination story into the conversation.'],
+    advertise:['Be part of the stories that move people.','Explore thoughtful visibility for tourism, hospitality and destination brands.'],
+    'our-partners':['Partnerships built on trust, not logos.','We feature organisations only when a genuine working relationship is confirmed.'],
+    'supplier-registration':['Bring your experience to more explorers.','Introduce your tourism business and let us learn what you offer.'],
+    tours:['Your next Kenyan story starts here.','Tell us what kind of journey you are imagining, and we will explore suitable options.'],
+    'corporate-partnerships':['Travel, tourism and shared impact.','Let’s explore thoughtful ways to connect people, places and responsible tourism.']
+  };
   const pageHero=document.querySelector('.page-hero');
+  if(pageHero&&pageCopy[page]){
+    const heading=pageHero.querySelector('h1');
+    const paragraphs=[...pageHero.querySelectorAll('p:not(.eyebrow)')];
+    if(heading)heading.textContent=pageCopy[page][0];
+    if(paragraphs[0])paragraphs[0].textContent=pageCopy[page][1];
+  }
   if(pageHero&&pagePhotos[page]){
     pageHero.classList.add('dz-wallpaper-hero');
     pageHero.style.backgroundImage='linear-gradient(90deg,rgba(5,17,29,.88),rgba(5,17,29,.42) 58%,rgba(5,17,29,.18)),url("'+pagePhotos[page]+'")';
