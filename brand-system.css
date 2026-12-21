@@ -142,3 +142,11 @@ img{max-width:100%}
 .site-footer,.page-foot{color:#E7EDF2!important}
 .site-footer p,.site-footer small,.page-foot p,.page-foot small{color:#C4D0DB!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Immersive destination explorer header follows the same brand system. */
+.exp-header,.exp-footer{background:#0D1B2A!important;color:#F4F6F8!important}
+.exp-header a,.exp-footer a{color:#F4F6F8!important}
+.exp-brand img{content:url('/images/drizle-logo-v2.svg');width:clamp(190px,25vw,300px)!important;height:auto!important;max-height:76px!important;object-fit:contain}
+.exp-actions{display:flex;align-items:center;gap:10px}
+.exp-actions .dz-theme-toggle{flex:0 0 auto}
+@media(max-width:650px){.exp-brand img{width:clamp(150px,42vw,210px)!important;max-height:58px!important}.exp-actions{gap:6px}}
