@@ -18,6 +18,8 @@
   --dz-night-muted:#C4D0DB;
 }
 html{scroll-behavior:smooth}
+:root[data-theme="light"]{color-scheme:light!important}
+:root[data-theme="dark"]{color-scheme:dark!important}
 body,button,input,select,textarea{font-family:'Manrope',Arial,sans-serif!important}
 h1,h2,h3,h4,h5,h6,.page-hero h1,.events-hero h1,.section-heading h2,.who-copy h2,.book-copy h2{font-family:'DM Serif Display',Georgia,serif!important;font-weight:400!important;letter-spacing:-.02em}
 body{font-size:16px;line-height:1.7}
@@ -150,3 +152,13 @@ img{max-width:100%}
 .exp-actions{display:flex;align-items:center;gap:10px}
 .exp-actions .dz-theme-toggle{flex:0 0 auto}
 @media(max-width:650px){.exp-brand img{width:clamp(150px,42vw,210px)!important;max-height:58px!important}.exp-actions{gap:6px}}
+
+/* Keep secondary navigation panels and menu controls legible. */
+.site-head .menu-panel{background:#10233D!important;border:1px solid #344B63!important;box-shadow:0 14px 34px #06132155}
+.site-head .menu-panel a{color:#F4F6F8!important}
+.site-head .menu-panel a:hover,.site-head .menu-panel a:focus-visible{background:#1B3855!important;color:#F2C16B!important}
+.site-head .menu-toggle,.exp-actions #exp-menu,.hamburger{background:#1B3047!important;color:#F4F6F8!important;border-color:#496078!important}
+:root[data-theme="light"] .page-shell .page-card a:not(.btn),
+:root[data-theme="light"] .events-shell a:not(.btn){color:#145E77!important}
+:root[data-theme="dark"] .page-shell .page-card a:not(.btn),
+:root[data-theme="dark"] .events-shell a:not(.btn){color:#F2C16B!important}
