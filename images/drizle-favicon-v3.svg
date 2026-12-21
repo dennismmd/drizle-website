@@ -1,19 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
-<title id="title">Drizle Travels</title><desc id="desc">A globe with a warm orange sunset, subtle palm tree, blue ocean and a clearly shaped airplane, beside the Drizle Travels wordmark.</desc>
-<defs>
- <clipPath id="globe"><circle cx="86" cy="84" r="68"/></clipPath>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F49A28"/><stop offset="1" stop-color="#E96D20"/></linearGradient>
- <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22A4CE"/><stop offset="1" stop-color="#075477"/></linearGradient>
-</defs>
-<g clip-path="url(#globe)">
- <rect x="18" y="16" width="136" height="68" fill="url(#sky)"/>
- <rect x="18" y="84" width="136" height="68" fill="url(#sea)"/>
- <path d="M18 83 Q48 78 78 83 T138 83 T154 83" fill="none" stroke="#FFE1A0" stroke-width="3" opacity=".9"/>
- <path d="M18 94 Q48 89 78 94 T138 94 T154 94" fill="none" stroke="#8AD9E8" stroke-width="2" opacity=".75"/>
- <circle cx="113" cy="55" r="17" fill="#FFD47D" opacity=".95"/>
- <path d="M48 104 Q50 78 59 60" fill="none" stroke="#173E38" stroke-width="4" stroke-linecap="round"/>
- <path d="M59 61 Q38 48 30 56 Q44 57 55 66 Q35 64 31 75 Q47 69 59 69 Q48 78 49 86 Q60 76 63 67 Q69 80 81 82 Q74 69 64 63 Q81 65 89 58 Q72 55 61 61" fill="#174C3C"/>
- <path d="M67 41 L91 31 L105 19 L110 22 L102 36 L126 43 L127 48 L98 44 L88 57 L83 57 L88 43 L68 45 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="1.7" stroke-linejoin="round"/>
-</g>
-<circle cx="86" cy="84" r="68" fill="none" stroke="#E9B45F" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 172" role="img" aria-label="Drizle Travels globe mark">
+<defs><clipPath id="g"><circle cx="86" cy="86" r="76"/></clipPath><linearGradient id="s" x2="0" y2="1"><stop stop-color="#F49A28"/><stop offset="1" stop-color="#E96D20"/></linearGradient><linearGradient id="o" x2="0" y2="1"><stop stop-color="#22A4CE"/><stop offset="1" stop-color="#075477"/></linearGradient></defs>
+<g clip-path="url(#g)"><rect x="10" y="10" width="152" height="76" fill="url(#s)"/><rect x="10" y="86" width="152" height="76" fill="url(#o)"/><path d="M10 85 Q45 79 80 85 T150 85 T162 85" fill="none" stroke="#FFE1A0" stroke-width="3"/><path d="M10 98 Q45 92 80 98 T150 98 T162 98" fill="none" stroke="#8AD9E8" stroke-width="2"/>
+<circle cx="123" cy="54" r="19" fill="#FFD47D"/><path d="M48 124 Q50 93 61 69" fill="none" stroke="#173E38" stroke-width="5" stroke-linecap="round"/><path d="M61 70 Q39 55 29 65 Q46 65 57 75 Q36 73 31 85 Q48 79 61 79 Q48 91 51 99 Q63 86 65 77 Q73 93 86 94 Q77 79 66 72 Q85 75 94 66 Q75 63 63 69" fill="#174C3C"/>
+<path d="M70 47 L97 35 L112 21 L118 24 L108 40 L139 49 L140 55 L104 49 L92 65 L86 65 L92 48 L70 51 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="2" stroke-linejoin="round"/>
+</g><circle cx="86" cy="86" r="76" fill="none" stroke="#E9B45F" stroke-width="3"/>
 </svg>
