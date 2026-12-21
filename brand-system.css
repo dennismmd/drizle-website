@@ -289,3 +289,6 @@ button[aria-label*="Previous image"],button[aria-label*="Next image"]{display:no
 .page-hero.dz-wallpaper-hero{background-attachment:scroll!important}
 .page-hero.dz-wallpaper-hero:before{background:linear-gradient(90deg,rgba(5,17,29,.78),rgba(5,17,29,.30) 72%,rgba(5,17,29,.12))!important}
 .category-grid .category-card,.beyond-grid .beyond-card{background:#102238!important}
+
+/* v3 globe mark is the single shared brand asset. */
+.brand img,.site-brand img,.who-brand img,.exp-brand img{content:url('/images/drizle-logo-v3.svg')!important}
