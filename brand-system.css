@@ -1,0 +1,144 @@
+/* DRIZLE shared brand and accessibility layer — loaded after legacy page styles. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --dz-bg:#F2EFE7;
+  --dz-surface:#E8E4D9;
+  --dz-card:#F8F6F0;
+  --dz-ink:#172B43;
+  --dz-muted:#4C5D70;
+  --dz-line:#D2CCBE;
+  --dz-accent:#E98212;
+  --dz-ocean:#168CC5;
+  --dz-green:#286B50;
+  --dz-night:#0D1B2A;
+  --dz-night-surface:#15283D;
+  --dz-night-card:#1B3047;
+  --dz-night-ink:#F4F6F8;
+  --dz-night-muted:#C4D0DB;
+}
+html{scroll-behavior:smooth}
+body,button,input,select,textarea{font-family:'Manrope',Arial,sans-serif!important}
+h1,h2,h3,h4,h5,h6,.page-hero h1,.events-hero h1,.section-heading h2,.who-copy h2,.book-copy h2{font-family:'DM Serif Display',Georgia,serif!important;font-weight:400!important;letter-spacing:-.02em}
+body{font-size:16px;line-height:1.7}
+p,li,label,small{line-height:1.65}
+a,button,input,select,textarea{ -webkit-tap-highlight-color:transparent }
+:focus-visible{outline:3px solid #F28C18!important;outline-offset:3px!important}
+button,a.btn,.btn{min-height:44px}
+img{max-width:100%}
+
+/* The navigation and footer remain deep navy in both themes so the logo stays legible. */
+.site-header,.site-head,.site-footer,.page-foot{background:#0D1B2A!important;color:#F4F6F8!important}
+.site-header:before{background:linear-gradient(90deg,#0D1B2AF2,#102B45D9 58%,#102B458C)!important}
+.site-header a,.site-head a,.site-footer a,.page-foot a{color:#F4F6F8}
+.brand img,.site-brand img,.who-brand img{content:url('/images/drizle-logo-v2.svg');object-fit:contain}
+.brand img{width:clamp(220px,25vw,330px)!important;height:auto!important;max-height:92px!important}
+.site-brand img{width:clamp(220px,25vw,330px)!important;max-height:92px!important}
+.who-brand img{width:min(100%,350px)!important;height:auto!important;max-height:170px!important}
+@media(max-width:700px){
+ .brand img,.site-brand img{width:clamp(160px,44vw,220px)!important;max-height:64px!important}
+ .who-brand img{width:min(100%,280px)!important;max-height:125px!important}
+}
+.brand-motto{font-family:'Manrope',Arial,sans-serif!important;font-size:11px!important;letter-spacing:.12em!important;text-transform:uppercase;color:#F4C16B!important}
+
+/* Theme switch control */
+.dz-theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:42px;height:42px;padding:0 12px;border:1px solid #FFFFFF55;border-radius:999px;background:#FFFFFF12;color:#fff;font:700 13px 'Manrope',Arial,sans-serif;cursor:pointer}
+.dz-theme-toggle:hover{background:#FFFFFF24}
+.dz-theme-toggle:focus-visible{outline:3px solid #F28C18;outline-offset:3px}
+.site-head .inner{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.site-head .dz-theme-toggle{margin-left:auto;flex:0 0 auto}
+@media(max-width:600px){.dz-theme-toggle{min-width:38px;height:38px;padding:0 9px;font-size:12px}.site-head .inner{gap:8px}}
+
+/* Light theme: warm ivory, never a blank white canvas. */
+:root[data-theme="light"] body,
+:root[data-theme="light"] .page-shell,
+:root[data-theme="light"] .events-shell{background:#F2EFE7!important;color:#172B43!important}
+:root[data-theme="light"] .section-wrap{color:#172B43!important}
+:root[data-theme="light"] .quick-access{background:#E7E4DA!important;border-color:#D2CCBE!important}
+:root[data-theme="light"] .quick-grid a,
+:root[data-theme="light"] .page-card,
+:root[data-theme="light"] .article-item,
+:root[data-theme="light"] .form-accordion,
+:root[data-theme="light"] .notice,
+:root[data-theme="light"] .event-tools,
+:root[data-theme="light"] .event-card,
+:root[data-theme="light"] .events-footer,
+:root[data-theme="light"] .dz-card,
+:root[data-theme="light"] .dz-res article{background:#F8F6F0!important;color:#172B43!important;border-color:#D2CCBE!important}
+:root[data-theme="light"] .page-shell h1,
+:root[data-theme="light"] .page-shell h2,
+:root[data-theme="light"] .page-shell h3,
+:root[data-theme="light"] .section-heading h2,
+:root[data-theme="light"] .who-copy h2,
+:root[data-theme="light"] .book-copy h2{color:#172B43!important}
+:root[data-theme="light"] .page-shell p,
+:root[data-theme="light"] .page-shell li,
+:root[data-theme="light"] .page-shell label,
+:root[data-theme="light"] .page-shell small,
+:root[data-theme="light"] .section-heading p:not(.eyebrow),
+:root[data-theme="light"] .who-copy>p:not(.eyebrow),
+:root[data-theme="light"] .quick-grid small,
+:root[data-theme="light"] .values span{color:#4C5D70!important}
+:root[data-theme="light"] .page-shell a:not(.btn),
+:root[data-theme="light"] .text-link{color:#145E77!important}
+:root[data-theme="light"] .page-shell .btn,
+:root[data-theme="light"] .page-shell a.btn{background:#176B52!important;color:#fff!important;border-color:#176B52!important}
+:root[data-theme="light"] .page-shell input,
+:root[data-theme="light"] .page-shell select,
+:root[data-theme="light"] .page-shell textarea,
+:root[data-theme="light"] input,
+:root[data-theme="light"] select,
+:root[data-theme="light"] textarea{background:#F8F6F0!important;color:#172B43!important;border-color:#AEB9B8!important}
+:root[data-theme="light"] input::placeholder,
+:root[data-theme="light"] textarea::placeholder{color:#657386!important;opacity:1}
+
+/* Dark theme: ink-blue surfaces with high-contrast text. */
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .page-shell,
+:root[data-theme="dark"] .events-shell{background:#0D1B2A!important;color:#F4F6F8!important}
+:root[data-theme="dark"] .section-wrap{color:#F4F6F8!important}
+:root[data-theme="dark"] .quick-access{background:#13263A!important;border-color:#29415A!important}
+:root[data-theme="dark"] .quick-grid a,
+:root[data-theme="dark"] .page-card,
+:root[data-theme="dark"] .article-item,
+:root[data-theme="dark"] .form-accordion,
+:root[data-theme="dark"] .notice,
+:root[data-theme="dark"] .event-tools,
+:root[data-theme="dark"] .event-card,
+:root[data-theme="dark"] .events-footer,
+:root[data-theme="dark"] .dz-card,
+:root[data-theme="dark"] .dz-res article{background:#15283D!important;color:#F4F6F8!important;border-color:#344B63!important}
+:root[data-theme="dark"] .page-shell h1,
+:root[data-theme="dark"] .page-shell h2,
+:root[data-theme="dark"] .page-shell h3,
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .who-copy h2,
+:root[data-theme="dark"] .book-copy h2{color:#F4F6F8!important}
+:root[data-theme="dark"] .page-shell p,
+:root[data-theme="dark"] .page-shell li,
+:root[data-theme="dark"] .page-shell label,
+:root[data-theme="dark"] .page-shell small,
+:root[data-theme="dark"] .section-heading p:not(.eyebrow),
+:root[data-theme="dark"] .who-copy>p:not(.eyebrow),
+:root[data-theme="dark"] .quick-grid small,
+:root[data-theme="dark"] .values span{color:#C4D0DB!important}
+:root[data-theme="dark"] .page-shell a:not(.btn),
+:root[data-theme="dark"] .text-link{color:#F2C16B!important}
+:root[data-theme="dark"] .page-shell input,
+:root[data-theme="dark"] .page-shell select,
+:root[data-theme="dark"] .page-shell textarea,
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea{background:#102238!important;color:#F4F6F8!important;border-color:#496078!important}
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder{color:#B5C3D1!important;opacity:1}
+
+/* Keep photo-led hero and card overlays legible in both themes. */
+.hero-copy,.inner-hero-copy,.category-label,.featured-grid span,.book-copy{color:#fff!important}
+.hero-copy p:not(.eyebrow),.inner-hero-copy>p:not(.eyebrow),.book-copy>p:not(.eyebrow){color:#F4F6F8!important}
+.eyebrow{color:#F2B957!important}
+.gold-btn{background:#F28C18!important;color:#172B43!important;border-color:#F28C18!important}
+.gold-btn:hover{background:#FFAB36!important}
+.site-footer,.page-foot{color:#E7EDF2!important}
+.site-footer p,.site-footer small,.page-foot p,.page-foot small{color:#C4D0DB!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{transition:none!important;animation:none!important}}
