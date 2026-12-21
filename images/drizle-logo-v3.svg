@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 170" role="img" aria-labelledby="title desc">
 <title id="title">Drizle Travels</title><desc id="desc">A globe with a warm orange sunset, subtle palm tree, blue ocean and a clearly shaped airplane, beside the Drizle Travels wordmark.</desc>
 <defs>
  <clipPath id="globe"><circle cx="86" cy="84" r="68"/></clipPath>
@@ -13,7 +13,7 @@
  <circle cx="113" cy="55" r="17" fill="#FFD47D" opacity=".95"/>
  <path d="M48 104 Q50 78 59 60" fill="none" stroke="#173E38" stroke-width="4" stroke-linecap="round"/>
  <path d="M59 61 Q38 48 30 56 Q44 57 55 66 Q35 64 31 75 Q47 69 59 69 Q48 78 49 86 Q60 76 63 67 Q69 80 81 82 Q74 69 64 63 Q81 65 89 58 Q72 55 61 61" fill="#174C3C"/>
- <path d="M67 41 L91 31 L105 19 L110 22 L102 36 L126 43 L127 48 L98 44 L88 57 L83 57 L88 43 L68 45 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="1.7" stroke-linejoin="round"/>
+ <path d="M34 55 L74 49 L96 30 Q101 27 105 30 L93 47 L131 44 L143 50 L131 56 L93 53 L105 70 Q101 73 96 70 L74 56 L34 61 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="1.7" stroke-linejoin="round"/>
 </g>
 <circle cx="86" cy="84" r="68" fill="none" stroke="#E9B45F" stroke-width="3"/>
 <text x="178" y="91" fill="#F5F4EF" font-family="Manrope,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2">Drizle</text>
