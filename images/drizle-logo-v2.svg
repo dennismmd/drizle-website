@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 390" role="img" aria-labelledby="title desc">
+<title id="title">Drizle Travels</title><desc id="desc">Circular travel emblem with airplane, orange sun, palm tree, location marker and ocean waves, alongside the Drizle Travels wordmark and Discover Connect Create tagline.</desc>
+<defs>
+ <clipPath id="emblem"><circle cx="190" cy="190" r="150"/></clipPath>
+ <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37BDEB"/><stop offset="1" stop-color="#0879B9"/></linearGradient>
+</defs>
+<circle cx="190" cy="190" r="160" fill="none" stroke="#F5F7F6" stroke-width="12"/>
+<g clip-path="url(#emblem)">
+ <circle cx="190" cy="159" r="105" fill="#F28C18"/>
+ <path d="M185 188c-1-45 7-72 19-101" fill="none" stroke="#10233D" stroke-width="9" stroke-linecap="round"/>
+ <path d="M202 91c-29-30-59-31-85-16 31 0 52 10 70 27-34-14-61-8-81 12 34-8 59-2 81 12-28-4-52 7-65 28 28-15 52-16 74-7 17-7 38-6 59 4-15-23-38-33-66-30 24-12 46-13 69-6-17-22-44-29-76-23 16-14 35-20 57-20-23-17-52-15-82 7 6-18 17-31 33-43-27 4-47 23-60 56-6-19-6-37 0-55-21 20-27 48-17 82-15-12-26-27-32-46-7 29 4 56 31 81-19-4-36-13-51-27 12 26 37 43 75 45z" fill="#10233D"/>
+ <path d="M28 228c50 37 94 38 135 8 44-32 80-33 123-3 24 17 47 20 72 10v108H28z" fill="#0B3458"/>
+ <path d="M20 249c55 38 101 39 143 9 45-32 82-34 126-3 28 20 53 22 81 7" fill="none" stroke="url(#ocean)" stroke-width="21" stroke-linecap="round"/>
+ <path d="M19 290c53 34 98 35 141 7 46-31 84-32 127-3 28 18 54 20 83 5" fill="none" stroke="#42BDE8" stroke-width="15" stroke-linecap="round"/>
+ <path d="M55 327c45 20 82 18 117-5 42-28 77-29 117-6" fill="none" stroke="#F5F7F6" stroke-width="9" stroke-linecap="round"/>
+ <path d="M79 194c0-27 22-49 49-49s49 22 49 49c0 34-49 91-49 91s-49-57-49-91z" fill="#F7F7F2" stroke="#10233D" stroke-width="6"/>
+ <circle cx="128" cy="194" r="15" fill="#F28C18"/>
+</g>
+<path d="M232 32l46 12 26-20 11 4-15 25 32 8-4 10-35-2-22 24-9-4 11-27-46-18z" fill="#F5F7F6"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="800">
+ <text x="390" y="204" font-size="126" fill="#F5F7F6" letter-spacing="-5">Drizle</text>
+ <text x="748" y="204" font-size="126" fill="#F5F7F6">.</text>
+ <text x="785" y="204" font-size="126" fill="#F28C18" letter-spacing="-5">Travels</text>
+</g>
+<!-- Location marker integrated into the D counter -->
+<path d="M421 112c0-17 14-31 31-31s31 14 31 31c0 22-31 57-31 57s-31-35-31-57z" fill="#F28C18" stroke="#10233D" stroke-width="5"/>
+<circle cx="452" cy="111" r="9" fill="#F5F7F6"/>
+<text x="410" y="274" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="7" fill="#F5F7F6">DISCOVER</text>
+<circle cx="635" cy="263" r="7" fill="#F28C18"/>
+<text x="670" y="274" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="7" fill="#F5F7F6">CONNECT</text>
+<circle cx="930" cy="263" r="7" fill="#F28C18"/>
+<text x="965" y="274" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="7" fill="#F5F7F6">CREATE</text>
+</svg>
