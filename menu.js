@@ -81,3 +81,48 @@ document.addEventListener('DOMContentLoaded',()=>{
     document.body.appendChild(script);
   }
 })();
+
+
+/* DRIZLE global brand layer and persistent theme control. */
+(function(){
+  const root=document.documentElement;
+  const saved=(()=>{try{return localStorage.getItem('drizle-theme')}catch(e){return null}})();
+  root.dataset.theme=(saved==='light'||saved==='dark')?saved:(root.dataset.theme||'dark');
+  const head=document.head;
+  if(!document.querySelector('link[data-drizle-brand-system]')){
+    const css=document.createElement('link');
+    css.rel='stylesheet';css.href='/brand-system.css';css.dataset.drizleBrandSystem='true';
+    head.appendChild(css);
+  }
+  let icon=document.querySelector('link[rel~="icon"]');
+  if(!icon){icon=document.createElement('link');icon.rel='icon';head.appendChild(icon)}
+  icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v2.svg';
+  document.querySelectorAll('link[rel="shortcut icon"]').forEach(el=>{el.href='/images/drizle-favicon-v2.svg';el.type='image/svg+xml'});
+
+  function updateButton(button){
+    const light=root.dataset.theme==='light';
+    button.innerHTML=light?'☾ <span>Dark</span>':'☀ <span>Light</span>';
+    button.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');
+    button.setAttribute('aria-pressed',String(light));
+    button.title=light?'Switch to dark mode':'Switch to light mode';
+  }
+  function setTheme(theme){
+    root.dataset.theme=theme;
+    try{localStorage.setItem('drizle-theme',theme)}catch(e){}
+    const meta=document.querySelector('meta[name="theme-color"]');
+    if(meta)meta.content=theme==='dark'?'#0D1B2A':'#F2EFE7';
+    document.querySelectorAll('.dz-theme-toggle').forEach(updateButton);
+  }
+  function addToggle(){
+    const host=document.querySelector('.header-actions')||document.querySelector('.site-head .inner')||document.querySelector('.exp-actions');
+    if(!host||host.querySelector('.dz-theme-toggle'))return;
+    const button=document.createElement('button');
+    button.type='button';button.className='dz-theme-toggle';button.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark'));
+    const menu=host.querySelector('#menu-toggle,.menu-toggle,#exp-menu');
+    if(menu)host.insertBefore(button,menu);else host.appendChild(button);
+    updateButton(button);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addToggle,{once:true});else addToggle();
+  const meta=document.querySelector('meta[name="theme-color"]');
+  if(meta)meta.content=root.dataset.theme==='dark'?'#0D1B2A':'#F2EFE7';
+})();
