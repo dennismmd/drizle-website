@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title desc">
+<title id="title">Drizle Travels</title><desc id="desc">A globe with a warm orange sunset, subtle palm tree, blue ocean and a clearly shaped airplane, beside the Drizle Travels wordmark.</desc>
+<defs>
+ <clipPath id="globe"><circle cx="86" cy="84" r="68"/></clipPath>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F49A28"/><stop offset="1" stop-color="#E96D20"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22A4CE"/><stop offset="1" stop-color="#075477"/></linearGradient>
+</defs>
+<g clip-path="url(#globe)">
+ <rect x="18" y="16" width="136" height="68" fill="url(#sky)"/>
+ <rect x="18" y="84" width="136" height="68" fill="url(#sea)"/>
+ <path d="M18 83 Q48 78 78 83 T138 83 T154 83" fill="none" stroke="#FFE1A0" stroke-width="3" opacity=".9"/>
+ <path d="M18 94 Q48 89 78 94 T138 94 T154 94" fill="none" stroke="#8AD9E8" stroke-width="2" opacity=".75"/>
+ <circle cx="113" cy="55" r="17" fill="#FFD47D" opacity=".95"/>
+ <path d="M48 104 Q50 78 59 60" fill="none" stroke="#173E38" stroke-width="4" stroke-linecap="round"/>
+ <path d="M59 61 Q38 48 30 56 Q44 57 55 66 Q35 64 31 75 Q47 69 59 69 Q48 78 49 86 Q60 76 63 67 Q69 80 81 82 Q74 69 64 63 Q81 65 89 58 Q72 55 61 61" fill="#174C3C"/>
+ <path d="M67 41 L91 31 L105 19 L110 22 L102 36 L126 43 L127 48 L98 44 L88 57 L83 57 L88 43 L68 45 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="1.7" stroke-linejoin="round"/>
+</g>
+<circle cx="86" cy="84" r="68" fill="none" stroke="#E9B45F" stroke-width="3"/>
+<text x="178" y="91" fill="#F5F4EF" font-family="Manrope,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2">Drizle</text>
+<text x="356" y="91" fill="#EFA044" font-family="Manrope,Arial,sans-serif" font-size="54" font-weight="500" letter-spacing="-2">Travels</text>
+<text x="181" y="127" fill="#F4C16B" font-family="Manrope,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3.1">DISCOVER  ·  CONNECT  ·  CREATE</text>
+</svg>
