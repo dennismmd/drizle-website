@@ -103,6 +103,30 @@ document.addEventListener('DOMContentLoaded',()=>{
     img.alt='Drizle Travels — Discover, Connect, Create';
   });
 
+  /* Give every interior page its own photographic opening. */
+  const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
+  document.body.classList.add('dz-page-'+page);
+  const pagePhotos={
+    journal:'/images/travel-with-us-sunset.webp',
+    'journal-archive':'/images/lamu-dhow.webp',
+    partnerships:'/images/community-walk.webp',
+    'partnership-enquiry':'/images/book-with-us-planning.webp',
+    'become-a-partner':'/images/community-walk.webp',
+    advertise:'/images/lamu-old-town.webp',
+    'our-partners':'/images/travel-with-us-sunset.webp',
+    'supplier-registration':'/images/book-with-us.webp',
+    tours:'/images/book-with-us-planning.webp',
+    'corporate-partnerships':'/images/community-walk.webp'
+  };
+  const pageHero=document.querySelector('.page-hero');
+  if(pageHero&&pagePhotos[page]){
+    pageHero.classList.add('dz-wallpaper-hero');
+    pageHero.style.backgroundImage='linear-gradient(90deg,rgba(5,17,29,.88),rgba(5,17,29,.42) 58%,rgba(5,17,29,.18)),url("'+pagePhotos[page]+'")';
+  }
+  if(page==='journal'&&pageHero){
+    pageHero.classList.add('dz-wallpaper-hero');
+    pageHero.style.backgroundImage='linear-gradient(90deg,rgba(5,17,29,.88),rgba(5,17,29,.42) 58%,rgba(5,17,29,.18)),url("/images/travel-with-us-sunset.webp")';
+  }
   function updateButton(button){
     const light=root.dataset.theme==='light';
     button.innerHTML=light?'☾ <span>Dark</span>':'☀ <span>Light</span>';
