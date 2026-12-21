@@ -378,3 +378,16 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
 /* Refined Drizle wordmark: increase header legibility without crowding navigation. */
 .brand img{width:148px;height:64px;object-fit:contain;flex:0 0 auto}
 @media(max-width:700px){.header-main{gap:12px}.brand img{width:112px;height:52px}.brand-motto{font-size:10px;padding-left:9px}}
+
+
+/* Photo-led experience choices: image cards replace text-only category shortcuts. */
+.escape-links a{position:relative!important;isolation:isolate;overflow:hidden!important;min-height:210px!important;padding:22px!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;color:#fff!important;background:#102238!important;border:1px solid #FFFFFF24!important;border-radius:18px!important}
+.escape-links a>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;z-index:-2!important;transition:transform .65s ease!important}
+.escape-links a:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,16,28,.92),rgba(4,16,28,.12) 90%);z-index:-1}
+.escape-links a:hover>img,.escape-links a:focus-visible>img{transform:scale(1.06)}
+.escape-links a>span,.escape-links a>b,.escape-links a>small,.escape-links a>i{color:#fff!important;position:relative}
+.escape-links a>span{font-size:.78rem!important;letter-spacing:.12em}
+.escape-links a>b{font:400 clamp(1.35rem,2vw,1.8rem) var(--dz-heading)!important}
+.escape-links a>small{color:#E6EDF2!important}
+.escape-links a>i{font-style:normal!important;color:#F2C16B!important}
+@media(max-width:700px){.escape-links a{min-height:185px!important}}
