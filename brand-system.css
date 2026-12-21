@@ -162,3 +162,35 @@ img{max-width:100%}
 :root[data-theme="light"] .events-shell a:not(.btn){color:#145E77!important}
 :root[data-theme="dark"] .page-shell .page-card a:not(.btn),
 :root[data-theme="dark"] .events-shell a:not(.btn){color:#F2C16B!important}
+
+/* Destination explorer theme coverage: its own stylesheet contains fixed light surfaces. */
+#experience h1,#experience h2,#experience h3,#experience h4,
+.experience-copy h1,.detail-heading h1,.collection-intro h2,.detail-content h2{
+ font-family:'DM Serif Display',Georgia,serif!important;
+}
+:root[data-theme="light"] #experience,
+:root[data-theme="light"] .detail-view,
+:root[data-theme="light"] .collection-intro,
+:root[data-theme="light"] .detail-content{background:#F2EFE7!important;color:#172B43!important}
+:root[data-theme="light"] .collection-intro h2,
+:root[data-theme="light"] .detail-content h2{color:#172B43!important}
+:root[data-theme="light"] .collection-intro p,
+:root[data-theme="light"] .detail-content>p{color:#4C5D70!important}
+:root[data-theme="light"] .destination-facts article{background:#E8E4D9!important;border-color:#D2CCBE!important}
+:root[data-theme="light"] .destination-facts b{color:#172B43!important}
+:root[data-theme="light"] .destination-facts span{color:#4C5D70!important}
+:root[data-theme="light"] .detail-actions a.secondary{background:#F8F6F0!important;color:#172B43!important;border-color:#68798B!important}
+
+:root[data-theme="dark"] #experience,
+:root[data-theme="dark"] .detail-view,
+:root[data-theme="dark"] .collection-intro,
+:root[data-theme="dark"] .detail-content{background:#0D1B2A!important;color:#F4F6F8!important}
+:root[data-theme="dark"] .collection-intro h2,
+:root[data-theme="dark"] .detail-content h2{color:#F4F6F8!important}
+:root[data-theme="dark"] .collection-intro p,
+:root[data-theme="dark"] .detail-content>p{color:#C4D0DB!important}
+:root[data-theme="dark"] .destination-facts article{background:#15283D!important;border-color:#344B63!important}
+:root[data-theme="dark"] .destination-facts b{color:#F4F6F8!important}
+:root[data-theme="dark"] .destination-facts span{color:#C4D0DB!important}
+:root[data-theme="dark"] .detail-actions a.secondary{background:#15283D!important;color:#F4F6F8!important;border-color:#91A5B8!important}
+:root[data-theme="dark"] .loading{color:#C4D0DB!important}
