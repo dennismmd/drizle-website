@@ -2,6 +2,6 @@
 <defs><clipPath id="g"><circle cx="86" cy="86" r="76"/></clipPath><linearGradient id="s" x2="0" y2="1"><stop stop-color="#F49A28"/><stop offset="1" stop-color="#E96D20"/></linearGradient><linearGradient id="o" x2="0" y2="1"><stop stop-color="#22A4CE"/><stop offset="1" stop-color="#075477"/></linearGradient></defs>
 <g clip-path="url(#g)"><rect x="10" y="10" width="152" height="76" fill="url(#s)"/><rect x="10" y="86" width="152" height="76" fill="url(#o)"/><path d="M10 85 Q45 79 80 85 T150 85 T162 85" fill="none" stroke="#FFE1A0" stroke-width="3"/><path d="M10 98 Q45 92 80 98 T150 98 T162 98" fill="none" stroke="#8AD9E8" stroke-width="2"/>
 <circle cx="123" cy="54" r="19" fill="#FFD47D"/><path d="M48 124 Q50 93 61 69" fill="none" stroke="#173E38" stroke-width="5" stroke-linecap="round"/><path d="M61 70 Q39 55 29 65 Q46 65 57 75 Q36 73 31 85 Q48 79 61 79 Q48 91 51 99 Q63 86 65 77 Q73 93 86 94 Q77 79 66 72 Q85 75 94 66 Q75 63 63 69" fill="#174C3C"/>
-<path d="M70 47 L97 35 L112 21 L118 24 L108 40 L139 49 L140 55 L104 49 L92 65 L86 65 L92 48 L70 51 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M28 90 L72 82 L98 59 Q104 55 109 60 L94 80 L139 77 L153 84 L139 91 L94 87 L109 108 Q104 113 98 109 L72 87 L28 95 Z" fill="#F8F7F0" stroke="#17334A" stroke-width="2" stroke-linejoin="round"/>
 </g><circle cx="86" cy="86" r="76" fill="none" stroke="#E9B45F" stroke-width="3"/>
 </svg>
