@@ -19,6 +19,7 @@
 <path d="M232 32l46 12 26-20 11 4-15 25 32 8-4 10-35-2-22 24-9-4 11-27-46-18z" fill="#F5F7F6"/>
 <g font-family="Manrope, Arial, sans-serif" font-weight="800">
  <text x="390" y="204" font-size="126" fill="#F5F7F6" letter-spacing="-5">Drizle</text>
+ <text x="748" y="204" font-size="126" fill="#F5F7F6">.</text>
  <text x="785" y="204" font-size="126" fill="#F28C18" letter-spacing="-5">Travels</text>
 </g>
 <!-- Location marker integrated into the D counter -->
