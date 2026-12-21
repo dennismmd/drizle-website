@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Drizle Travels emblem</title>
+<defs>
+ <clipPath id="disc"><circle cx="256" cy="256" r="190"/></clipPath>
+ <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35B8E8"/><stop offset="1" stop-color="#0879B9"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="#10233D"/>
+<circle cx="256" cy="256" r="202" fill="none" stroke="#F7F7F2" stroke-width="14"/>
+<g clip-path="url(#disc)">
+ <circle cx="256" cy="218" r="119" fill="#F28C18"/>
+ <path d="M253 239c-2-48 8-79 20-112" fill="none" stroke="#10233D" stroke-width="10" stroke-linecap="round"/>
+ <path d="M270 128c-32-34-65-35-93-18 34 0 57 12 77 31-38-16-68-9-91 13 39-9 66-3 91 13-31-4-58 8-72 31 31-17 58-18 83-8 19-8 42-7 66 5-17-26-43-37-74-34 27-14 52-15 78-7-19-25-49-33-85-26 18-16 39-23 64-23-26-19-58-17-92 8 7-20 19-35 37-48-30 4-53 26-67 63-7-21-7-41 0-61-23 22-30 53-19 91-17-13-29-30-36-51-7 32 5 62 35 90-21-4-40-14-57-30 13 29 41 48 83 50z" fill="#10233D"/>
+ <path d="M74 294c58 42 104 41 148 9 48-35 89-37 137-3 27 19 52 23 79 11v116H74z" fill="#0B3458"/>
+ <path d="M65 316c61 42 112 43 158 10 49-35 91-37 139-3 31 22 59 24 89 8" fill="none" stroke="url(#sea)" stroke-width="24" stroke-linecap="round"/>
+ <path d="M64 362c58 37 108 38 155 7 50-34 93-35 140-3 30 20 59 22 91 6" fill="none" stroke="#42BDE8" stroke-width="17" stroke-linecap="round"/>
+ <path d="M104 404c50 22 91 20 130-6 46-31 84-32 128-7" fill="none" stroke="#F4F7F8" stroke-width="10" stroke-linecap="round"/>
+ <path d="M131 251c0-31 25-56 56-56s56 25 56 56c0 39-56 103-56 103s-56-64-56-103z" fill="#F7F7F2" stroke="#10233D" stroke-width="7"/>
+ <circle cx="187" cy="251" r="17" fill="#F28C18"/>
+</g>
+<path d="M286 76l53 13 29-23 13 4-17 28 36 9-4 11-40-2-25 27-10-4 13-31-53-20z" fill="#F7F7F2"/>
+<path d="M335 85l35-19 12 4-18 24" fill="#F7F7F2"/>
+</svg>
