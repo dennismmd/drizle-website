@@ -30,10 +30,10 @@ button,a.btn,.btn{min-height:44px}
 img{max-width:100%}
 
 /* The navigation and footer remain deep navy in both themes so the logo stays legible. */
-.site-header,.site-head,.site-footer,.page-foot{background:#0D1B2A!important;color:#F4F6F8!important}
+.site-header{background-color:#0D1B2A!important;background-image:linear-gradient(90deg,rgba(3,29,35,.88),rgba(3,29,35,.55)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Mara-skyline.jpg/1920px-Mara-skyline.jpg?_=20070329084418")!important;background-position:center 48%!important;background-size:cover!important;background-repeat:no-repeat!important;color:#F4F6F8!important}.site-head,.site-footer,.page-foot{background:#0D1B2A!important;color:#F4F6F8!important}
 .site-header:before{background:linear-gradient(90deg,#0D1B2AF2,#102B45D9 58%,#102B458C)!important}
 .site-header a,.site-head a,.site-footer a,.page-foot a{color:#F4F6F8}
-.brand img,.site-brand img,.who-brand img{content:url('/images/drizle-logo-refined.svg');object-fit:contain}
+.brand img,.site-brand img,.who-brand img{content:url('/images/drizle-logo-v2.svg');object-fit:contain}
 .brand img{width:clamp(220px,25vw,330px)!important;height:auto!important;max-height:92px!important}
 .site-brand img{width:clamp(220px,25vw,330px)!important;max-height:92px!important}
 .who-brand img{width:min(100%,350px)!important;height:auto!important;max-height:170px!important}
@@ -148,7 +148,7 @@ img{max-width:100%}
 /* Immersive destination explorer header follows the same brand system. */
 .exp-header,.exp-footer{background:#0D1B2A!important;color:#F4F6F8!important}
 .exp-header a,.exp-footer a{color:#F4F6F8!important}
-.exp-brand img{content:url('/images/drizle-logo-refined.svg');width:clamp(190px,25vw,300px)!important;height:auto!important;max-height:76px!important;object-fit:contain}
+.exp-brand img{content:url('/images/drizle-logo-v2.svg');width:clamp(190px,25vw,300px)!important;height:auto!important;max-height:76px!important;object-fit:contain}
 .exp-actions{display:flex;align-items:center;gap:10px}
 .exp-actions .dz-theme-toggle{flex:0 0 auto}
 @media(max-width:650px){.exp-brand img{width:clamp(150px,42vw,210px)!important;max-height:58px!important}.exp-actions{gap:6px}}
@@ -250,61 +250,3 @@ h1,h2,h3,h4,.brand-name,.page-hero h1,.events-hero h1{font-family:var(--dz-headi
 /* The transparent white wordmark needs its navy brand panel in the light theme too. */
 .who-brand{background:#0D1B2A!important;color:#F4F6F8!important;border-radius:22px!important;padding:20px!important;display:flex!important;align-items:center!important;justify-content:center!important;min-height:150px;overflow:hidden}
 .who-brand img{display:block;margin:auto!important}
-
-
-/* Drizle header restoration: clear navy navigation, no unrelated hero imagery. */
-.site-header{
-  position:sticky!important;
-  top:0!important;
-  z-index:100!important;
-  background:#0D1B2A!important;
-  color:#F4F6F8!important;
-  border-bottom:1px solid rgba(242,193,107,.28)!important;
-  box-shadow:0 8px 26px rgba(3,12,22,.22)!important;
-}
-.site-header:before{display:none!important;content:none!important}
-.site-header .header-main{
-  min-height:82px!important;
-  gap:clamp(12px,2vw,24px)!important;
-}
-.site-header .brand{flex:0 1 auto;min-width:0}
-.site-header .brand img{
-  content:url('/images/drizle-logo-refined.svg')!important;
-  width:clamp(170px,19vw,230px)!important;
-  height:78px!important;
-  max-height:78px!important;
-  object-fit:contain!important;
-}
-.site-header .search{border-color:rgba(244,246,248,.34)!important;background:rgba(255,255,255,.07)!important}
-.site-header .main-nav{
-  padding-bottom:11px!important;
-  gap:8px!important;
-}
-.site-header .main-nav a{
-  color:#E8EDF2!important;
-  border-color:rgba(255,255,255,.16)!important;
-  background:transparent!important;
-}
-.site-header .main-nav a:hover,
-.site-header .main-nav a:focus-visible,
-.site-header .main-nav a.active{
-  color:#F2C16B!important;
-  border-color:rgba(242,193,107,.72)!important;
-  background:rgba(242,193,107,.10)!important;
-}
-.site-header .hamburger{
-  background:#1B3047!important;
-  border-color:rgba(244,246,248,.32)!important;
-}
-@media(max-width:700px){
-  .site-header .header-main{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important}
-  .site-header .brand img{width:clamp(138px,39vw,178px)!important;height:62px!important;max-height:62px!important}
-  .site-header .search{width:min(36vw,190px)!important;height:38px!important}
-  .site-header .search button{width:38px!important}
-  .site-header .main-nav{padding-left:12px!important;padding-right:12px!important}
-}
-@media(max-width:420px){
-  .site-header .header-main{gap:8px!important}
-  .site-header .brand img{width:clamp(122px,36vw,150px)!important;height:56px!important;max-height:56px!important}
-  .site-header .search{width:min(34vw,145px)!important}
-}
