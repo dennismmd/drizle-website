@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Nunito:wght@400;700&display=swap');
+body, body :where(p,a,li,span,div,label,td,th,input,textarea,select,button):not([class*="icon"]):not([class*="fa-"]) {
+  font-family: 'Nunito', sans-serif !important;
+}
+h1, h2, h3, h1 *, h2 *, h3 * {
+  font-family: 'Kaushan Script', cursive !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+}
+body { background:#fffaf3 !important; color:#061a47 !important; line-height:1.6; }
+h1, h2, h3, h4 { color:#061a47 !important; }
+a { color:#005f99; }
+button, .btn, input[type="submit"] {
+  background:#ff8a00 !important;
+  color:#061a47 !important;
+  font-weight:700 !important;
+  border:0 !important;
+}
+.site-header, .site-head { background:#fff !important; border-bottom:4px solid #ff8a00 !important; }
+.site-header .brand img, .site-head .site-brand img {
+  display:block; width:clamp(220px,30vw,360px) !important; max-width:100% !important;
+  height:auto !important; max-height:none !important; object-fit:contain;
+}
+.who-brand img {
+  display:block; width:100% !important; max-width:520px !important; height:auto !important;
+  max-height:none !important; position:static !important; margin:16px auto !important;
+  box-sizing:border-box; background:#fff; padding:16px; border-radius:12px;
+}
+.site-header .brand { display:inline-flex; align-items:center; min-width:0; }
+.site-head .site-brand { display:inline-flex; align-items:center; }
+footer, footer * { color:#fff !important; }
+footer { background:#061a47 !important; }
+@media(max-width:700px) {
+ .site-header .brand img, .site-head .site-brand img { width:clamp(190px,48vw,250px) !important; }
+}
