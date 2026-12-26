@@ -275,3 +275,36 @@ html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-he
   background:#1b3a22!important;
   color:#f6e3b0!important;
 }
+
+
+/* LOGO LEGIBILITY: use the complete transparent wordmark asset on every surface. */
+.site-brand img,.brand img,.who-brand img{
+  display:block!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:transparent!important;
+  opacity:1!important;
+  visibility:visible!important;
+  filter:none!important;
+}
+.who-brand{
+  background:#fff!important;
+  color:#10233D!important;
+  border:1px solid rgba(16,35,61,.08)!important;
+  border-radius:22px!important;
+  padding:20px!important;
+  min-height:150px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  overflow:hidden!important;
+}
+.who-brand img{
+  width:min(100%,540px)!important;
+  max-height:190px!important;
+  height:auto!important;
+}
+@media(max-width:600px){
+  .who-brand{padding:16px!important;min-height:130px!important}
+  .who-brand img{width:min(100%,540px)!important;max-height:155px!important}
+}
