@@ -1,3 +1,13 @@
+// Use the current circular Drizle emblem as the favicon across all pages.
+(function(){
+ const href='/images/drizle-favicon-v2.svg?v=1';
+ let icon=document.querySelector('link[rel~="icon"]');
+ if(!icon){icon=document.createElement('link');icon.rel='icon';document.head.appendChild(icon);}
+ icon.type='image/svg+xml';icon.href=href;
+ let shortcut=document.querySelector('link[rel="shortcut icon"]');
+ if(!shortcut){shortcut=document.createElement('link');shortcut.rel='shortcut icon';document.head.appendChild(shortcut);}
+ shortcut.type='image/svg+xml';shortcut.href=href;
+})();
 document.addEventListener('DOMContentLoaded',()=>{
   const homeButton=document.getElementById('menu-toggle');
   const homePanel=document.getElementById('main-nav');
