@@ -97,10 +97,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
-  icon.rel='icon';icon.type='image/png';icon.sizes='32x32';icon.href='/favicon-32.png?v=4';
+  icon.rel='icon';icon.type='image/png';icon.sizes='32x32';icon.href='/favicon-32.png?v=5';
   head.appendChild(icon);
   document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
-    img.src='/logo-web.png?v=4';
+    img.src='/logo-web.png?v=5';
     img.alt='Drizle Travels — Kenya, Beautifully Discovered';
   });
 
