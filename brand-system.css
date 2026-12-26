@@ -1,5 +1,5 @@
 /* DRIZLE shared brand and accessibility layer — loaded after legacy page styles. */
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600&display=swap');
 
 :root{
   --dz-bg:#F2EFE7;
@@ -250,3 +250,28 @@ h1,h2,h3,h4,.brand-name,.page-hero h1,.events-hero h1{font-family:var(--dz-headi
 /* The transparent white wordmark needs its navy brand panel in the light theme too. */
 .who-brand{background:#0D1B2A!important;color:#F4F6F8!important;border-radius:22px!important;padding:20px!important;display:flex!important;align-items:center!important;justify-content:center!important;min-height:150px;overflow:hidden}
 .who-brand img{display:block;margin:auto!important}
+
+
+/* DRIZLE PAGE THEME — user-approved palette and typography.
+   Navigation/header and its descendants are intentionally excluded. */
+html,html body{background:#0f2414!important}
+html body *:not(header,header *,.site-header,.site-header *,img,video,input,textarea,select,button,.site-head,.site-head *, .exp-header,.exp-header *){
+  background-color:transparent!important;
+  color:#f6e3b0!important;
+  text-shadow:none!important;
+  font-family:'Poppins',sans-serif!important;
+}
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *),
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *) *{
+  color:#ff9f1c!important;
+  font-family:'Playfair Display',serif!important;
+}
+html body a:not(header *, .site-header *, .site-head *, .exp-header *){color:#8ee05a!important}
+html body :is(button,.btn,input[type="submit"]):not(header *, .site-header *, .site-head *, .exp-header *){
+  background:#ff9f1c!important;
+  color:#0f2414!important;
+}
+html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-header *, .site-head *, .exp-header *){
+  background:#1b3a22!important;
+  color:#f6e3b0!important;
+}
