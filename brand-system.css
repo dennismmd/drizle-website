@@ -431,3 +431,29 @@ h2:after{background:#0F766E!important}
 .dz-form .dz-consent input[type=checkbox]:checked{background:#0F766E!important;border-color:#2DD4BF!important}
 .dz-bar .dz-contact-toggle{border-color:#2DD4BF!important}
 .dz-theme-toggle,.theme-toggle{display:none!important}
+
+
+/* Final high-specificity overrides for the legacy global orange rules. */
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *),
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *) *{
+  color:#F1F7F4!important;
+}
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *) em,
+html body :is(h1,h2,h3,h4):not(header *, .site-header *, .site-head *, .exp-header *) em *{
+  color:#2DD4BF!important;
+}
+html body a:not(header *, .site-header *, .site-head *, .exp-header *){
+  color:#60A5FA!important;
+}
+html body a:not(header *, .site-header *, .site-head *, .exp-header *):hover{
+  color:#93C5FD!important;
+}
+html body :is(button,.btn,input[type="submit"]):not(header *, .site-header *, .site-head *, .exp-header *){
+  background:#0F766E!important;color:#F4FFFC!important;border-color:#0F766E!important;
+}
+html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-header *, .site-head *, .exp-header *){
+  background:#122A25!important;color:#F1F7F4!important;border-color:#39766C!important;
+}
+html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-header *, .site-head *, .exp-header *)::placeholder{
+  color:#AFC4BC!important;opacity:1;
+}
