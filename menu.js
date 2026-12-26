@@ -167,19 +167,5 @@ document.addEventListener('DOMContentLoaded',()=>{
     pageHero.style.backgroundImage='linear-gradient(90deg,rgba(5,17,29,.88),rgba(5,17,29,.42) 58%,rgba(5,17,29,.18)),url("/images/travel-with-us-sunset.webp")';
   }
   const meta=document.querySelector('meta[name="theme-color"]');
-    if(meta)meta.content=theme==='dark'?'#0D1B2A':'#F2EFE7';
-    document.querySelectorAll('.dz-theme-toggle').forEach(updateButton);
-  }
-  function addToggle(){
-    const host=document.querySelector('.header-actions')||document.querySelector('.site-head .inner')||document.querySelector('.exp-actions');
-    if(!host||host.querySelector('.dz-theme-toggle'))return;
-    const button=document.createElement('button');
-    button.type='button';button.className='dz-theme-toggle';button.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark'));
-    const menu=host.querySelector('#menu-toggle,.menu-toggle,#exp-menu');
-    if(menu)host.insertBefore(button,menu);else host.appendChild(button);
-    updateButton(button);
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addToggle,{once:true});else addToggle();
-  const meta=document.querySelector('meta[name="theme-color"]');
   if(meta)meta.content='#0B1B18';
 })();
