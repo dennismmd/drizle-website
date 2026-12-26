@@ -1,22 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-<title id="title">Drizle Travels emblem</title>
+<title id="title">Drizle Travels circular emblem</title>
 <defs>
- <clipPath id="disc"><circle cx="256" cy="256" r="190"/></clipPath>
- <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35B8E8"/><stop offset="1" stop-color="#0879B9"/></linearGradient>
+ <clipPath id="disc"><circle cx="256" cy="256" r="230"/></clipPath>
+ <linearGradient id="sun" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#FFE23B"/><stop offset=".55" stop-color="#FFAA12"/><stop offset="1" stop-color="#F36B16"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#43D0F2"/><stop offset=".55" stop-color="#159FD5"/><stop offset="1" stop-color="#075B9B"/></linearGradient>
 </defs>
-<rect width="512" height="512" rx="112" fill="#10233D"/>
-<circle cx="256" cy="256" r="202" fill="none" stroke="#F7F7F2" stroke-width="14"/>
 <g clip-path="url(#disc)">
- <circle cx="256" cy="218" r="119" fill="#F28C18"/>
- <path d="M253 239c-2-48 8-79 20-112" fill="none" stroke="#10233D" stroke-width="10" stroke-linecap="round"/>
- <path d="M270 128c-32-34-65-35-93-18 34 0 57 12 77 31-38-16-68-9-91 13 39-9 66-3 91 13-31-4-58 8-72 31 31-17 58-18 83-8 19-8 42-7 66 5-17-26-43-37-74-34 27-14 52-15 78-7-19-25-49-33-85-26 18-16 39-23 64-23-26-19-58-17-92 8 7-20 19-35 37-48-30 4-53 26-67 63-7-21-7-41 0-61-23 22-30 53-19 91-17-13-29-30-36-51-7 32 5 62 35 90-21-4-40-14-57-30 13 29 41 48 83 50z" fill="#10233D"/>
- <path d="M74 294c58 42 104 41 148 9 48-35 89-37 137-3 27 19 52 23 79 11v116H74z" fill="#0B3458"/>
- <path d="M65 316c61 42 112 43 158 10 49-35 91-37 139-3 31 22 59 24 89 8" fill="none" stroke="url(#sea)" stroke-width="24" stroke-linecap="round"/>
- <path d="M64 362c58 37 108 38 155 7 50-34 93-35 140-3 30 20 59 22 91 6" fill="none" stroke="#42BDE8" stroke-width="17" stroke-linecap="round"/>
- <path d="M104 404c50 22 91 20 130-6 46-31 84-32 128-7" fill="none" stroke="#F4F7F8" stroke-width="10" stroke-linecap="round"/>
- <path d="M131 251c0-31 25-56 56-56s56 25 56 56c0 39-56 103-56 103s-56-64-56-103z" fill="#F7F7F2" stroke="#10233D" stroke-width="7"/>
- <circle cx="187" cy="251" r="17" fill="#F28C18"/>
+ <circle cx="256" cy="208" r="190" fill="url(#sun)"/>
+ <path d="M250 282c-3-80 10-139 34-202" fill="none" stroke="#10233D" stroke-width="16" stroke-linecap="round"/>
+ <path d="M284 101c-51-56-109-58-155-29 58 0 98 20 132 53-65-27-116-15-155 22 66-15 113-5 155 22-53-7-99 14-123 53 53-29 99-31 142-14 32-14 71-12 112 9-29-44-73-63-126-58 46-24 89-26 133-12-32-43-83-56-145-44 31-27 66-39 109-39-44-32-99-29-157 14 12-34 33-60 63-82-51 7-90 44-114 107-12-36-12-70 0-104-39 37-51 90-32 155-29-22-49-51-61-87-12 54 9 105 60 153-36-7-69-24-98-51 22 49 70 82 141 85z" fill="#10233D"/>
+ <!-- Elephant silhouette -->
+ <path d="M326 284c14-32 46-50 88-50 36 0 64 16 79 41l24 14c15 8 23 23 23 42v30c0 15-10 25-24 25h-12l-8 40h-20l-4-40h-57l-7 40h-20l-2-42c-34-5-58-26-67-55l-17-3c-14-3-22-14-22-27v-14c0-12 8-20 20-22l26-14z" fill="#10233D"/>
+ <path d="M403 250c-24 3-40 21-42 44 20 15 42 17 63 2-1-21-7-36-21-46z" fill="#173A62"/>
+ <path d="M510 308c18 18 21 40 14 65-5 17-17 25-32 25" fill="none" stroke="#10233D" stroke-width="19" stroke-linecap="round"/>
+ <path d="M505 357c-12 5-20 3-27-4" fill="none" stroke="#F8F7F0" stroke-width="5" stroke-linecap="round"/>
+ <path d="M0 342c92 68 162 70 233 15 76-55 141-59 217-5 43 30 83 36 133 17v170H0z" fill="#0B3458"/>
+ <path d="M-10 375c100 69 183 70 258 16 80-57 148-59 226-5 50 35 95 39 145 13" fill="none" stroke="url(#sea)" stroke-width="39" stroke-linecap="round"/>
+ <path d="M-12 449c95 60 176 62 253 12 82-55 152-57 229-5 49 33 96 36 148 10" fill="none" stroke="#42BDE8" stroke-width="28" stroke-linecap="round"/>
+ <path d="M60 508c78 35 143 32 204-10 75-51 137-52 209-11" fill="none" stroke="#F5F7F6" stroke-width="17" stroke-linecap="round"/>
+ <path d="M75 276c0-46 37-83 83-83s83 37 83 83c0 58-83 153-83 153s-83-95-83-153z" fill="#F04419" stroke="#F7F7F2" stroke-width="9"/>
+ <circle cx="158" cy="276" r="26" fill="#F7F7F2"/>
 </g>
-<path d="M286 76l53 13 29-23 13 4-17 28 36 9-4 11-40-2-25 27-10-4 13-31-53-20z" fill="#F7F7F2"/>
-<path d="M335 85l35-19 12 4-18 24" fill="#F7F7F2"/>
+<path d="M314 28l75 20 45-35 20 7-25 42 55 13-7 17-60-4-38 40-15-7 18-45-75-29z" fill="#10233D"/>
 </svg>
