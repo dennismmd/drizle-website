@@ -94,13 +94,14 @@ document.addEventListener('DOMContentLoaded',()=>{
     css.rel='stylesheet';css.href='/brand-system.css';css.dataset.drizleBrandSystem='true';
     head.appendChild(css);
   }
+  /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
-  icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-favicon-v2.svg?v=2';
+  icon.rel='icon';icon.type='image/png';icon.sizes='32x32';icon.href='/favicon-32.png?v=4';
   head.appendChild(icon);
   document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
-    img.src='/images/drizle-logo-v2.svg';
-    img.alt='Drizle Travels — Discover, Connect, Create';
+    img.src='/logo-web.png?v=4';
+    img.alt='Drizle Travels — Kenya, Beautifully Discovered';
   });
 
   /* Give every interior page its own photographic opening. */
