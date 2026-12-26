@@ -1,12 +1,12 @@
 // Use the current circular Drizle emblem as the favicon across all pages.
 (function(){
- const href='/images/drizle-favicon-v2.svg?v=1';
+ const href='/favicon.ico?v=7';
  let icon=document.querySelector('link[rel~="icon"]');
  if(!icon){icon=document.createElement('link');icon.rel='icon';document.head.appendChild(icon);}
- icon.type='image/svg+xml';icon.href=href;
+ icon.type='image/x-icon';icon.href=href;
  let shortcut=document.querySelector('link[rel="shortcut icon"]');
  if(!shortcut){shortcut=document.createElement('link');shortcut.rel='shortcut icon';document.head.appendChild(shortcut);}
- shortcut.type='image/svg+xml';shortcut.href=href;
+ shortcut.type='image/x-icon';shortcut.href=href;
 })();
 document.addEventListener('DOMContentLoaded',()=>{
   const homeButton=document.getElementById('menu-toggle');
@@ -107,13 +107,24 @@ document.addEventListener('DOMContentLoaded',()=>{
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
-  icon.rel='icon';icon.type='image/png';icon.sizes='32x32';icon.href='/favicon-32.png?v=5';
-  head.appendChild(icon);
+  [
+    {rel:'icon',type:'image/x-icon',sizes:'any',href:'/favicon.ico?v=7'},
+    {rel:'icon',type:'image/png',sizes:'32x32',href:'/favicon-32.png?v=7'},
+    {rel:'icon',type:'image/png',sizes:'192x192',href:'/favicon-192.png?v=7'},
+    {rel:'icon',type:'image/png',sizes:'512x512',href:'/favicon-512.png?v=7'},
+    {rel:'apple-touch-icon',type:'image/png',sizes:'180x180',href:'/apple-touch-icon.png?v=7'}
+  ].forEach(item=>{const link=document.createElement('link');Object.assign(link,item);head.appendChild(link);});
   document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
-    img.src='/logo-web.png?v=5';
-    img.alt='Drizle Travels — Kenya, Beautifully Discovered';
+    img.src='/logo-ocean.png?v=7';
+    img.alt='Drizle Travels — Discover, Connect, Create';
   });
 
+  if(!document.querySelector('[data-drizle-logo-style]')){
+    const style=document.createElement('style');
+    style.dataset.drizleLogoStyle='true';
+    style.textContent='.brand img,.site-brand img,.who-brand img,.exp-brand img{display:block;max-width:100%;height:auto;object-fit:contain;filter:none;opacity:1;mix-blend-mode:normal}.who-brand img{width:100%;max-width:540px;margin:16px auto}';
+    head.appendChild(style);
+  }
   /* Give every interior page its own photographic opening. */
   const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
   document.body.classList.add('dz-page-'+page);
