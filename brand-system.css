@@ -33,7 +33,7 @@ img{max-width:100%}
 .site-header{background-color:#0D1B2A!important;background-image:linear-gradient(90deg,rgba(3,29,35,.88),rgba(3,29,35,.55)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Mara-skyline.jpg/1920px-Mara-skyline.jpg?_=20070329084418")!important;background-position:center 48%!important;background-size:cover!important;background-repeat:no-repeat!important;color:#F4F6F8!important}.site-head,.site-footer,.page-foot{background:#0D1B2A!important;color:#F4F6F8!important}
 .site-header:before{background:linear-gradient(90deg,#0D1B2AF2,#102B45D9 58%,#102B458C)!important}
 .site-header a,.site-head a,.site-footer a,.page-foot a{color:#F4F6F8}
-.brand img,.site-brand img,.who-brand img{content:url('/images/drizle-logo-v2.svg');object-fit:contain}
+.brand img,.site-brand img,.who-brand img{object-fit:contain}
 .brand img{width:clamp(220px,25vw,330px)!important;height:auto!important;max-height:92px!important}
 .site-brand img{width:clamp(220px,25vw,330px)!important;max-height:92px!important}
 .who-brand img{width:min(100%,350px)!important;height:auto!important;max-height:170px!important}
@@ -148,7 +148,7 @@ img{max-width:100%}
 /* Immersive destination explorer header follows the same brand system. */
 .exp-header,.exp-footer{background:#0D1B2A!important;color:#F4F6F8!important}
 .exp-header a,.exp-footer a{color:#F4F6F8!important}
-.exp-brand img{content:url('/images/drizle-logo-v2.svg');width:clamp(190px,25vw,300px)!important;height:auto!important;max-height:76px!important;object-fit:contain}
+.exp-brand img{width:clamp(190px,25vw,300px)!important;height:auto!important;max-height:76px!important;object-fit:contain}
 .exp-actions{display:flex;align-items:center;gap:10px}
 .exp-actions .dz-theme-toggle{flex:0 0 auto}
 @media(max-width:650px){.exp-brand img{width:clamp(150px,42vw,210px)!important;max-height:58px!important}.exp-actions{gap:6px}}
