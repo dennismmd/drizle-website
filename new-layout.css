@@ -36,7 +36,7 @@
 .kenya-mark{display:inline-block;width:24px;height:27px;vertical-align:middle;flex:0 0 auto;filter:drop-shadow(0 1px 2px #0005)}
 .nav-kenya-mark{margin-right:7px}.footer-kenya-mark{width:36px;height:40px}
 .social-pill svg{width:17px;height:17px;display:block;flex:0 0 auto}.social-pill{gap:8px}
-@media(max-width:650px){.site-header{background-position:58% center}.header-main{background:#062c38a8}.dz-bar{bottom:calc(6.25rem + env(safe-area-inset-bottom,0px))!important}.dz-bar a{min-height:38px;padding:.55rem .75rem;font-size:12px}}
+@media(max-width:650px){.site-header{background-position:58% center}.header-main{background:transparent!important}.dz-bar{bottom:calc(6.25rem + env(safe-area-inset-bottom,0px))!important}.dz-bar a{min-height:38px;padding:.55rem .75rem;font-size:12px}}
 
 /* Restore the simple navigation and compact footer presentation. */
 .main-nav .nav-home{display:inline-flex;align-items:center;gap:0}
@@ -73,7 +73,9 @@ p,li,small,label,.note,.lead,.card p,.page-card p,.article-item p{color:#4c6267}
  background-size:cover;
  background-repeat:no-repeat;
 }
-.site-header{min-height:190px}\n.site-header .header-main{min-height:128px;background:transparent}\n.site-header .main-nav{background:transparent}
+.site-header{min-height:190px}
+.site-header .header-main{min-height:128px;background:transparent!important}
+.site-header .main-nav{background:transparent!important}
 .site-header .main-nav a{color:#fff;text-shadow:0 1px 3px #001b20}
 .site-header .main-nav a:hover,.site-header .main-nav a.active{color:#ffe2a0}
 .footer-bottom{justify-content:center;flex-wrap:wrap;text-align:center}
