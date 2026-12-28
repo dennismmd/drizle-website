@@ -6,3 +6,7 @@
 .destination-facts b{font:500 19px var(--serif);color:#052c38}
 .destination-facts span{font-size:12px;color:#657a7e}
 @media(max-width:600px){.destination-facts{grid-template-columns:1fr}}
+
+/* Dark page background is applied before the shared redesign stylesheet loads. */
+html{background:#10291F;color-scheme:dark}
+body{background:#10291F;color:#F3F5EF}
