@@ -169,3 +169,20 @@ body{min-height:100vh}
 .guide-gallery-controls{display:flex;align-items:center;gap:7px!important}
 .guide-gallery-controls button{width:13px!important;height:3px!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:2px!important;background:#ffffff78!important;box-shadow:none!important;transform:none!important}
 .guide-gallery-controls button.is-active{width:22px!important;height:3px!important;border-radius:2px!important;background:#e5d2a5!important;transform:none!important}
+
+
+/* Homepage campaign signature: anchored to the lower edge of the hero,
+   with clear space from the photo-slider markers. */
+.hero-welcome-panel{position:absolute!important;z-index:6!important;top:auto!important;right:0!important;bottom:0!important;left:auto!important;transform:none!important;width:min(46%,560px)!important;min-height:132px;padding:22px clamp(22px,3.2vw,46px) 24px!important;display:flex;flex-direction:column;justify-content:center;gap:7px;border:0!important;border-radius:0!important;box-shadow:0 -8px 30px rgba(0,20,14,.12)!important;backdrop-filter:blur(10px);background:linear-gradient(105deg,rgba(23,61,44,.96) 0 48%,rgba(243,245,239,.96) 48% 100%)!important}
+.hero-welcome-panel h2{max-width:100%;margin:0!important;color:#f3f5ef!important;font:700 clamp(27px,3vw,40px)/1.08 "Libre Baskerville",Georgia,serif!important;letter-spacing:-.035em}
+.hero-welcome-panel p{display:block!important;width:max-content;max-width:100%;margin:0!important;color:#244b3e!important;font:600 clamp(14px,1.25vw,17px)/1.35 "Montserrat",Arial,sans-serif!important;font-style:normal!important}
+.hero-welcome-panel p:after{display:none!important}
+.hero-welcome-panel>span{color:#d9c28d;font:700 9px/1.4 "Montserrat",Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.hero-dots{left:clamp(18px,4vw,54px)!important;right:auto!important;bottom:24px!important;transform:none!important}
+.who-brand{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:12px!important;min-height:250px;padding:34px 24px!important;text-align:center;background:linear-gradient(145deg,#173d2c,#10291f)!important;border:1px solid rgba(220,231,218,.16);border-radius:16px!important;box-shadow:0 18px 42px rgba(0,0,0,.16)}
+.who-brand-name{display:flex;align-items:baseline;justify-content:center;gap:10px;line-height:1}
+.who-brand-name span:first-child{color:#f3f5ef;font:700 clamp(36px,4vw,54px)/1 "Libre Baskerville",Georgia,serif;letter-spacing:-.055em}
+.who-brand-name span:last-child{color:#d9c28d;font:600 clamp(24px,2.6vw,34px)/1 "Montserrat",Arial,sans-serif;letter-spacing:.015em}
+.who-brand-motto{margin:0!important;color:#e4d2a5!important;font:700 10px/1.5 "Montserrat",Arial,sans-serif!important;letter-spacing:.2em;text-transform:uppercase}
+.who-brand-tagline{margin:0!important;color:#f3f5ef!important;font:italic 500 clamp(15px,1.6vw,19px)/1.4 "Libre Baskerville",Georgia,serif!important;letter-spacing:.01em}
+@media(max-width:700px){.hero-welcome-panel{width:min(88%,430px)!important;min-height:112px;padding:17px 20px 18px!important;background:linear-gradient(105deg,rgba(23,61,44,.97) 0 48%,rgba(243,245,239,.97) 48% 100%)!important}.hero-welcome-panel h2{font-size:clamp(25px,7vw,34px)!important}.hero-welcome-panel p{font-size:13px!important}.hero-welcome-panel>span{font-size:8px}.hero-dots{left:16px!important;bottom:17px!important}.who-brand{min-height:190px;padding:28px 16px!important}.who-brand-name{gap:7px}.who-brand-name span:first-child{font-size:36px}.who-brand-name span:last-child{font-size:24px}.who-brand-motto{font-size:8px!important;letter-spacing:.16em}.who-brand-tagline{font-size:15px!important}}
