@@ -121,9 +121,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
   document.body.classList.add('dz-page-'+page);
   const pagePhotos={
-    journal:"/images/attractions-kilimanjaro.webp",
     "journal-archive":"/images/flamingos-dusk.webp",
-    partnerships:"/images/accessibility-safari-vehicles.webp",
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
