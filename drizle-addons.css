@@ -156,3 +156,7 @@
 
 /* Keep the removed floating contact launcher hidden if an older cached script remains. */
 .dz-bar{display:none!important}
+
+/* Match the Drizle editorial font system in the destination finder and map. */
+.dz-sec h2,.dz-q{font-family:"Libre Baskerville",Georgia,serif!important}
+.dz-sec,.dz-sec button,.dz-sec input,.dz-sec select,.dz-sec textarea,.dz-opt,.dz-btn,.dz-chip{font-family:"Mulish",Arial,sans-serif!important}
