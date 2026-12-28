@@ -164,3 +164,8 @@ body{min-height:100vh}
 .site-header{background:#173D2C!important;background-image:none!important;border:0!important;min-height:0!important}
 .site-header .header-main{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important}
 .site-header:before,.site-head:before,.site-head:after,.site-header:after{display:none!important}
+
+/* Destination-guide galleries use the same understated underscore markers. */
+.guide-gallery-controls{display:flex;align-items:center;gap:7px!important}
+.guide-gallery-controls button{width:13px!important;height:3px!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:2px!important;background:#ffffff78!important;box-shadow:none!important;transform:none!important}
+.guide-gallery-controls button.is-active{width:22px!important;height:3px!important;border-radius:2px!important;background:#e5d2a5!important;transform:none!important}
