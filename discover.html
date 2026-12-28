@@ -17,12 +17,12 @@
 .discover-section-title h2{font:400 clamp(25px,4vw,36px) 'DM Serif Display',Georgia,serif;margin:0;color:#fff}
 .discover-section-title p{margin:0;color:#C2D0C5;font-size:13px}
 .discover-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.discover-card{display:flex;gap:14px;align-items:flex-start;min-height:124px;padding:19px;border:1px solid #ffffff24;border-radius:16px;background:#173D2C;color:#F3F5EF!important;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.discover-card{font:inherit;text-align:left;cursor:pointer;display:flex;gap:14px;align-items:flex-start;min-height:124px;padding:19px;border:1px solid #ffffff24;border-radius:16px;background:#173D2C;color:#F3F5EF!important;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
 .discover-card:hover{transform:translateY(-3px);border-color:#D8C18A;background:#1d4933}
 .discover-symbol{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:#24543B;color:#E5D2A5;font-size:23px}
 .discover-card h3{font:600 17px 'Manrope',Arial,sans-serif;margin:1px 0 5px;color:#fff}
 .discover-card p{font-size:12px;line-height:1.55;margin:0;color:#C2D0C5}
-.discover-card .discover-arrow{display:block;margin-top:10px;font-size:11px;font-weight:700;color:#E5D2A5}
+.discover-coming{cursor:default;opacity:.86}.discover-surprise{width:100%}.discover-card .discover-arrow{display:block;margin-top:10px;font-size:11px;font-weight:700;color:#E5D2A5}
 .discover-note{margin-top:28px;padding:17px 19px;border-left:3px solid #D8C18A;background:#173D2C;border-radius:0 12px 12px 0;color:#C2D0C5;font-size:13px}
 @media(max-width:760px){.discover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-section-title{display:block}.discover-section-title p{margin-top:6px}}
 @media(max-width:480px){.discover-grid{grid-template-columns:1fr}.discover-card{min-height:0}.discover-hero{border-radius:18px}}
@@ -39,17 +39,24 @@
 <a class="discover-card" href="journal.html"><span class="discover-symbol" aria-hidden="true">▤</span><span><h3>Travel stories</h3><p>Read travel headlines, destination features and tourism inspiration.</p><span class="discover-arrow">Open the journal ↗</span></span></a>
 <a class="discover-card" href="tours.html"><span class="discover-symbol" aria-hidden="true">✧</span><span><h3>Plan a journey</h3><p>Explore tours and experiences as you shape your next trip.</p><span class="discover-arrow">Explore journeys ↗</span></span></a>
 <a class="discover-card" href="destination-experience.html?category=wildlife"><span class="discover-symbol" aria-hidden="true">♧</span><span><h3>Travel inspiration</h3><p>Find ideas for safari escapes, coastal breaks, nature and culture.</p><span class="discover-arrow">Find inspiration ↗</span></span></a>
-<a class="discover-card" href="destination-guides.html"><span class="discover-symbol" aria-hidden="true">↗</span><span><h3>Surprise me</h3><p>Let a destination guide be your starting point for an unexpected discovery.</p><span class="discover-arrow">Discover somewhere ↗</span></span></a>
+<button class="discover-card discover-surprise" type="button" id="surprise-destination"><span class="discover-symbol" aria-hidden="true">↗</span><span><h3>Surprise me</h3><p>Get sent to a randomly selected destination guide.</p><span class="discover-arrow">Find somewhere unexpected ↗</span></span></button>
 </section>
 <div class="discover-section-title"><div><h2>Travel tools &amp; community</h2><p>Practical tools and trusted experiences are part of the Discover journey.</p></div></div>
 <section class="discover-grid" aria-label="Travel tools and community">
 <a class="discover-card" href="tours.html"><span class="discover-symbol" aria-hidden="true">▣</span><span><h3>Trip planner</h3><p>Start exploring available tours and experiences while the itinerary builder is developed.</p><span class="discover-arrow">Explore trip options ↗</span></span></a>
-<a class="discover-card" href="currency.html"><span class="discover-symbol" aria-hidden="true">¤</span><span><h3>Currency converter</h3><p>Convert travel budgets between currencies.</p><span class="discover-arrow">Currency tool ↗</span></span></a>
-<a class="discover-card" href="travel-essentials.html"><span class="discover-symbol" aria-hidden="true">✓</span><span><h3>Travel essentials</h3><p>Useful preparation information and practical travel checklists.</p><span class="discover-arrow">Travel checklist ↗</span></span></a>
-<a class="discover-card" href="reviews.html"><span class="discover-symbol" aria-hidden="true">☆</span><span><h3>Drizle reviews</h3><p>Read and share destination, tour operator and accommodation experiences.</p><span class="discover-arrow">Read reviews ↗</span></span></a>
+<article class="discover-card discover-coming"><span class="discover-symbol" aria-hidden="true">¤</span><span><h3>Currency converter</h3><p>A travel-budget converter with clearly dated exchange rates.</p><span class="discover-arrow">Planned feature · Next stage</span></span></article>
+<article class="discover-card discover-coming"><span class="discover-symbol" aria-hidden="true">✓</span><span><h3>Travel essentials</h3><p>Practical preparation guides and useful travel checklists.</p><span class="discover-arrow">Planned feature · Next stage</span></span></article>
+<article class="discover-card discover-coming"><span class="discover-symbol" aria-hidden="true">☆</span><span><h3>Drizle reviews</h3><p>Star-rated visitor reviews of destinations, tour operators, transport and accommodation, moderated before publication.</p><span class="discover-arrow">Planned feature · Moderated submissions</span></span></article>
 </section>
 <p class="discover-note">Drizle Discover is being introduced in stages. Existing destination guides, events and journal links are live. New tools and the moderated review community will be activated as each feature is ready.</p>
 </main>
 <footer class="page-foot"><div class="inner"><strong>DRIZLE Travels · Kenya, Beautifully Discovered</strong><p><a href="index.html">Home</a><a href="destination-guides.html">Destinations</a><a href="events.html">Events</a><a href="journal.html">Journal</a><a href="privacy.html">Privacy</a></p><small>© 2026 DRIZLE Travels. All rights reserved.</small></div></footer>
+<script>
+(function(){
+ const links=['guides/maasai-mara.html','guides/amboseli.html','guides/tsavo.html','guides/samburu.html','guides/diani-beach.html','guides/watamu.html','guides/lamu.html','guides/mount-kenya.html','guides/hells-gate.html','guides/kerio-valley.html'];
+ const button=document.getElementById('surprise-destination');
+ if(button)button.addEventListener('click',()=>{const choice=links[Math.floor(Math.random()*links.length)];window.location.href=choice;});
+})();
+</script>
 <script src="menu.js" defer></script>
 </body></html>
