@@ -119,3 +119,11 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Lamu Cultural Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-lamu-cultural-festival/).
 - Lewa Safari Marathon — [My Best Runs](https://mybestruns.com/running-news.php?r=SafaricomLewaMarathon).
 - Koroga Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-the-koroga-festival/).
+
+
+## Homepage Nature & Adventure category carousel
+
+- Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell's_Gate,_Kenya.jpg
+- Aberdare National Park, Kenya.jpg — Nina R, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Aberdare_National_Park,_Kenya.jpg
+- Kerio valley.jpg — Mekami, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Kerio_valley.jpg
+- Mt Kenya landscape.jpg — saragoldsmith, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Mt_Kenya_landscape.jpg
