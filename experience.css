@@ -17,3 +17,8 @@ body{font-family:var(--sans)}
 .exp-header,.exp-actions,.place-card a,.detail-actions{font-family:var(--dz-soft)}
 h1,h2,h3,h4,.detail-content h2,.destination-facts b{font-family:var(--serif)}
 .editorial-kicker{font-family:var(--dz-editorial)}
+
+/* Underscore-style image indicators, consistent with the homepage. */
+.hero-controls,.detail-controls{display:flex;align-items:center;gap:7px;right:clamp(16px,4vw,28px);bottom:20px}
+.hero-controls button,.detail-controls button{width:13px!important;height:3px!important;min-width:0!important;min-height:0!important;padding:0!important;border:0!important;border-radius:2px!important;background:#ffffff78!important;box-shadow:none!important;font-size:0!important;line-height:0!important;transition:width .2s ease,background-color .2s ease!important}
+.hero-controls button[aria-current="true"],.detail-controls button[aria-current="true"]{width:22px!important;height:3px!important;background:#e5d2a5!important}
