@@ -140,3 +140,18 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 ## Events page slideshow
 
 - Lamu Boats.jpg — Ali Ahmed, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg
+
+
+## Homepage Wildlife & Safari category carousel
+
+- Reserve samburu faune.jpg — Daniel Fafard (Dreamdan), Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Reserve_samburu_faune.jpg
+- Samburu Elephant 2007.jpg — Whit Welles, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Samburu_Elephant_2007.jpg
+- Elephant family at Samburu National Park.jpg — Sam Kasimba, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Elephant_family_at_Samburu_National_Park.jpg
+- Samburu Elephant.jpg — George Karau, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Samburu_Elephant.jpg
+
+## Homepage Coastal Paradise category carousel
+
+- Diani Beach, Mombasa, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Diani_Beach,_Mombasa,_Kenya.jpg
+- Watamu beach.jpg — N Beenay, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Watamu_beach.jpg
+- Malindi, Kenya 02.JPG — Ruslik0, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Malindi,_Kenya_02.JPG
+- Malindi Sea.jpg — ordercrazy, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Malindi_Sea.jpg
