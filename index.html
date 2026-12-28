@@ -51,7 +51,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=7">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="drizle-addons.css">
 <style id="drizle-critical-theme">html{background:#10291F;color-scheme:dark}body{margin:0;background:#10291F;color:#F3F5EF}.site-header{background:#173D2C!important;background-image:none!important;border:0!important;box-shadow:0 5px 18px #06170f45}.site-header:before{display:none!important}.header-main{min-height:68px;padding-top:7px;padding-bottom:7px}.brand-name{color:#fff}.brand-motto{color:#D6E4D7;border:0}</style>
 <link rel="stylesheet" href="new-layout.css">
@@ -64,7 +64,6 @@
 .discover-switch summary::-webkit-details-marker{display:none}
 .discover-switch summary:hover,.discover-switch[open] summary{border-color:#D8C18A;background:#2c6244}
 .discover-compass{font-size:20px;line-height:1;color:#E5D2A5}
-.discover-chevron{color:#D6E4D7}
 .discover-options{position:absolute;right:0;top:calc(100% + 9px);display:grid;gap:3px;width:min(270px,calc(100vw - 28px));padding:8px;background:#10291F;border:1px solid #ffffff35;border-radius:14px;box-shadow:0 16px 38px #0008}
 .discover-options a{display:block;padding:10px 11px;border-radius:9px;color:#F3F5EF!important;text-decoration:none;font-size:13px}
 .discover-options a:hover,.discover-options a:focus-visible{background:#24543B}
@@ -80,13 +79,13 @@
   <a class="brand" href="index.html" aria-label="Drizle Travels home"><span class="brand-copy"><span class="brand-name">Drizle Travels</span><span class="brand-motto">Discover · Connect &amp; Create</span></span></a>
   <form class="search" id="site-search"><input id="destination-search" type="search" placeholder="Search destinations..." aria-label="Search destinations"><button aria-label="Search" type="submit">⌕</button></form>
   <div class="header-actions">
-   <details class="discover-switch"><summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span><span class="discover-chevron" aria-hidden="true">⌄</span></summary><div class="discover-options"><a href="discover.html">Discover hub <small>Explore everything</small></a><a href="destination-guides.html">Destinations <small>Places and guides</small></a><a href="events.html">Events <small>What's happening</small></a><a href="journal.html">Travel stories <small>News and inspiration</small></a><a href="tours.html">Plan a journey <small>Tours and experiences</small></a></div></details>
+   <details class="discover-switch"><summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="discover.html">Discover hub <small>Explore Drizle Discover</small></a><a href="journal.html">Travel stories <small>News and inspiration</small></a></div></details>
    <button class="hamburger" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i></i><i></i><i></i></button>
   </div>
  </div>
  <nav class="main-nav" id="main-nav" aria-label="Main navigation">
   <a class="nav-home active" href="index.html" aria-label="Home"><span>Home</span></a>
-  <a href="#destinations">Destinations</a><a href="#quick-links">Services</a><a href="events.html">Events</a><a href="about.html">About Us</a><a href="our-partners.html">Partners</a><a href="journal.html">Journal</a><a href="#contact">Contact</a>
+  <a href="#destinations">Destinations</a><a href="#quick-links">Services</a><a href="#contact">Contact</a><a href="our-partners.html">Partners</a><a href="events.html">Events</a>
  </nav>
 </header>
 <main id="main">
@@ -108,7 +107,7 @@
   <article class="hero-slide"><img src="images/bomas.webp" alt="Cultural heritage at Bomas of Kenya"><div class="hero-shade"></div><div class="hero-copy"><p class="eyebrow">CULTURE & HERITAGE</p><h2>Many cultures.<br>One <em>Kenya.</em></h2><p>Meet the traditions, creativity and stories that shape our country.</p><a class="gold-btn" href="destination-experience.html?category=culture">Explore culture <b>→</b></a></div></article>
   <article class="hero-slide"><img src="images/fort-jesus.webp" alt="Fort Jesus in Mombasa"><div class="hero-shade"></div><div class="hero-copy"><p class="eyebrow">HISTORY IN EVERY PLACE</p><h2>Discover stories<br>etched in <em>time.</em></h2><p>Explore historic places, architecture and living heritage.</p><a class="gold-btn" href="guides/fort-jesus.html">Explore heritage <b>→</b></a></div></article>
  </div>
- <div class="hero-welcome-panel" id="seasonal-campaign" aria-label="Discover Kenya"><h2 data-campaign-title>Discover Kenya.</h2><p data-campaign-description>Find your next story.</p><span data-campaign-label>Explore destinations</span></div>
+ <div class="hero-welcome-panel" id="seasonal-campaign" aria-label="Discover Kenya"><h2 data-campaign-title>Discover Kenya, beautifully.</h2><p data-campaign-description>Explore. Experience. Connect.</p></div>
  <div class="hero-dots" id="hero-dots" aria-label="Choose hero slide"></div>
  
 </section>
@@ -178,8 +177,8 @@
  </div></div>
 </section>
 <section class="who-section section-wrap" id="about">
- <div class="who-brand" aria-label="Drizle Travels — Discover, Connect and Create — Kenya Beautifully Discovered"><div class="who-brand-name"><span>Drizle</span><span>Travels</span></div><p class="who-brand-motto">Discover · Connect · Create</p><p class="who-brand-tagline">Kenya Beautifully Discovered</p></div>
- <div class="who-copy"><p class="eyebrow">WHO WE ARE</p><h2>Curiosity is where<br>every journey <em>begins.</em></h2><p>Drizle Travels is a Kenya-focused tourism and destination discovery platform sharing the places, people and experiences that make our country remarkable.</p><div class="values"><span><b>Our vision</b>Make discovery more meaningful.</span><span><b>Our mission</b>Connect people with places and experiences.</span><span><b>Our values</b>Curiosity · Respect · Collaboration</span></div><a class="outline-btn" href="about.html">Our story & approach ↗</a></div>
+ <div class="who-brand" aria-label="Drizle Travels — Discover, Connect and Create"><div class="who-brand-name"><span>Drizle</span><span>Travels</span></div></div>
+ <div class="who-copy"><p class="who-brand-motto">Discover · Connect &amp; Create</p><p class="who-brand-tagline">Let Drizle Travels be your guide.</p><h2>Who We Are</h2><p>Drizle Travels is a Kenya-focused tourism and destination discovery platform sharing the places, people and experiences that make our country remarkable.</p><div class="values"><span><b>Our vision</b>Make discovery more meaningful.</span><span><b>Our mission</b>Connect people with places and experiences.</span><span><b>Our values</b>Curiosity · Respect · Collaboration</span></div><a class="outline-btn" href="about.html">Our story & approach ↗</a></div>
  <div class="who-image"><img src="images/dennis-about.jpg" alt="Dennis Mukundi, founder of Drizle Travels"></div>
 </section>
 <section class="featured section-wrap">

@@ -194,3 +194,72 @@ body{min-height:100vh}
 .hero-welcome-panel p{grid-column:2;grid-row:1}
 .hero-welcome-panel>span{grid-column:2;grid-row:2}
 @media(max-width:700px){.hero-dots{bottom:126px!important}}
+
+
+/* Evergreen hero signature: typography sits directly over the rotating photography. */
+.hero-welcome-panel{
+ position:absolute!important;z-index:6!important;top:auto!important;right:clamp(24px,7vw,100px)!important;bottom:clamp(62px,9vw,112px)!important;left:auto!important;
+ transform:none!important;width:min(43%,560px)!important;min-height:0!important;padding:0!important;
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:10px!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;background:transparent!important;
+}
+.hero-welcome-panel h2{
+ max-width:17ch!important;margin:0!important;color:#fff!important;
+ font:600 clamp(29px,3.6vw,50px)/1.12 "Cormorant Garamond",Georgia,serif!important;
+ letter-spacing:-.025em!important;text-shadow:0 3px 18px #00170f9c!important;
+}
+.hero-welcome-panel p{
+ display:block!important;width:max-content!important;max-width:100%!important;position:relative!important;margin:0!important;padding-bottom:11px!important;
+ color:#f6e7bd!important;font:600 clamp(13px,1.35vw,17px)/1.4 "Cinzel",Georgia,serif!important;
+ letter-spacing:.055em!important;text-shadow:0 2px 12px #00170f!important;
+}
+.hero-welcome-panel p:after{
+ content:""!important;display:block!important;position:absolute!important;left:0!important;bottom:0!important;width:min(100%,300px)!important;height:2px!important;
+ background:linear-gradient(90deg,#e5c16b 0%,rgba(229,193,107,.72) 48%,rgba(229,193,107,0) 100%)!important;
+ border:0!important;border-radius:0!important;transform:none!important;
+}
+.hero-welcome-panel>span{display:none!important}
+.who-brand{
+ min-height:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;
+ gap:15px!important;padding:10px 14px 20px!important;text-align:center!important;background:transparent!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+.who-brand-name{
+ display:flex!important;align-items:baseline!important;justify-content:center!important;gap:9px!important;
+ width:100%!important;max-width:460px!important;padding:19px 16px 17px!important;
+ border:1px solid rgba(220,193,107,.72)!important;border-radius:3px!important;
+ background:linear-gradient(135deg,rgba(23,61,44,.94),rgba(16,41,31,.92))!important;
+ box-shadow:0 12px 28px rgba(0,0,0,.18)!important;line-height:1!important;
+}
+.who-brand-name span:first-child{
+ color:#b8d9b9!important;font:600 clamp(39px,4.2vw,57px)/1 "Cormorant Garamond",Georgia,serif!important;
+ font-style:italic!important;letter-spacing:-.045em!important;
+}
+.who-brand-name span:last-child{
+ color:#e7c46f!important;font:600 clamp(24px,2.7vw,35px)/1 "Cinzel",Georgia,serif!important;
+ letter-spacing:.045em!important;
+}
+.who-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important}
+.who-copy .who-brand-motto{
+ margin:0 0 2px!important;color:#e7c46f!important;font:700 11px/1.5 "Cinzel",Georgia,serif!important;
+ letter-spacing:.12em!important;text-transform:uppercase!important;
+}
+.who-copy .who-brand-tagline{
+ margin:0 0 13px!important;color:#d7e4d8!important;font:italic 500 clamp(15px,1.6vw,19px)/1.5 "Cormorant Garamond",Georgia,serif!important;
+}
+.who-copy h2{
+ margin:0 0 13px!important;color:#f3f5ef!important;font:600 clamp(31px,3.4vw,43px)/1.1 "Cormorant Garamond",Georgia,serif!important;
+}
+@media(max-width:700px){
+ .hero-welcome-panel{right:18px!important;bottom:74px!important;left:20px!important;width:auto!important;max-width:440px!important;gap:7px!important}
+ .hero-welcome-panel h2{font-size:clamp(29px,8vw,39px)!important;max-width:15ch!important}
+ .hero-welcome-panel p{font-size:12px!important;letter-spacing:.035em!important}
+ .hero-welcome-panel p:after{width:min(100%,230px)!important}
+ .who-brand{padding:0 0 4px!important;gap:12px!important}
+ .who-brand-name{max-width:100%!important;padding:17px 12px 15px!important}
+ .who-brand-name span:first-child{font-size:43px!important}
+ .who-brand-name span:last-child{font-size:25px!important}
+ .who-copy .who-brand-motto{font-size:10px!important}
+ .who-copy .who-brand-tagline{font-size:17px!important}
+ .who-copy h2{font-size:35px!important}
+}
