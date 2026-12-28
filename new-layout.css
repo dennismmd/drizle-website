@@ -397,3 +397,46 @@ body,button,input,select,textarea{font-family:var(--dz-body)}
 
 /* Keep the homepage slideshow clean: no previous/next arrow controls. */
 .hero-arrow{display:none!important}
+
+
+/* Mobile-safe destination ticker: fixed label, scrolling names in their own lane. */
+.destination-ticker{
+ display:flex;align-items:center;gap:clamp(14px,2.2vw,28px);
+ min-width:0;overflow:hidden;padding:15px clamp(18px,4vw,54px);
+ background:#0b1d30;color:#f5f2e9;border-block:1px solid rgba(255,255,255,.12);
+}
+.destination-ticker .ticker-label{
+ flex:0 0 auto;position:relative;z-index:2;white-space:nowrap;
+ color:#e9d69c;font-size:10px;font-weight:800;letter-spacing:.2em;
+}
+.ticker-viewport{
+ position:relative;flex:1 1 auto;min-width:0;overflow:hidden;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 3%,#000 97%,transparent 100%);
+ mask-image:linear-gradient(90deg,transparent 0,#000 3%,#000 97%,transparent 100%);
+}
+.ticker-track{display:flex;width:max-content;animation:drizle-ticker-scroll 42s linear infinite;will-change:transform}
+.ticker-group{display:flex;flex:0 0 auto;align-items:center;gap:clamp(18px,3vw,38px);padding-right:clamp(18px,3vw,38px)}
+.ticker-group a{white-space:nowrap;color:#79aef0;font-size:14px;font-weight:750}
+.ticker-group span{color:#e9d69c;font-size:15px}
+.destination-ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes drizle-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+/* Compact, editorial campaign copy: keep the image and title in focus. */
+.hero-welcome-panel{width:min(390px,40%);min-height:0;padding:30px 28px 24px 30px}
+.hero-welcome-panel h2{font-size:clamp(24px,2.7vw,36px);line-height:1.12}
+.hero-welcome-panel p{font:600 clamp(14px,1.25vw,17px)/1.35 var(--sans);font-style:normal;margin:8px 0 0;max-width:30ch}
+.hero-welcome-panel p:after{display:none!important}
+.hero-welcome-panel>span{display:none}
+.who-brand{min-height:180px;display:flex;align-items:center;justify-content:center;padding:26px 20px}
+.who-brand strong{font:600 clamp(27px,3.1vw,39px)/1.15 var(--serif);letter-spacing:-.035em;color:#fff}
+@media(max-width:650px){
+ .destination-ticker{gap:12px;padding:13px 16px}
+ .destination-ticker .ticker-label{font-size:9px;letter-spacing:.13em}
+ .ticker-group{gap:17px;padding-right:17px}
+ .ticker-group a{font-size:13px}
+ .hero-welcome-panel{right:12px;bottom:56px;width:min(76%,310px);padding:20px 18px 16px 22px}
+ .hero-welcome-panel h2{font-size:24px}
+ .hero-welcome-panel p{font-size:13px;max-width:28ch}
+ .who-brand{min-height:112px;padding:20px 16px}
+ .who-brand strong{font-size:30px}
+}
