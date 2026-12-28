@@ -307,6 +307,33 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
  .who-section .who-brand-features>div{padding-inline:3px!important}
 }
 
+
+ /* FINAL HEADER DETAIL: make the elephant watermark readable on the pale panel,
+    and use three transparent dots for the navigation control. */
+ .site-header .header-main:after{
+  right:1%!important;top:-22%!important;width:39%!important;height:145%!important;
+  background-image:url("/images/drizle-emblem.svg?v=20261228e")!important;
+  background-position:center!important;background-size:contain!important;background-repeat:no-repeat!important;
+  opacity:.24!important;mix-blend-mode:multiply!important;pointer-events:none!important;
+ }
+ .site-header .hamburger,
+ .site-header .hamburger:hover,
+ .site-header .hamburger:active{
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:5px!important;width:42px!important;height:46px!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  box-shadow:none!important;
+ }
+ .site-header .hamburger i{
+  display:block!important;width:7px!important;height:7px!important;min-width:7px!important;min-height:7px!important;
+  border:0!important;border-radius:50%!important;background:#07583b!important;box-shadow:none!important;
+ }
+ @media(max-width:760px){
+  .site-header .header-main:after{right:0!important;top:-14%!important;width:39%!important;height:130%!important;opacity:.25!important}
+  .site-header .hamburger,.site-header .hamburger:hover,.site-header .hamburger:active{width:30px!important;height:38px!important;gap:4px!important}
+  .site-header .hamburger i{width:6px!important;height:6px!important;min-width:6px!important;min-height:6px!important}
+ }
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
