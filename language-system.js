@@ -80,8 +80,9 @@
         const dict=translations[activeLanguage]||{};
         records.forEach(record=>record.addedNodes.forEach(node=>{
           if(node.nodeType===Node.TEXT_NODE){
-            const original=node.nodeValue.trim();
-            if(dict[original])node.nodeValue=node.nodeValue.replace(original,dict[original]);
+            if(!node.datasetOriginalText)node.datasetOriginalText=node.nodeValue;
+            const original=node.datasetOriginalText.trim();
+            if(dict[original]){const lead=node.datasetOriginalText.match(/^\\s*/)[0],tail=node.datasetOriginalText.match(/\\s*$/)[0];node.nodeValue=lead+dict[original]+tail}
           }else if(node.nodeType===Node.ELEMENT_NODE&&!node.closest('script,style,noscript,.language-switch')){
             translateSubtree(node,dict);
           }
