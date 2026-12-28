@@ -14,16 +14,21 @@ document.addEventListener('DOMContentLoaded',()=>{
   const pageButton=document.querySelector('.menu-toggle');
   const pagePanel=document.getElementById('drizle-menu');
   document.querySelectorAll('.site-head .inner').forEach(inner=>{
-    if(inner.querySelector('.discover-switch'))return;
-    const details=document.createElement('details');
-    details.className='discover-switch';
-    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore Drizle Discover</small></a></div>';
+    if(inner.querySelector('.discover-link'))return;
+    const link=document.createElement('a');
+    link.className='discover-link';
+    link.href='/discover.html';
+    link.setAttribute('aria-label','Open Drizle Discover');
+    link.innerHTML='<span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span>';
     const toggle=inner.querySelector('.menu-toggle');
-    if(toggle)inner.insertBefore(details,toggle);else inner.appendChild(details);
+    if(toggle)inner.insertBefore(link,toggle);else inner.appendChild(link);
   });
-  if(pagePanel){pagePanel.innerHTML='<a href="/index.html">Home</a><a href="/destination-guides.html">Destinations</a><a href="/index.html#quick-links">Services</a><a href="/index.html#contact">Contact</a><a href="/our-partners.html">Partners</a><a href="/events.html">Events</a>';}
-  if(!document.getElementById('drizle-discover-menu')){
-    const style=document.createElement('style');style.id='drizle-discover-menu';style.textContent="\n.discover-switch{position:relative;color:#fff;font-size:12px;font-weight:700;z-index:1400;flex:0 0 auto}\n.discover-switch summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;border:1px solid #ffffff55;border-radius:999px;padding:9px 13px;min-height:40px;background:#24543B;color:#fff}\n.discover-switch summary::-webkit-details-marker{display:none}\n.discover-switch summary:hover,.discover-switch[open] summary{border-color:#D8C18A;background:#2c6244}\n.discover-compass{font-size:20px;line-height:1;color:#E5D2A5}\n.discover-options{position:absolute;right:0;top:calc(100% + 9px);display:grid;gap:3px;width:min(270px,calc(100vw - 28px));padding:8px;background:#10291F;border:1px solid #ffffff35;border-radius:14px;box-shadow:0 16px 38px #0008}\n.discover-options a{display:block;padding:10px 11px;border-radius:9px;color:#F3F5EF!important;text-decoration:none;font-size:13px}\n.discover-options a:hover,.discover-options a:focus-visible{background:#24543B}\n.discover-options small{display:block;color:#C2D0C5;font-size:10px;font-weight:500;margin-top:1px}\n.site-head .discover-switch{margin-left:auto}\n@media(max-width:700px){.discover-switch summary{padding:8px 10px;min-height:38px}.discover-options{right:-48px}}\n";document.head.appendChild(style);
+  if(pagePanel){pagePanel.innerHTML='';}
+  if(!document.getElementById('drizle-navigation-controls')){
+    const style=document.createElement('style');
+    style.id='drizle-navigation-controls';
+    style.textContent='.site-head .discover-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #D8C18A;border-radius:3px;background:#D8C18A18;color:#F3F5EF!important;text-decoration:none;font:600 11px Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.site-head .discover-compass{color:#E5D2A5;font-size:18px}.site-head .menu-toggle{border-radius:3px!important;background:#D8C18A!important;border:1px solid #D8C18A!important}.site-head .menu-toggle span{background:#10291F!important}';
+    document.head.appendChild(style);
   }
 
   function wire(button,panel){
