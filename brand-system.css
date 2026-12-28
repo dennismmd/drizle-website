@@ -457,3 +457,10 @@ html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-he
 html body :is(input:not([type="submit"]),textarea,select):not(header *, .site-header *, .site-head *, .exp-header *)::placeholder{
   color:#AFC4BC!important;opacity:1;
 }
+
+/* Final shared typography override */
+:root{--dz-heading:"Libre Baskerville",Georgia,serif;--dz-body:"Montserrat",Arial,sans-serif;--dz-soft:"Mulish",Arial,sans-serif;--dz-editorial:"Noto Serif",Georgia,serif}
+body,button,input,select,textarea{font-family:var(--dz-body),Arial,sans-serif!important}
+h1,h2,h3,h4,h5,h6,.page-hero h1,.events-hero h1,.section-heading h2,.who-copy h2,.book-copy h2{font-family:var(--dz-heading),Georgia,serif!important}
+.site-header,.site-head,.main-nav,.brand-motto,.btn{font-family:var(--dz-soft),Arial,sans-serif!important}
+.editorial-serif,.editorial-quote{font-family:var(--dz-editorial),Georgia,serif!important}
