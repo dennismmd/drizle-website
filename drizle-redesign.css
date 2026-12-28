@@ -1,0 +1,171 @@
+/* Drizle Travels redesign layer — jungle palette, compact navigation and destination ticker.
+   Loaded after the legacy brand layer so these agreed homepage styles take precedence. */
+:root{--dz-jungle:#173D2C;--dz-forest:#24543B;--dz-deep:#10291F;--dz-paper:#F3F5EF;--dz-muted:#C2D0C5}
+html,body{background:var(--dz-deep)!important;color:var(--dz-paper)}
+body{min-height:100vh}
+.site-header{position:sticky;top:0;z-index:1200;background:var(--dz-jungle)!important;background-image:none!important;color:var(--dz-paper)!important;box-shadow:0 5px 18px #06170f45;border:0!important}
+.site-header:before{display:none!important}
+.header-main{min-height:68px;padding:7px clamp(16px,4vw,54px);gap:clamp(12px,2vw,24px)}
+.brand{display:flex;align-items:center;min-width:max-content;text-decoration:none}
+.brand-copy{display:flex;flex-direction:column;gap:1px}
+.brand-name{font-size:clamp(19px,2vw,25px);font-weight:700;line-height:1.15;letter-spacing:.01em;color:#fff}
+.brand-motto{display:block;border:0;padding:0;color:#D6E4D7;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3}
+.search{height:38px;width:min(300px,27vw);border-color:#ffffff45;background:#ffffff0d}
+.search input{color:#fff}.search input::placeholder{color:#d7e2d8}.search button{color:#fff}
+.header-actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.language-switch{position:relative;color:#fff;font-size:12px;font-weight:700;z-index:1300}
+.language-switch summary{list-style:none;cursor:pointer;border:1px solid #ffffff55;border-radius:999px;padding:9px 12px;min-width:54px;text-align:center}
+.language-switch summary::-webkit-details-marker{display:none}
+.language-switch summary span{margin-left:4px;color:#D4E1D4}
+.language-options{position:absolute;right:0;top:calc(100% + 8px);display:grid;gap:0;min-width:185px;padding:7px;background:#10291F;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 14px 32px #0006}
+.language-options span{padding:8px 10px;border-radius:7px;color:#f3f5ef;font-size:12px}
+.language-options span[aria-current=true]{background:#24543B}
+.language-options small{display:block;color:#aabdaf;font-size:10px}
+.hamburger{width:42px;height:42px;border:1px solid #ffffff55;border-radius:10px;background:#24543B!important}
+.hamburger i{width:19px;height:2px;background:#fff}
+.main-nav{display:none;position:absolute;top:100%;left:0;right:0;max-width:none;margin:0;padding:13px clamp(16px,4vw,54px) 16px;background:var(--dz-deep);border-top:1px solid #ffffff1f;border-bottom:1px solid #ffffff20;box-shadow:0 16px 25px #0004;overflow:visible}
+.main-nav.open{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:8px}
+.main-nav a{padding:9px 14px;border:1px solid #ffffff24;border-radius:999px;white-space:nowrap;color:#edf4ed;font-size:12px}
+.main-nav a:hover,.main-nav a.active{background:#24543B;border-color:#8BAE91;color:#fff}
+.hero-dots{bottom:22px;gap:7px}
+.hero-dots button{width:13px;height:3px;min-height:0;border:0;border-radius:2px;background:#ffffff80;padding:0;transition:width .2s,background .2s}
+.hero-dots button.active,.hero-dots button[aria-current=true]{width:22px;border-radius:2px;background:#e4e9dc}
+.destination-ticker{display:flex;align-items:center;gap:clamp(14px,3vw,34px);overflow:hidden;padding:13px clamp(18px,4vw,54px);background:#1D4933;color:#f4f6ef;border-block:1px solid #ffffff16}
+.ticker-label{flex:0 0 auto;font-size:9px;font-weight:800;letter-spacing:.18em;color:#D8C18A}
+.ticker-track{display:flex;align-items:center;gap:clamp(13px,2.4vw,28px);min-width:max-content;white-space:nowrap;animation:drizleTicker 44s linear infinite}
+.ticker-track a{font-size:12px;font-weight:600;color:#f4f6ef;text-decoration:none}
+.ticker-track a:hover{text-decoration:underline;text-underline-offset:4px;color:#e5d2a5}
+.ticker-track span{font-size:9px;color:#d8c18a}
+.destination-ticker:hover .ticker-track,.destination-ticker:focus-within .ticker-track{animation-play-state:paused}
+@keyframes drizleTicker{to{transform:translateX(-45%)}}
+.section-wrap{margin-left:auto;margin-right:auto}
+.section-heading{align-items:center}
+.section-heading h2,.who-copy h2,.book-copy h2{color:#f3f5ef}
+.section-heading p:not(.eyebrow),.who-copy>p:not(.eyebrow){color:#c2d0c5}
+.quick-access{background:#173D2C!important;border-color:#315c43!important}
+.quick-grid a{background:#10291F!important;border-color:#42654d!important;color:#f3f5ef!important}
+.quick-grid small,.values span{color:#c2d0c5}
+.values b{color:#fff}
+.beyond-section{background:#10291F!important}
+.escape-section{background:#173D2C!important}
+.site-footer{background:#0b2118!important}
+@media(max-width:900px){.header-main{gap:12px}.search{width:min(240px,25vw)}}
+@media(max-width:700px){
+ .header-main{min-height:0;display:grid;grid-template-columns:1fr auto;grid-template-areas:"brand actions" "search search";gap:7px 10px;padding:9px 16px 10px}
+ .brand{grid-area:brand;min-width:0}
+ .brand-name{font-size:19px}
+ .brand-motto{font-size:9px;letter-spacing:.1em}
+ .header-actions{grid-area:actions;gap:8px}
+ .search{grid-area:search;width:100%;height:35px;margin:0}
+ .main-nav.open{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:stretch;gap:7px;padding:12px 14px 15px}
+ .main-nav a{display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;min-height:38px;padding:7px 4px;font-size:10px;line-height:1.2}
+ .destination-ticker{gap:14px;padding:11px 16px}
+ .ticker-label{font-size:8px}
+ .ticker-track{gap:14px;animation-duration:36s}
+ .ticker-track a{font-size:11px}
+ .hero-dots{bottom:17px;gap:6px}
+ .hero-dots button{width:11px;height:3px}
+ .hero-dots button.active,.hero-dots button[aria-current=true]{width:19px}
+}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.hero-dots button{transition:none}}
+/* Secondary pages share the compact jungle header and horizontal desktop menu. */
+.site-head{position:sticky;top:0;z-index:1200;background:var(--dz-jungle)!important;color:#fff!important;padding:8px 16px;border:0!important}
+.site-head .inner{position:relative;max-width:1280px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap}
+.site-head .site-brand{display:flex;flex-direction:column;gap:1px;color:#fff!important;font-size:0;text-decoration:none}
+.site-head .site-brand img{display:none!important}
+.site-head .site-brand:before{content:"Drizle Travels";font-size:20px;font-weight:700;line-height:1.15;letter-spacing:.01em}
+.site-head .site-brand:after{content:"Discover · Connect & Create";font-size:9px;font-weight:600;letter-spacing:.1em;color:#d6e4d7;text-transform:uppercase}
+.site-head .menu-toggle{width:40px;height:40px;background:#24543B!important;border-color:#ffffff55!important}
+.site-head .menu-panel{position:absolute;left:50%;right:auto;top:calc(100% + 8px);transform:translateX(-50%);width:min(1100px,calc(100vw - 32px));grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;background:var(--dz-deep)!important;border:1px solid #ffffff28!important}
+.site-head .menu-panel a{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 6px;color:#f3f5ef!important;font-size:11px}
+.site-head .menu-panel a:hover{background:#24543B!important;color:#fff!important}
+@media(max-width:700px){
+ .site-head{padding:8px 14px}
+ .site-head .inner{min-height:0;flex-wrap:wrap;justify-content:center;gap:7px}
+ .site-head .site-brand{width:100%;align-items:center}
+ .site-head .site-brand:before{font-size:19px}
+ .site-head .menu-toggle{width:38px;height:38px}
+ .site-head .menu-panel{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px}
+ .site-head .menu-panel a{min-height:38px;padding:6px 3px;font-size:10px}
+}
+
+/* One understated underscore indicator system for every photo slider site-wide. */
+.hero-dots,.inner-hero-dots,.slide-dots,.about-hero-dots,.events-hero-dots{
+ display:flex;align-items:center;justify-content:center;gap:7px;
+}
+.hero-dots button,.inner-hero-dots button,.slide-dots button,
+.about-hero-dots button,.events-hero-dots button{
+ display:block!important;width:13px!important;height:3px!important;min-width:0!important;min-height:0!important;
+ margin:0!important;padding:0!important;border:0!important;border-radius:2px!important;
+ background:#ffffff78!important;box-shadow:none!important;transform:none!important;
+ cursor:pointer;transition:width .2s ease,background-color .2s ease!important;
+}
+.hero-dots button.active,.hero-dots button[aria-current=true],
+.inner-hero-dots button.active,.inner-hero-dots button[aria-current=true],
+.slide-dots button.active,.slide-dots button[aria-current=true],
+.about-hero-dots button.active,.about-hero-dots button[aria-current=true],
+.events-hero-dots button.active,.events-hero-dots button[aria-current=true]{
+ width:22px!important;height:3px!important;border-radius:2px!important;
+ background:#e5d2a5!important;border:0!important;transform:none!important;
+}
+.inner-hero-arrow,.hero-arrow,.about-hero-arrow,.events-hero-arrow,
+.slideshow .slide-arrow,.slideshow .prev,.slideshow .next{display:none!important}
+.inner-hero-dots{position:absolute;z-index:5;right:clamp(18px,4vw,54px);left:auto;bottom:22px;gap:7px}
+.inner-hero-dots button:focus-visible,.hero-dots button:focus-visible,.slide-dots button:focus-visible{outline:2px solid #fff!important;outline-offset:4px}
+@media(max-width:700px){
+ .inner-hero-dots{right:16px;bottom:15px;gap:6px}
+ .inner-hero-dots button,.slide-dots button,.hero-dots button{width:11px!important}
+ .inner-hero-dots button.active,.slide-dots button.active,.hero-dots button.active{width:19px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-dots button,.inner-hero-dots button,.slide-dots button{transition:none!important}
+}
+
+/* Destination experience pages use the same compact jungle-green brand header. */
+.exp-header{min-height:64px;padding:7px clamp(16px,4vw,54px);background:#173D2C!important;color:#fff;gap:18px}
+.exp-brand{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:max-content}
+.exp-brand img{display:none!important}
+.exp-brand strong{font-size:21px;line-height:1.15;font-weight:700;color:#fff}
+.exp-brand span{border:0;padding:0;color:#D6E4D7;font-size:9px;font-weight:600;letter-spacing:.11em;text-transform:uppercase}
+.exp-actions{display:flex;align-items:center;gap:10px}
+.exp-actions .language-switch{position:relative}
+.exp-actions #exp-menu{background:#24543B;border-color:#ffffff55;width:40px;height:40px}
+.exp-header nav{top:calc(100% + 7px);left:50%;right:auto;transform:translateX(-50%);width:min(1100px,calc(100vw - 32px));display:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;background:#10291F;border-color:#ffffff35}
+.exp-header nav.open{display:grid}
+.exp-header nav a{display:flex;align-items:center;justify-content:center;text-align:center;padding:9px 6px;color:#f3f5ef}
+.exp-header nav a:hover{background:#24543B;color:#fff}
+.hero-controls,.detail-controls{position:absolute;z-index:4;right:clamp(18px,4vw,54px);bottom:22px;display:flex;align-items:center;justify-content:center;gap:7px}
+.hero-controls button,.detail-controls button{width:13px;height:3px;min-width:0;min-height:0;padding:0;border:0;border-radius:2px;background:#ffffff78;cursor:pointer}
+.hero-controls button[aria-current=true],.detail-controls button[aria-current=true]{width:22px;background:#e5d2a5}
+@media(max-width:700px){
+ .exp-header{display:grid;grid-template-columns:1fr;justify-items:center;gap:7px;padding:8px 14px}
+ .exp-brand{align-items:center}
+ .exp-brand strong{font-size:19px}
+ .exp-actions{justify-content:center}
+ .exp-header nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .exp-header nav a{font-size:10px;padding:7px 4px}
+ .hero-controls,.detail-controls{right:16px;bottom:15px;gap:6px}
+ .hero-controls button,.detail-controls button{width:11px}
+ .hero-controls button[aria-current=true],.detail-controls button[aria-current=true]{width:19px}
+}
+
+/* A restrained forest-green highlight separates the brand from the navigation field. */
+.site-header .brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 11px}
+.site-head .site-brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 12px}
+.exp-header .exp-brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 12px}
+@media(max-width:700px){
+ .site-header .brand{padding:6px 9px}
+ .site-head .site-brand,.exp-header .exp-brand{padding:6px 10px}
+}
+
+/* Final compact forest-green header across every page. */
+.site-head{background:#173D2C!important;background-image:none!important;border:0!important;padding:7px 14px!important;min-height:0!important}
+.site-head .inner{min-height:56px!important;padding:0!important}
+.site-header{background:#173D2C!important;background-image:none!important;border:0!important;min-height:0!important}
+.site-header .header-main{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important}
+.site-header:before,.site-head:before,.site-head:after,.site-header:after{display:none!important}
+
+/* Destination-guide galleries use the same understated underscore markers. */
+.guide-gallery-controls{display:flex;align-items:center;gap:7px!important}
+.guide-gallery-controls button{width:13px!important;height:3px!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:2px!important;background:#ffffff78!important;box-shadow:none!important;transform:none!important}
+.guide-gallery-controls button.is-active{width:22px!important;height:3px!important;border-radius:2px!important;background:#e5d2a5!important;transform:none!important}

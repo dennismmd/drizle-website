@@ -1,6 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700;800&family=Noto+Serif:wght@400;500;600;700&display=swap");
 
-:root{--bg:#ffffff;--surface:#f6f1e6;--ink:#0c2e35;--muted:#46646a;--line:#d6e2e1;--gold:#0b7280;--sand:#c9a05a;--sand-d:#8a6414;--deep:#0a3c44;--serif:"Inter",Arial,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#ffffff;--surface:#f6f1e6;--ink:#0c2e35;--muted:#46646a;--line:#d6e2e1;--gold:#0b7280;--sand:#c9a05a;--sand-d:#8a6414;--deep:#0a3c44;--serif:"Libre Baskerville",Georgia,serif;--sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;--dz-soft:"Mulish",Arial,sans-serif;--dz-editorial:"Noto Serif",Georgia,serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="light"]){color-scheme:light}}:root[data-theme="dark"]{color-scheme:light}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}a{color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -371,3 +371,21 @@ h1,h2,h3,h4,.site-brand,.page-hero h1,.events-hero h1{font-family:'Inter',Arial,
 .site-brand{display:inline-flex;align-items:center;min-height:52px}
 .site-brand img{display:block;width:clamp(132px,16vw,176px);height:auto;max-height:64px;object-fit:contain}
 @media(max-width:600px){.site-brand img{width:145px;max-height:56px}}
+
+/* Critical dark-theme and jungle-header baseline: prevents the legacy white flash. */
+html{background:#10291F;color-scheme:dark}
+body{background:#10291F}
+.site-head,.site-header{background:#173D2C!important;background-image:none!important;border:0!important;border-bottom:0!important;color:#F3F5EF!important}
+.site-head:before,.site-header:before{display:none!important}
+.site-head .inner{min-height:52px}
+.site-head .site-brand{font-size:20px}
+.site-header .header-main{min-height:68px;padding-top:7px;padding-bottom:7px}
+.site-header .brand-name{color:#fff}
+.site-header .brand-motto{color:#D6E4D7;border:0}
+
+/* Drizle editorial typography system */
+body,button,input,select,textarea{font-family:var(--sans)}
+h1,h2,h3,h4,h5,h6,.card h3,.q summary,.steps b,.h3{font-family:var(--serif)}
+nav,.site-head,.site-header,.btn,.gold-btn,.light-btn,.outline-btn{font-family:var(--dz-soft)}
+.editorial-kicker,.eyebrow{font-family:var(--sans);font-weight:700;letter-spacing:.16em}
+.editorial-serif{font-family:var(--dz-editorial)}

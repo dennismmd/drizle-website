@@ -119,3 +119,121 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Lamu Cultural Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-lamu-cultural-festival/).
 - Lewa Safari Marathon — [My Best Runs](https://mybestruns.com/running-news.php?r=SafaricomLewaMarathon).
 - Koroga Festival — [Paukwa](https://www.paukwa.or.ke/story-series/kefestivals/kefestivals-the-koroga-festival/).
+
+
+## Homepage Nature & Adventure category carousel
+
+- Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell's_Gate,_Kenya.jpg
+- Aberdare National Park, Kenya.jpg — Nina R, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Aberdare_National_Park,_Kenya.jpg
+- Kerio valley.jpg — Mekami, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Kerio_valley.jpg
+- Mt Kenya landscape.jpg — saragoldsmith, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Mt_Kenya_landscape.jpg
+
+
+## About page slideshow
+
+- Elephants in a Kenyan river landscape — local Drizle image asset, `images/elephants-river.webp`.
+- Nairobi National Museum — local Drizle image asset, `images/nairobi-museum.webp`.
+- Malindi coastal landmark — local Drizle image asset, `images/malindi-pillar.webp`.
+- Flamingos at dusk — local Drizle image asset, `images/flamingos-dusk.webp`.
+- Bush dining at a Kenyan safari lodge — local Drizle image asset, `images/amenities-bush-dining.webp`.
+
+## Events page slideshow
+
+- Lamu Boats.jpg — Ali Ahmed, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg
+
+
+## Homepage Wildlife & Safari category carousel
+
+- Reserve samburu faune.jpg — Daniel Fafard (Dreamdan), Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Reserve_samburu_faune.jpg
+- Samburu Elephant 2007.jpg — Whit Welles, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Samburu_Elephant_2007.jpg
+- Elephant family at Samburu National Park.jpg — Sam Kasimba, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Elephant_family_at_Samburu_National_Park.jpg
+- Samburu Elephant.jpg — George Karau, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Samburu_Elephant.jpg
+
+## Homepage Coastal Paradise category carousel
+
+- Diani Beach, Mombasa, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Diani_Beach,_Mombasa,_Kenya.jpg
+- Watamu beach.jpg — N Beenay, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Watamu_beach.jpg
+- Malindi, Kenya 02.JPG — Ruslik0, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Malindi,_Kenya_02.JPG
+- Malindi Sea.jpg — ordercrazy, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Malindi_Sea.jpg
+
+
+## Homepage destination feature cards
+
+- Lion, Maasai Mara (16161055707).jpg — Mara 1, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Lion,_Maasai_Mara_(16161055707).jpg
+- Diani beaches.jpg — Erick Moiro, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Diani_beaches.jpg
+- Giraffe with bushes in Samburu National Reserve, Kenya.jpg — Daniel Case, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Giraffe_with_bushes_in_Samburu_National_Reserve,_Kenya.jpg
+
+- Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate,_Kenya.jpg
+- Hell's Gate Gorge 02.jpg — Galkey, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_02.jpg
+
+
+## Destination-card and experience-category photography — December 2026
+
+The destination directory cards now use a distinct image for each destination. The experience-category landing pages also have their own category-level hero images. Destination card photographs are not shared between different destinations. Individual Commons file pages are the source of truth for authorship and licence terms; retain the source links and attribution required by each file.
+
+### Experience-category heroes
+- **Wildlife & Safari — tented safari camp** — local Drizle image asset: `images/accommodation-tented-camp.webp`.
+- **Coastal Destinations — Indian Ocean beach at Watamu** — Lyfec. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Indian_ocean_beach.jpg) · CC BY-SA 4.0.
+- **Nature & Adventure — Aberdare waterfall** — local Drizle image asset: `images/aberdare-falls.webp`.
+- **Culture & Heritage — Maasai community dance** — Willykamau. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Maasai_community_kenya.jpg) · CC BY-SA 4.0.
+
+### Destination directory cards
+- **Maasai Mara** — Unsplash CDN photo `photo-1671374548654-852c52d72513`.
+- **Amboseli** — Unsplash CDN photo `photo-1489392191049-fc10c97e64b6`.
+- **Tsavo** — Unsplash CDN photo `photo-1732548314474-2aff3b4e8e55`.
+- **Lake Nakuru** — [Flamingoes in Lake Nakuru National Park](https://commons.wikimedia.org/wiki/File:Flamingoes_in_Lake_Nakuru_National_Park.jpg).
+- **Samburu** — Unsplash CDN photo `photo-1591129250837-b40afb3609e1`.
+- **Diani Beach** — Unsplash CDN photo `photo-1633161112703-70b4751e9a97`.
+- **Watamu** — [White-Sand Beach in Watamu](https://commons.wikimedia.org/wiki/File:White-Sand_Beach_in_Watamu.jpg).
+- **Lamu** — [Swahili door and traditional coral walls in Lamu, Kenya](https://commons.wikimedia.org/wiki/File:Swahili_door_and_traditional_coral_walls_in_Lamu,_Kenya.jpg).
+- **Malindi** — [Malindi, Kenya 02](https://commons.wikimedia.org/wiki/File:Malindi,_Kenya_02.JPG).
+- **Mombasa** — [Mama Ngina Drive](https://commons.wikimedia.org/wiki/File:Mama_ngina_drive.jpg).
+- **Kerio Valley** — [Kerio valley](https://commons.wikimedia.org/wiki/File:Kerio_valley.jpg).
+- **Mount Kenya** — [Batian Nelion](https://commons.wikimedia.org/wiki/File:Batian_Nelion.JPG).
+- **Hell's Gate** — [Hell's Gate Gorge 02](https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_02.jpg).
+- **Lake Naivasha** — [Hippos in Lake Naivasha (5232663878)](https://commons.wikimedia.org/wiki/File:Hippos_in_Lake_Naivasha_(5232663878).jpg).
+- **Aberdare Ranges** — [Karurur Falls in Aberdare Forest](https://commons.wikimedia.org/wiki/File:Karurur_Falls_in_Aberdare_Forest.png).
+- **Nairobi Museums** — [Exterior of Nairobi National Museum, Kenya](https://commons.wikimedia.org/wiki/File:Exterior_of_Nairobi_National_Museum,_Kenya_(1).jpg).
+- **Lamu Old Town** — [Swahili carved door](https://commons.wikimedia.org/wiki/File:Swahili_carved_door.jpg).
+- **Fort Jesus** — [Fort Jesus Mombasa](https://commons.wikimedia.org/wiki/File:Fort_Jesus_Mombasa.jpg).
+- **Bomas of Kenya** — [Traditional musical performances](https://commons.wikimedia.org/wiki/File:Traditional_musical_performances.jpg).
+- **Maasai cultural experiences** — [Maasai People Clothing](https://commons.wikimedia.org/wiki/File:Maasai_People_Clothing.jpg).
+
+Unsplash images are served from the Unsplash CDN and are subject to the [Unsplash License](https://unsplash.com/license). For every Wikimedia Commons photograph, verify the file page's current attribution and licence requirements before reusing it elsewhere.
+
+- **Malindi — beach and shoreline** — [Malindi beach Kenya](https://commons.wikimedia.org/wiki/File:Malindi_beach_Kenya.jpg); see the Commons file page for current author and licence details.
+- **Kerio Valley — escarpment landscape** — [Kerio Valley Kenya](https://commons.wikimedia.org/wiki/File:Kerio_Valley_Kenya.jpg); see the Commons file page for current author and licence details.
+
+
+## Community heritage guide photography — December 2026
+
+- **Agikuyu Heritage — Traditional Kikuyu Women Dancers** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg); follow the file page for attribution and licence terms.
+- **Bukusu Heritage — Bukusu celebrating happily in Bungoma 02** — Josephwanjala817. [Source file](https://commons.wikimedia.org/wiki/File:Bukusu_celebrating_happily_in_Bungoma_02.jpg) · CC BY-SA 4.0.
+- **Mijikenda Heritage — Kenyan Traditional Dancers, Mijikenda Tribe, Kaya** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); follow the file page for attribution and licence terms.
+
+
+## Homepage hero photography — December 2026
+
+- **Elephants in a Kenyan landscape** — Unsplash CDN image `photo-1740927725859-63765c800c6d`. [Image asset](https://images.unsplash.com/photo-1740927725859-63765c800c6d) · [Unsplash License](https://unsplash.com/license).
+- **Maasai community cultural experience** — Unsplash CDN image `photo-1640119259111-acc19f7c38f2`. [Image asset](https://images.unsplash.com/photo-1640119259111-acc19f7c38f2) · [Unsplash License](https://unsplash.com/license).
+
+These two image assets are served directly from Unsplash. Photographer profile pages were not resolved during this pass; attribution is not required by the Unsplash License, and the CDN asset IDs are retained here for traceability.
+
+
+## Events page image sources
+
+- **Safari Rally Kenya event card** — image hosted by [AS-Web.jp](https://cdn-image.as-web.jp/2025/03/24101950/XPB_1332558_HiRes-660x440.jpg); copyright and reuse permissions remain with the original rights holder.
+- **Lamu dhow race / cultural festival** — [Lamu Boats on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg); check the file page for attribution and licence terms.
+- **Conservation and live-event feature** — image hosted by [Tusk](https://tusk.org/wp-content/uploads/2025/04/SM19-credit-Bobby-Neptune-91920-1536x1023.jpg); copyright and reuse permissions remain with the original rights holder.
+
+
+## Additional distinct community-guide images — December 2026
+
+- **Agikuyu Heritage — Kikuyu traditional dancer** — Nyumbaartinitiative. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Kikuyu_traditional_dancer.jpg) · CC BY 4.0.
+- **Agikuyu Heritage — Traditional Kikuyu Women Dancers** — Isiyekala. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg) · CC BY-SA 4.0.
+- **Bukusu Heritage — Bukusu Culture Preservation Center, Webuye** — Allan Kombo. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Lugulu,_Webuye_West_-_Kenya.jpg) · CC BY-SA 4.0.
+- **Bukusu Heritage — Bukusu hut exhibit** — Ali A. Fazal. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:BukusuHut.jpg) · CC BY 2.5.
+- **Mijikenda Heritage — Bung'o dance** — Dasegrama16. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:A_picture_captured_showcasing_Mijikenda_Bung%27o_Dance.jpg) · CC BY 4.0.
+- **Mijikenda Heritage — Traditional dancers at Kaya** — [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); verify current attribution and licence on the file page.
+
+- **Kerio Valley — Iten viewpoint** — Appleslerp. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Iten_kerio_view.jpg) · CC BY-SA 4.0.

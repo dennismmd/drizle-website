@@ -13,6 +13,14 @@ document.addEventListener('DOMContentLoaded',()=>{
   const homePanel=document.getElementById('main-nav');
   const pageButton=document.querySelector('.menu-toggle');
   const pagePanel=document.getElementById('drizle-menu');
+  document.querySelectorAll('.site-head .inner').forEach(inner=>{
+    if(inner.querySelector('.language-switch'))return;
+    const details=document.createElement('details');
+    details.className='language-switch';
+    details.innerHTML='<summary aria-label="Language: English">EN <span aria-hidden="true">⌄</span></summary><div class="language-options"><span aria-current="true">English</span><span>Deutsch <small>Coming soon</small></span><span>Français <small>Coming soon</small></span><span>Nederlands <small>Coming soon</small></span><span>Kiswahili <small>Coming soon</small></span><span>Italiano <small>Coming soon</small></span><span>Português (Brasil) <small>Coming soon</small></span></div>';
+    const toggle=inner.querySelector('.menu-toggle');
+    if(toggle)inner.insertBefore(details,toggle);
+  });
 
   function wire(button,panel){
     if(!button||!panel)return;
@@ -38,26 +46,6 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   wire(homeButton,homePanel);
   wire(pageButton,pagePanel);
-});
-
-/* Auto-advancing photo slideshows on About and Events. */
-document.addEventListener('DOMContentLoaded',()=>{
- function setup(rootSelector,buttonSelector){
-  const root=document.querySelector(rootSelector);if(!root)return;
-  const slides=[...root.querySelectorAll('img')],buttons=[...root.querySelectorAll(buttonSelector)];
-  if(slides.length<2)return;
-  let current=0,timer;
-  function show(next){
-   current=(next+slides.length)%slides.length;
-   slides.forEach((img,i)=>img.classList.toggle('active',i===current));
-   buttons.forEach((btn,i)=>{btn.classList.toggle('active',i===current);btn.setAttribute('aria-pressed',String(i===current));});
-  }
-  function restart(){clearInterval(timer);timer=setInterval(()=>show(current+1),5200);}
-  buttons.forEach((btn,i)=>btn.addEventListener('click',()=>{show(i);restart();}));
-  restart();
- }
- setup('#about-hero','.about-hero-dots button');
- setup('#events-hero','.events-hero-dots button');
 });
 
 /* Homepage-style slideshows for About and Events */
@@ -103,6 +91,11 @@ document.addEventListener('DOMContentLoaded',()=>{
     css.rel='stylesheet';css.href='/brand-system.css';css.dataset.drizleBrandSystem='true';
     head.appendChild(css);
   }
+  if(!document.querySelector('link[data-drizle-redesign]')){
+    const redesign=document.createElement('link');
+    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css';redesign.dataset.drizleRedesign='true';
+    head.appendChild(redesign);
+  }
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
@@ -128,16 +121,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
   document.body.classList.add('dz-page-'+page);
   const pagePhotos={
-    journal:'/images/travel-with-us-sunset.webp',
-    'journal-archive':'/images/lamu-dhow.webp',
-    partnerships:'/images/community-walk.webp',
-    'partnership-enquiry':'/images/book-with-us-planning.webp',
-    'become-a-partner':'/images/community-walk.webp',
-    advertise:'/images/lamu-old-town.webp',
-    'our-partners':'/images/travel-with-us-sunset.webp',
-    'supplier-registration':'/images/book-with-us.webp',
-    tours:'/images/book-with-us-planning.webp',
-    'corporate-partnerships':'/images/community-walk.webp'
+    "journal-archive":"/images/flamingos-dusk.webp",
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
