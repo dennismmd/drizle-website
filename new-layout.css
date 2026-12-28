@@ -395,7 +395,7 @@ h1,h2,h3,h4,.brand-name,.site-brand,.category-label h3,.featured-grid b,.who-cop
 @media(max-width:700px){.escape-links a{min-height:185px!important}}
 
 /* Drizle editorial type pairing: Montserrat + Libre Baskerville + Noto Serif. */
-:root{--dz-heading:"Libre Baskerville",Georgia,serif;--dz-body:"Montserrat",Arial,sans-serif;--dz-soft:"Mulish",Arial,sans-serif;--dz-editorial:"Noto Serif",Georgia,serif}
+:root{--serif:"Libre Baskerville",Georgia,serif;--sans:"Montserrat",Arial,sans-serif;--dz-heading:"Libre Baskerville",Georgia,serif;--dz-body:"Montserrat",Arial,sans-serif;--dz-soft:"Mulish",Arial,sans-serif;--dz-editorial:"Noto Serif",Georgia,serif}
 body,button,input,select,textarea{font-family:var(--dz-body)}
 .site-header,.main-nav,.header-actions,.gold-btn,.light-btn,.outline-btn{font-family:var(--dz-soft)}
 .hero-copy h1,.hero-copy h2,.section-heading h2,.who-copy h2,.book-copy h2,.escape-links a>b{font-family:var(--dz-heading)}
