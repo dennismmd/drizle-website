@@ -148,3 +148,12 @@ body{min-height:100vh}
  .hero-controls button,.detail-controls button{width:11px}
  .hero-controls button[aria-current=true],.detail-controls button[aria-current=true]{width:19px}
 }
+
+/* A restrained forest-green highlight separates the brand from the navigation field. */
+.site-header .brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 11px}
+.site-head .site-brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 12px}
+.exp-header .exp-brand{background:#24543B;border:1px solid #ffffff18;border-radius:10px;padding:7px 12px}
+@media(max-width:700px){
+ .site-header .brand{padding:6px 9px}
+ .site-head .site-brand,.exp-header .exp-brand{padding:6px 10px}
+}
