@@ -54,7 +54,7 @@
     activeLanguage=lang;
     const dict=translations[lang]||{};
     document.documentElement.lang=lang==='sw'?'sw':lang;
-    document.querySelectorAll('[placeholder]').forEach(el=>{const value=el.getAttribute('placeholder');if(dict[value]){el.dataset.originalPlaceholder=el.dataset.originalPlaceholder||value;el.setAttribute('placeholder',dict[value])}else if(el.dataset.originalPlaceholder)el.setAttribute('placeholder',el.dataset.originalPlaceholder)});
+    document.querySelectorAll('[placeholder]').forEach(el=>{const value=el.dataset.originalPlaceholder||el.getAttribute('placeholder');if(dict[value]){el.dataset.originalPlaceholder=value;el.setAttribute('placeholder',dict[value])}else if(el.dataset.originalPlaceholder)el.setAttribute('placeholder',el.dataset.originalPlaceholder)});
     document.querySelectorAll('[aria-label]').forEach(el=>{const value=el.dataset.originalAria||el.getAttribute('aria-label');if(dict[value]){el.dataset.originalAria=value;el.setAttribute('aria-label',dict[value])}else if(el.dataset.originalAria)el.setAttribute('aria-label',el.dataset.originalAria)});
     const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode(node){if(!node.nodeValue.trim())return NodeFilter.FILTER_REJECT;const p=node.parentElement;if(!p||p.closest('script,style,noscript,textarea,option,.language-switch'))return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT}});
     const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
