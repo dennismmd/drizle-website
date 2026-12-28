@@ -122,15 +122,15 @@ document.addEventListener('DOMContentLoaded',()=>{
   document.body.classList.add('dz-page-'+page);
   const pagePhotos={
     journal:'/images/travel-with-us-sunset.webp',
-    'journal-archive':'/images/lamu-dhow.webp',
+    'journal-archive':'/images/coast-lowtide.webp',
     partnerships:'/images/community-walk.webp',
     'partnership-enquiry':'/images/book-with-us-planning.webp',
-    'become-a-partner':'/images/community-walk.webp',
-    advertise:'/images/lamu-old-town.webp',
-    'our-partners':'/images/travel-with-us-sunset.webp',
-    'supplier-registration':'/images/book-with-us.webp',
-    tours:'/images/book-with-us-planning.webp',
-    'corporate-partnerships':'/images/community-walk.webp'
+    'become-a-partner':'/images/amenities-bush-dining.webp',
+    advertise:'/images/savannah-sunset-buffalo.webp',
+    'our-partners':'/images/accessibility-safari-vehicles.webp',
+    'supplier-registration':'/images/accommodation-tented-camp.webp',
+    tours:'/images/rhino.webp',
+    'corporate-partnerships':'/images/mount-kenya-forest.webp'
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
