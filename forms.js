@@ -34,7 +34,7 @@
       try {
         var data = new FormData(form);
         data.append('access_key', '553361bc-e331-4b75-a5b6-68475315f0c9');
-        data.append('subject', 'New DRIZLE Travels website enquiry');
+        data.append('subject', form.getAttribute('data-subject') || 'New DRIZLE Travels website enquiry');
         data.append('from_name', 'DRIZLE Travels Website');
         var payload = {};
         data.forEach(function (value, key) { payload[key] = value; });
@@ -51,7 +51,7 @@
         success.className = 'form-success';
         success.setAttribute('role', 'status');
         success.setAttribute('aria-live', 'polite');
-        success.innerHTML = '<p class="eyebrow">Message received</p><h3>Asante sana!</h3><p>Your submission has been received. DRIZLE will review your message and aims to get back to you within 48 hours.</p><p>Thank you for reaching out and being part of the journey.</p>';
+        success.innerHTML = form.getAttribute('name') === 'community-review' ? '<p class="eyebrow">Review received</p><h3>Asante sana!</h3><p>Your experience has been received. DRIZLE will check it against the community review standards before deciding whether to publish it. We may contact you if clarification is needed.</p>' : '<p class="eyebrow">Message received</p><h3>Asante sana!</h3><p>Your submission has been received. DRIZLE will review your message and aims to get back to you within 48 hours.</p><p>Thank you for reaching out and being part of the journey.</p>';
         if (panel) {
           panel.replaceChildren(success);
           panel.open = true;
