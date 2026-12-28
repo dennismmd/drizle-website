@@ -12,7 +12,7 @@
       'Four ways to begin exploring. Open a collection to discover the places, stories and experiences within it.':'Njia nne za kuanza kugundua Kenya. Fungua mkusanyiko ili kuona maeneo, hadithi na matukio yaliyomo.',
       'All destination guides':'Miongozo yote ya maeneo','Choose your experience':'Chagua tukio lako','Discover Kenya.':'Gundua Kenya.','Wildlife & Safari':'Wanyamapori na Safari','Coastal Paradise':'Pwani ya Kuvutia','Nature & Adventure':'Asili na Matukio ya Kusisimua','Culture & Heritage':'Utamaduni na Urithi',
       'Popular destinations':'Maeneo maarufu','Kenya, beyond the postcard.':'Kenya, zaidi ya picha za kadi.','Explore all destinations':'Gundua maeneo yote',
-      'Celebrate Kenya’s festive season.':'Sherehekea msimu wa sikukuu nchini Kenya.','Explore festive Kenya':'Gundua Kenya wakati wa sikukuu',
+      'Discover Kenya.':'Gundua Kenya.','Find your next story.':'Pata hadithi yako inayofuata.','Explore destinations':'Gundua maeneo',
       'What makes it special':'Kinachoifanya iwe ya kipekee','When to visit':'Wakati wa kutembelea','How to get there':'Jinsi ya kufika','Activities & experiences':'Shughuli na matukio','Accommodation options':'Chaguo za malazi','Useful travel advice':'Ushauri muhimu wa safari'
     },
     de:{
@@ -23,7 +23,7 @@
       'Four ways to begin exploring. Open a collection to discover the places, stories and experiences within it.':'Vier Wege, Kenia zu entdecken. Öffnen Sie eine Sammlung und entdecken Sie die Orte, Geschichten und Erlebnisse.',
       'All destination guides':'Alle Reiseführer','Choose your experience':'Wählen Sie Ihr Erlebnis','Discover Kenya.':'Kenia entdecken.','Wildlife & Safari':'Wildtiere & Safari','Coastal Paradise':'Küstenparadies','Nature & Adventure':'Natur & Abenteuer','Culture & Heritage':'Kultur & Kulturerbe',
       'Popular destinations':'Beliebte Reiseziele','Kenya, beyond the postcard.':'Kenia – mehr als ein Postkartenmotiv.','Explore all destinations':'Alle Reiseziele entdecken',
-      'Celebrate Kenya’s festive season.':'Feiern Sie die festliche Jahreszeit in Kenia.','Explore festive Kenya':'Kenia zur Festzeit entdecken',
+      'Discover Kenya.':'Entdecken Sie Kenia.','Find your next story.':'Finden Sie Ihre nächste Geschichte.','Explore destinations':'Reiseziele entdecken',
       'What makes it special':'Was diesen Ort besonders macht','When to visit':'Wann ist die beste Reisezeit?','How to get there':'Anreise','Activities & experiences':'Aktivitäten & Erlebnisse','Accommodation options':'Unterkünfte','Useful travel advice':'Praktische Reisetipps'
     },
     fr:{
@@ -34,7 +34,7 @@
       'Four ways to begin exploring. Open a collection to discover the places, stories and experiences within it.':'Quatre façons de commencer votre découverte. Ouvrez une collection pour explorer les lieux, les récits et les expériences.',
       'All destination guides':'Tous les guides de destination','Choose your experience':'Choisissez votre expérience','Discover Kenya.':'Découvrez le Kenya.','Wildlife & Safari':'Faune et safari','Coastal Paradise':'Paradis côtier','Nature & Adventure':'Nature et aventure','Culture & Heritage':'Culture et patrimoine',
       'Popular destinations':'Destinations populaires','Kenya, beyond the postcard.':'Le Kenya, au-delà des cartes postales.','Explore all destinations':'Découvrir toutes les destinations',
-      'Celebrate Kenya’s festive season.':'Célébrez la saison des fêtes au Kenya.','Explore festive Kenya':'Découvrez le Kenya en fête',
+      'Discover Kenya.':'Découvrez le Kenya.','Find your next story.':'Trouvez votre prochaine histoire.','Explore destinations':'Découvrir les destinations',
       'What makes it special':'Ce qui rend ce lieu unique','When to visit':'Quand visiter','How to get there':'Comment s’y rendre','Activities & experiences':'Activités et expériences','Accommodation options':'Hébergements','Useful travel advice':'Conseils pratiques de voyage'
     }
   };
