@@ -35,11 +35,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       else panel.classList.remove('open');
     };
     button.addEventListener('click',()=>{
-      const opening=button.getAttribute('aria-expanded')!=='true';
-      button.setAttribute('aria-expanded',String(opening));
-      button.setAttribute('aria-label',opening?'Close navigation menu':'Open navigation menu');
-      if(panel.id==='drizle-menu') panel.hidden=!opening;
-      else panel.classList.toggle('open',opening);
+      window.location.href='/menu.html';
     });
     panel.addEventListener('click',e=>{if(e.target.closest('a'))close();});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
