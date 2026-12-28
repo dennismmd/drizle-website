@@ -26,7 +26,7 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
     document.body.appendChild(wrap);
     wrap.querySelector('.drizle-install-dismiss').addEventListener('click',function(){wrap.remove();});
     wrap.querySelector('.drizle-install-action').addEventListener('click',async function(){
-      if(!deferred){wrap.querySelector('small').textContent='Open your browser menu and choose “Install app” or “Add to Home screen”.';return;}
+      if(!deferred){wrap.querySelector('small').textContent=helper;return;}
       deferred.prompt();await deferred.userChoice;deferred=null;wrap.remove();
     });
   }
