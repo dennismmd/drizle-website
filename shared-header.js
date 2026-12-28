@@ -22,7 +22,9 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
     if(window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone)return;
     shown=true;
     var wrap=document.createElement('div');wrap.id='drizle-install-prompt';wrap.className='drizle-install-prompt';
-    wrap.innerHTML='<div class="drizle-install-copy"><span class="drizle-install-mark">D</span><span><strong>Install Drizle Travels</strong><small>Keep Kenya\'s destinations one tap away.</small></span></div><button type="button" class="drizle-install-action">Install</button><button type="button" class="drizle-install-dismiss" aria-label="Dismiss">×</button>';
+    var isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
+    var helper=isIOS?'Tap Share, then “Add to Home Screen”.':/android/i.test(navigator.userAgent)?'Open the browser menu and choose “Install app” or “Add to Home screen”.':'Open your browser menu and choose “Install Drizle Travels” or “Install page as app”.';
+    wrap.innerHTML='<div class="drizle-install-copy"><img class="drizle-install-mark" src="/images/drizle-app-icon.svg" alt=""><span><strong>Install Drizle Travels</strong><small>Keep Kenya\\'s destinations one tap away.</small></span></div><button type="button" class="drizle-install-action">'+(deferred?'Install':'How to install')+'</button><button type="button" class="drizle-install-dismiss" aria-label="Dismiss">×</button>';
     document.body.appendChild(wrap);
     wrap.querySelector('.drizle-install-dismiss').addEventListener('click',function(){wrap.remove();});
     wrap.querySelector('.drizle-install-action').addEventListener('click',async function(){
@@ -32,8 +34,11 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
   }
   window.addEventListener('beforeinstallprompt',function(e){
     e.preventDefault();deferred=e;
+    var action=document.querySelector('#drizle-install-prompt .drizle-install-action');
+    if(action)action.textContent='Install';
     window.setTimeout(addInstallPrompt,12000);
   });
-  /* Show a helpful fallback even when the browser does not expose beforeinstallprompt (for example Safari). */\n  window.setTimeout(addInstallPrompt,10000);\n  window.addEventListener('appinstalled',function(){var p=document.getElementById('drizle-install-prompt');if(p)p.remove();});
+  /* Show a helpful fallback even when the browser does not expose beforeinstallprompt (for example Safari). */
+  window.setTimeout(addInstallPrompt,10000);
 })();
 })();
