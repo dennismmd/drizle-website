@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(inner.querySelector('.discover-switch'))return;
     const details=document.createElement('details');
     details.className='discover-switch';
-    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore Drizle Discover</small></a><a href="/journal.html">Travel stories<small>News and inspiration</small></a></div>';
+    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore Drizle Discover</small></a></div>';
     const toggle=inner.querySelector('.menu-toggle');
     if(toggle)inner.insertBefore(details,toggle);else inner.appendChild(details);
   });
@@ -97,7 +97,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   if(!document.querySelector('link[data-drizle-redesign]')){
     const redesign=document.createElement('link');
-    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css';redesign.dataset.drizleRedesign='true';
+    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css?v=20261228b';redesign.dataset.drizleRedesign='true';
     head.appendChild(redesign);
   }
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
