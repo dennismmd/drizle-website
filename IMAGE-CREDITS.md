@@ -131,11 +131,11 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 
 ## About page slideshow
 
-- Aberdare Falls — local Drizle image asset, `images/aberdare-falls.webp`.
+- Elephants in a Kenyan river landscape — local Drizle image asset, `images/elephants-river.webp`.
 - Nairobi National Museum — local Drizle image asset, `images/nairobi-museum.webp`.
 - Malindi coastal landmark — local Drizle image asset, `images/malindi-pillar.webp`.
 - Flamingos at dusk — local Drizle image asset, `images/flamingos-dusk.webp`.
-- Mount Kenya forest — local Drizle image asset, `images/mount-kenya-forest.webp`.
+- Bush dining at a Kenyan safari lodge — local Drizle image asset, `images/amenities-bush-dining.webp`.
 
 ## Events page slideshow
 
