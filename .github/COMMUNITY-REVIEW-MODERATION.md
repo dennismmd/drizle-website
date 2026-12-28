@@ -33,7 +33,15 @@ Edit `community-reviews.json` and add an object to the array:
 
 Use an empty string for optional fields not supplied. Keep reviewer email addresses and private moderation notes out of this public JSON file. The page only displays entries with `status` set to `approved`.
 
-## Recommendation and photo fields\n\nFor each approved review, include `verdict` (`Absolutely worth it`, `Worth considering`, or `Not worth it`) and `verdict_reason`. Use a `photos` array for up to three approved image URLs. Keep photo links public, safe, relevant and permission-cleared. The public page validates HTTP(S) links and displays a gallery.\n\n## Community Discoveries\n\nSuggestions arrive through the `community-discovery` form. Check first-hand experience or source attribution, exact location, access directions, costs, best time to visit, safety considerations and photo permissions. Do not publish a discovery as verified until key facts have been checked. Approved discoveries can later be added to a curated public data file or destination guide; submissions are not auto-published.\n\n## Current platform limits
+## Recommendation and photo fields
+
+For each approved review, include `verdict` (`Absolutely worth it`, `Worth considering`, or `Not worth it`) and `verdict_reason`. Use a `photos` array for up to three approved image URLs. Keep photo links public, safe, relevant and permission-cleared. The public page validates HTTP(S) links and displays a gallery.
+
+## Community Discoveries
+
+Suggestions arrive through the `community-discovery` form. Check first-hand experience or source attribution, exact location, access directions, costs, best time to visit, safety considerations and photo permissions. Do not publish a discovery as verified until key facts have been checked. Approved discoveries can later be added to a curated public data file or destination guide; submissions are not auto-published.
+
+## Current platform limits
 
 - The website is static and hosted on GitHub Pages. Approved reviews are published by updating the JSON file after moderation.
 - The current Web3Forms form flow sends text fields to email and has no configured direct-photo upload/storage workflow. Reviewers and discovery contributors can submit up to three photo links instead. Do not claim direct uploads are supported.
