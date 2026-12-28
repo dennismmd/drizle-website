@@ -186,3 +186,11 @@ body{min-height:100vh}
 .who-brand-motto{margin:0!important;color:#e4d2a5!important;font:700 10px/1.5 "Montserrat",Arial,sans-serif!important;letter-spacing:.2em;text-transform:uppercase}
 .who-brand-tagline{margin:0!important;color:#f3f5ef!important;font:italic 500 clamp(15px,1.6vw,19px)/1.4 "Libre Baskerville",Georgia,serif!important;letter-spacing:.01em}
 @media(max-width:700px){.hero-welcome-panel{width:min(88%,430px)!important;min-height:112px;padding:17px 20px 18px!important;background:linear-gradient(105deg,rgba(23,61,44,.97) 0 48%,rgba(243,245,239,.97) 48% 100%)!important}.hero-welcome-panel h2{font-size:clamp(25px,7vw,34px)!important}.hero-welcome-panel p{font-size:13px!important}.hero-welcome-panel>span{font-size:8px}.hero-dots{left:16px!important;bottom:17px!important}.who-brand{min-height:190px;padding:28px 16px!important}.who-brand-name{gap:7px}.who-brand-name span:first-child{font-size:36px}.who-brand-name span:last-child{font-size:24px}.who-brand-motto{font-size:8px!important;letter-spacing:.16em}.who-brand-tagline{font-size:15px!important}}
+
+
+/* Keep the campaign message on the green half and its supporting line on the light half. */
+.hero-welcome-panel{display:grid!important;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:18px;row-gap:7px}
+.hero-welcome-panel h2{grid-column:1;grid-row:1/3}
+.hero-welcome-panel p{grid-column:2;grid-row:1}
+.hero-welcome-panel>span{grid-column:2;grid-row:2}
+@media(max-width:700px){.hero-dots{bottom:126px!important}}
