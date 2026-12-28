@@ -12,20 +12,20 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#0b1b18;color:#f4f1e8;font-family:Poppins,Arial,sans-serif}
 .menu-screen{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#0b1b18}
-.menu-screen:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,20,16,.96),rgba(5,20,16,.82) 54%,rgba(5,20,16,.42)),url('/images/elephants-river.webp') center/cover no-repeat;transform:scale(1.015)}
-.menu-screen:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,20,16,.78),transparent 55%)}
+.menu-screen:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(7,34,23,.97),rgba(10,48,32,.91) 54%,rgba(12,54,36,.82)),url('/images/elephants-river.webp') center/cover no-repeat;transform:scale(1.015)}
+.menu-screen:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(7,34,23,.88),rgba(7,34,23,.16) 72%)}
 .menu-top{max-width:1320px;margin:auto;padding:25px clamp(20px,5vw,70px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(246,227,176,.22)}
 .menu-logo img{display:block;width:clamp(170px,22vw,250px);max-height:68px;object-fit:contain}
 .menu-close{width:48px;height:48px;display:grid;place-items:center;border:1px solid #e7c46f;background:#e7c46f;color:#10291f;text-decoration:none;font-size:30px;line-height:1;border-radius:3px}
-.menu-content{max-width:1320px;margin:auto;padding:clamp(38px,7vw,82px) clamp(20px,5vw,70px) 70px}
-.kicker{margin:0 0 13px;color:#e7c46f;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.menu-content{max-width:1320px;margin:auto;padding:clamp(56px,8vw,100px) clamp(20px,5vw,70px) 70px}
+.kicker{margin:0 0 13px;color:#ef9a38;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
 h1{margin:0 0 14px;max-width:760px;font:600 clamp(38px,6.5vw,76px)/1.02 'Playfair Display',Georgia,serif;letter-spacing:-.035em}
 .intro{max-width:540px;margin:0 0 42px;color:#d3ded5;font-size:14px;line-height:1.8}
 .menu-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px;max-width:1000px;border-top:1px solid rgba(246,227,176,.3)}
 .menu-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 3px;border-bottom:1px solid rgba(246,227,176,.22);color:#f4f1e8;text-decoration:none;font:500 clamp(16px,2vw,20px)/1.25 'Playfair Display',Georgia,serif;transition:color .2s,padding .2s}
-.menu-links a span{color:#e7c46f;font:400 17px Poppins,Arial,sans-serif}
-.menu-links a:hover{color:#e7c46f;padding-left:9px}
-.menu-bottom{max-width:1320px;margin:30px auto 0;padding:0 clamp(20px,5vw,70px) 28px;display:flex;justify-content:space-between;gap:18px;color:#b8c9bd;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.menu-links a span{color:#f28b22;font:400 17px Poppins,Arial,sans-serif}
+.menu-links a:hover{color:#f4a34b;padding-left:9px}
+.menu-bottom{max-width:1320px;margin:30px auto 0;padding:0 clamp(20px,5vw,70px) 28px;display:flex;justify-content:space-between;gap:18px;color:#d5dfd4;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
 @media(max-width:720px){.menu-top{padding:17px 17px}.menu-logo img{width:160px;max-height:52px}.menu-close{width:42px;height:42px}.menu-content{padding:43px 20px 45px}.intro{margin-bottom:30px;font-size:13px}.menu-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.menu-links a{padding:16px 2px;font-size:16px}.menu-bottom{padding:0 20px 22px;flex-direction:column;gap:7px}}
 @media(max-width:390px){.menu-links{grid-template-columns:1fr}.menu-links a{padding:14px 2px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -34,7 +34,6 @@ h1{margin:0 0 14px;max-width:760px;font:600 clamp(38px,6.5vw,76px)/1.02 'Playfai
 </head>
 <body>
 <main class="menu-screen">
-<header class="menu-top"><a class="menu-logo" href="/index.html" aria-label="Drizle Travels home"><img src="/logo-ocean.png?v=8" alt="Drizle Travels — Discover, Connect, Create"></a><a class="menu-close" href="/index.html" aria-label="Close navigation">×</a></header>
 <section class="menu-content"><p class="kicker">DRIZLE TRAVELS · KENYA, BEAUTIFULLY DISCOVERED</p><h1>Where would you like to go?</h1><p class="intro">Explore the places, experiences and stories that make Kenya unforgettable. Start with a destination or find your next reason to travel.</p>
 <nav class="menu-links" aria-label="Full site navigation">
 <a href="/index.html">Home <span>↗</span></a>
