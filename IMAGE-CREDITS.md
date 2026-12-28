@@ -203,3 +203,10 @@ Unsplash images are served from the Unsplash CDN and are subject to the [Unsplas
 
 - **Malindi — beach and shoreline** — [Malindi beach Kenya](https://commons.wikimedia.org/wiki/File:Malindi_beach_Kenya.jpg); see the Commons file page for current author and licence details.
 - **Kerio Valley — escarpment landscape** — [Kerio Valley Kenya](https://commons.wikimedia.org/wiki/File:Kerio_Valley_Kenya.jpg); see the Commons file page for current author and licence details.
+
+
+## Community heritage guide photography — December 2026
+
+- **Agikuyu Heritage — Traditional Kikuyu Women Dancers** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg); follow the file page for attribution and licence terms.
+- **Bukusu Heritage — Bukusu celebrating happily in Bungoma 02** — Josephwanjala817. [Source file](https://commons.wikimedia.org/wiki/File:Bukusu_celebrating_happily_in_Bungoma_02.jpg) · CC BY-SA 4.0.
+- **Mijikenda Heritage — Kenyan Traditional Dancers, Mijikenda Tribe, Kaya** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); follow the file page for attribution and licence terms.
