@@ -334,6 +334,43 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
   .site-header .hamburger i{width:6px!important;height:6px!important;min-width:6px!important;min-height:6px!important}
  }
 
+
+ /* Final header polish: translucent amber Discover and a truly unboxed
+    three-dot navigation control across every interaction state. */
+ .site-header .discover-link,
+ .site-header .discover-link:visited{
+  background:rgba(255,171,72,.76)!important;
+  background-color:rgba(255,171,72,.76)!important;
+  box-shadow:0 5px 14px rgba(118,64,8,.10)!important;
+ }
+ .site-header .discover-link:hover,
+ .site-header .discover-link:focus-visible{
+  background:rgba(255,178,86,.84)!important;
+  background-color:rgba(255,178,86,.84)!important;
+  box-shadow:0 5px 14px rgba(118,64,8,.08)!important;
+ }
+ .site-header button.hamburger,
+ .site-header button.hamburger:hover,
+ .site-header button.hamburger:focus,
+ .site-header button.hamburger:focus-visible,
+ .site-header button.hamburger:active,
+ .site-header button.hamburger[aria-expanded="true"]{
+  appearance:none!important;-webkit-appearance:none!important;
+  background:transparent!important;background-color:transparent!important;background-image:none!important;
+  border:0!important;outline:0!important;border-radius:0!important;
+  box-shadow:none!important;filter:none!important;
+ }
+ .site-header button.hamburger:before,
+ .site-header button.hamburger:after{
+  content:none!important;display:none!important;background:none!important;box-shadow:none!important;
+ }
+ .site-header button.hamburger i,
+ .site-header button.hamburger:hover i,
+ .site-header button.hamburger:focus i,
+ .site-header button.hamburger:active i{
+  background:#07583b!important;box-shadow:none!important;border:0!important;
+ }
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
