@@ -457,3 +457,66 @@ h1,h2,h3,h4,h5,h6,.page-hero h1,.events-hero h1,.section-heading h2,.who-copy h2
 .site-header .header-main,.site-head .inner{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important;background:transparent!important}
 .site-header:before,.site-head:before,.site-header:after,.site-head:after{display:none!important}
 .site-header a,.site-head a{color:#F4F6F8!important}
+
+
+/* FINAL DRIZLE BRAND PALETTE — replace legacy blue/teal UI colours.
+   Photography keeps its natural colours; only interface surfaces and text are standardised. */
+:root,:root[data-theme="dark"]{
+  color-scheme:dark!important;
+  --dz-bg:#0D2419!important;
+  --dz-surface:#153727!important;
+  --dz-card:#1A4030!important;
+  --dz-ink:#F7F2E7!important;
+  --dz-muted:#C9D5CA!important;
+  --dz-line:#355744!important;
+  --dz-accent:#EF861F!important;
+  --dz-ocean:#EF861F!important;
+  --dz-green:#286B50!important;
+  --dz-night:#0D2419!important;
+  --dz-night-surface:#153727!important;
+  --dz-night-card:#1A4030!important;
+  --dz-night-ink:#F7F2E7!important;
+  --dz-night-muted:#C9D5CA!important;
+  --bg:#0D2419!important;--surface:#153727!important;--ink:#F7F2E7!important;
+  --muted:#C9D5CA!important;--line:#355744!important;--gold:#EF861F!important;
+  --sand:#E9D8B8!important;--sand-d:#F4E9D4!important;--deep:#071A12!important;
+  --navy:#0D2419!important;--navy2:#153727!important;--cream:#F4E9D4!important;
+}
+html,body,body .page-shell,body .events-shell,body #experience,body .detail-view,
+body .collection-intro,body .detail-content{
+  background-color:#0D2419!important;color:#F7F2E7!important;
+}
+body .page-card,body .article-item,body .form-accordion,body .notice,body .event-tools,
+body .event-card,body .events-footer,body .dz-card,body .dz-res article,
+body .quick-grid a,body .quick-access,body .destination-facts article{
+  background-color:#153727!important;color:#F7F2E7!important;border-color:#355744!important;
+}
+body :is(h1,h2,h3,h4,h5,h6,p,li,label,small,figcaption),
+body .page-shell :is(h1,h2,h3,h4,p,li,label,small){
+  color:#F7F2E7!important;
+}
+body :is(.muted,.intro,.description,.meta,.caption,.help-text),
+body .page-shell :is(.muted,.intro,.description,.meta,.caption,.help-text){
+  color:#C9D5CA!important;
+}
+body a:not(.btn):not(.discover-link),body .page-shell a:not(.btn){
+  color:#F2B56C!important;
+}
+body a:not(.btn):hover,body .page-shell a:not(.btn):hover{
+  color:#FFD39B!important;
+}
+body :is(.btn,.gold-btn,button:not(.hamburger):not(.menu-close-control):not(.hero-arrow):not(.search button)),
+body .page-shell :is(.btn,.gold-btn){
+  background:#EF861F!important;color:#10291D!important;border-color:#EF861F!important;
+}
+body :is(input,select,textarea),body .page-shell :is(input,select,textarea){
+  background:#153727!important;color:#F7F2E7!important;border-color:#55715D!important;
+}
+body :is(input,textarea)::placeholder{color:#C9D5CA!important;opacity:1!important}
+body .page-hero:not(.has-photo):not(.dz-wallpaper-hero){
+  background:#153727!important;color:#F7F2E7!important;
+}
+body .site-footer,body .page-foot,body .exp-footer{
+  background:#071A12!important;color:#F7F2E7!important;
+}
+body .site-footer :is(p,small,a),body .page-foot :is(p,small,a){color:#D8E1D5!important}
