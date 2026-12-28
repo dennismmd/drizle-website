@@ -263,3 +263,64 @@ body{min-height:100vh}
  .who-copy .who-brand-tagline{font-size:17px!important}
  .who-copy h2{font-size:35px!important}
 }
+
+/* Corrected homepage layout: Discover stays in the header corner; the menu
+   uses four primary links with Partners and Events centred beneath them. */
+.site-header .header-main{display:grid!important;grid-template-columns:auto minmax(180px,1fr) auto!important;align-items:center!important}
+.site-header .header-main>.brand{grid-column:1;justify-self:start}
+.site-header .header-main>.search{grid-column:2;margin-left:0!important;width:min(340px,100%)!important;justify-self:center}
+.site-header .header-main>.header-actions{grid-column:3;justify-self:end;margin-left:0!important}
+.site-header .header-actions{display:flex!important;align-items:center!important;justify-content:flex-end!important}
+.site-header .discover-switch{margin-left:0!important}
+.main-nav.open{display:grid!important;grid-template-columns:repeat(4,max-content)!important;justify-content:center!important;justify-items:center!important;align-items:center!important;gap:8px!important}
+.main-nav.open>a:nth-child(5){grid-column:2}
+.main-nav.open>a:nth-child(6){grid-column:3}
+.site-head .menu-panel{grid-template-columns:repeat(4,minmax(0,1fr))!important;justify-content:center!important}
+.site-head .menu-panel a:nth-child(5){grid-column:2}
+.site-head .menu-panel a:nth-child(6){grid-column:3}
+@media(max-width:700px){
+ .site-header .header-main{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"brand actions" "search search"!important}
+ .site-header .header-main>.brand{grid-area:brand;grid-column:1;justify-self:start}
+ .site-header .header-main>.header-actions{grid-area:actions;grid-column:2;justify-self:end}
+ .site-header .header-main>.search{grid-area:search;grid-column:1/-1;width:100%!important;justify-self:stretch}
+ .main-nav.open{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .main-nav.open>a:nth-child(5){grid-column:2}
+ .main-nav.open>a:nth-child(6){grid-column:3}
+ .site-head .menu-panel{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+/* Hero message and carousel markers form one anchored group at the lower-left. */
+.hero-welcome-panel{position:absolute!important;top:auto!important;right:auto!important;bottom:62px!important;left:clamp(18px,4vw,54px)!important;width:min(560px,calc(100% - 36px))!important;max-width:calc(100% - 36px)!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:0!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;text-align:left!important}
+.hero-welcome-panel h2{max-width:18ch!important;font-size:clamp(30px,3.8vw,52px)!important;line-height:1.05!important}
+.hero-welcome-panel p{padding-bottom:9px!important;font-size:clamp(12px,1.25vw,16px)!important}
+.hero-dots{position:absolute!important;left:clamp(18px,4vw,54px)!important;right:auto!important;bottom:22px!important;top:auto!important;transform:none!important;z-index:7!important;justify-content:flex-start!important}
+@media(max-width:700px){
+ .hero-welcome-panel{left:18px!important;right:18px!important;bottom:54px!important;width:auto!important;max-width:none!important;gap:5px!important}
+ .hero-welcome-panel h2{font-size:clamp(28px,8vw,38px)!important;max-width:16ch!important}
+ .hero-welcome-panel p{font-size:12px!important;padding-bottom:8px!important}
+ .hero-dots{left:18px!important;bottom:18px!important}
+}
+/* The complete brand signature belongs inside one rectangle. The Who We Are
+   heading begins below it; the founder image balances the text on desktop. */
+.who-section{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr)!important;column-gap:clamp(24px,4vw,52px)!important;row-gap:26px!important;align-items:stretch!important}
+.who-section>.who-brand{grid-column:1/-1!important;grid-row:1!important;width:100%!important;min-height:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:12px!important;padding:clamp(25px,3.5vw,42px) 24px!important;text-align:center!important;background:linear-gradient(135deg,#173D2C 0%,#10291F 72%,#183C30 100%)!important;border:1px solid rgba(220,193,107,.48)!important;border-radius:12px!important;box-shadow:0 14px 34px rgba(0,0,0,.18)!important}
+.who-section .who-brand-name{display:flex!important;align-items:baseline!important;justify-content:center!important;gap:clamp(9px,1.5vw,18px)!important;width:100%!important;max-width:760px!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.who-section .who-brand-name span:first-child{color:#c4dfc6!important;font:600 clamp(43px,5.2vw,70px)/.98 "Cormorant Garamond",Georgia,serif!important;font-style:italic!important;letter-spacing:-.045em!important}
+.who-section .who-brand-name span:last-child{color:#e7c46f!important;font:600 clamp(29px,3.6vw,48px)/1 "Cinzel",Georgia,serif!important;letter-spacing:.035em!important}
+.who-section .who-brand-motto{margin:0!important;color:#f0d58f!important;font:600 clamp(10px,1.05vw,13px)/1.5 "Montserrat",Arial,sans-serif!important;letter-spacing:.16em!important;text-transform:uppercase!important}
+.who-section .who-brand-tagline{margin:0!important;color:#f3f5ef!important;font:italic 500 clamp(17px,1.7vw,22px)/1.4 "Cormorant Garamond",Georgia,serif!important}
+.who-section>.who-copy{grid-column:1!important;grid-row:2!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important}
+.who-section>.who-copy h2{order:0!important;margin:0 0 14px!important}
+.who-section>.who-image{grid-column:2!important;grid-row:2!important;align-self:stretch!important;height:auto!important;min-height:280px!important;margin:0!important;border-radius:16px!important;overflow:hidden!important}
+.who-section>.who-image img{width:100%!important;height:100%!important;min-height:280px!important;object-fit:cover!important}
+@media(max-width:700px){
+ .who-section{grid-template-columns:minmax(0,1fr)!important;row-gap:20px!important}
+ .who-section>.who-brand{grid-column:1!important;grid-row:1!important;padding:26px 15px!important;gap:10px!important}
+ .who-section .who-brand-name{flex-wrap:wrap!important;gap:7px!important}
+ .who-section .who-brand-name span:first-child{font-size:clamp(39px,12vw,52px)!important}
+ .who-section .who-brand-name span:last-child{font-size:clamp(25px,8vw,34px)!important}
+ .who-section .who-brand-motto{font-size:9px!important;letter-spacing:.11em!important}
+ .who-section .who-brand-tagline{font-size:17px!important}
+ .who-section>.who-copy{grid-column:1!important;grid-row:2!important}
+ .who-section>.who-image{grid-column:1!important;grid-row:3!important;min-height:190px!important}
+ .who-section>.who-image img{min-height:190px!important}
+}
