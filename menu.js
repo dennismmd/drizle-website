@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     'journal-archive':'/images/coast-lowtide.webp',
     partnerships:'/images/community-walk.webp',
     'partnership-enquiry':'/images/book-with-us-planning.webp',
-    'become-a-partner':'/images/amenities-bush-dining.webp',
+    'become-a-partner':'/images/mount-kenya-forest.webp',
     advertise:'/images/savannah-sunset-buffalo.webp',
     'our-partners':'/images/accessibility-safari-vehicles.webp',
     'supplier-registration':'/images/accommodation-tented-camp.webp',
