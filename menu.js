@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(inner.querySelector('.language-switch'))return;
     const details=document.createElement('details');
     details.className='language-switch';
-    details.innerHTML='<summary aria-label="Language: English">EN <span aria-hidden="true">⌄</span></summary><div class="language-options"><span aria-current="true">English</span><span>Deutsch <small>Coming soon</small></span><span>Français <small>Coming soon</small></span><span>Nederlands <small>Coming soon</small></span><span>Kiswahili <small>Coming soon</small></span><span>Italiano <small>Coming soon</small></span><span>Español <small>Coming soon</small></span><span>Português <small>Coming soon</small></span></div>';
+    details.innerHTML='<summary aria-label="Language: English">EN <span aria-hidden="true">⌄</span></summary><div class="language-options"><span aria-current="true">English</span><span>Deutsch <small>Coming soon</small></span><span>Français <small>Coming soon</small></span><span>Nederlands <small>Coming soon</small></span><span>Kiswahili <small>Coming soon</small></span><span>Italiano <small>Coming soon</small></span><span>Português (Brasil) <small>Coming soon</small></span></div>';
     const toggle=inner.querySelector('.menu-toggle');
     if(toggle)inner.insertBefore(details,toggle);
   });
