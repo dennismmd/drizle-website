@@ -210,3 +210,11 @@ Unsplash images are served from the Unsplash CDN and are subject to the [Unsplas
 - **Agikuyu Heritage — Traditional Kikuyu Women Dancers** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg); follow the file page for attribution and licence terms.
 - **Bukusu Heritage — Bukusu celebrating happily in Bungoma 02** — Josephwanjala817. [Source file](https://commons.wikimedia.org/wiki/File:Bukusu_celebrating_happily_in_Bungoma_02.jpg) · CC BY-SA 4.0.
 - **Mijikenda Heritage — Kenyan Traditional Dancers, Mijikenda Tribe, Kaya** — Wikimedia Commons. [Source file](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); follow the file page for attribution and licence terms.
+
+
+## Homepage hero photography — December 2026
+
+- **Elephants in a Kenyan landscape** — Unsplash CDN image `photo-1740927725859-63765c800c6d`. [Image asset](https://images.unsplash.com/photo-1740927725859-63765c800c6d) · [Unsplash License](https://unsplash.com/license).
+- **Maasai community cultural experience** — Unsplash CDN image `photo-1640119259111-acc19f7c38f2`. [Image asset](https://images.unsplash.com/photo-1640119259111-acc19f7c38f2) · [Unsplash License](https://unsplash.com/license).
+
+These two image assets are served directly from Unsplash. Photographer profile pages were not resolved during this pass; attribution is not required by the Unsplash License, and the CDN asset IDs are retained here for traceability.
