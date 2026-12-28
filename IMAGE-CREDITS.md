@@ -225,3 +225,13 @@ These two image assets are served directly from Unsplash. Photographer profile p
 - **Safari Rally Kenya event card** — image hosted by [AS-Web.jp](https://cdn-image.as-web.jp/2025/03/24101950/XPB_1332558_HiRes-660x440.jpg); copyright and reuse permissions remain with the original rights holder.
 - **Lamu dhow race / cultural festival** — [Lamu Boats on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg); check the file page for attribution and licence terms.
 - **Conservation and live-event feature** — image hosted by [Tusk](https://tusk.org/wp-content/uploads/2025/04/SM19-credit-Bobby-Neptune-91920-1536x1023.jpg); copyright and reuse permissions remain with the original rights holder.
+
+
+## Additional distinct community-guide images — December 2026
+
+- **Agikuyu Heritage — Kikuyu traditional dancer** — Nyumbaartinitiative. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Kikuyu_traditional_dancer.jpg) · CC BY 4.0.
+- **Agikuyu Heritage — Traditional Kikuyu Women Dancers** — Isiyekala. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Traditional_Kikuyu_Women_Dancers.jpg) · CC BY-SA 4.0.
+- **Bukusu Heritage — Bukusu Culture Preservation Center, Webuye** — Allan Kombo. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Lugulu,_Webuye_West_-_Kenya.jpg) · CC BY-SA 4.0.
+- **Bukusu Heritage — Bukusu hut exhibit** — Ali A. Fazal. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:BukusuHut.jpg) · CC BY 2.5.
+- **Mijikenda Heritage — Bung'o dance** — Dasegrama16. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:A_picture_captured_showcasing_Mijikenda_Bung%27o_Dance.jpg) · CC BY 4.0.
+- **Mijikenda Heritage — Traditional dancers at Kaya** — [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); verify current attribution and licence on the file page.
