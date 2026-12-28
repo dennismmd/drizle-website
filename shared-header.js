@@ -1,0 +1,9 @@
+(function(){'use strict';
+const path=location.pathname;
+const isMenu=path.endsWith('/menu.html')||path==='/menu.html';
+const header=document.createElement('header');
+header.className='site-header drizle-global-header';
+header.innerHTML='<div class="header-main"><a class="brand" href="/index.html" aria-label="Drizle Travels home"><img src="/images/drizle-emblem.svg?v=20261228d" alt="" aria-hidden="true"><span class="brand-copy"><span class="brand-name"><span class="brand-drizle">Drizle</span><span class="brand-travels">Travels</span></span><span class="brand-motto">Discover · Connect · Create</span></span></a><div class="header-actions"><a class="discover-link" href="/discover.html"><span>Discover</span><span class="discover-arrow" aria-hidden="true">→</span></a>'+(isMenu?'<a class="hamburger menu-close-control" href="/index.html" aria-label="Close navigation" title="Close navigation"><span class="close-mark">×</span></a>':'<button class="hamburger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i></i><i></i><i></i></button>')+'</div></div>'+(isMenu?'':'<nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/destination-guides.html">Destinations</a><a href="/destination-experience.html">Experiences</a><a href="/events.html">Events</a><a href="/journal.html">Stories</a><a href="/our-partners.html">Partners</a><a href="/index.html#contact">Contact</a></nav>');
+const old=document.querySelector('body > header');
+if(old) old.replaceWith(header); else document.body.prepend(header);
+})();
