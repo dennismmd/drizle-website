@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(inner.querySelector('.discover-switch'))return;
     const details=document.createElement('details');
     details.className='discover-switch';
-    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore everything</small></a><a href="/destination-guides.html">Destinations<small>Places and guides</small></a><a href="/events.html">Events<small>What\'s happening</small></a><a href="/journal.html">Travel stories<small>News and inspiration</small></a><a href="/tours.html">Plan a journey<small>Tours and experiences</small></a></div>';
+    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore Drizle Discover</small></a><a href="/journal.html">Travel stories<small>News and inspiration</small></a></div>';
     const toggle=inner.querySelector('.menu-toggle');
     if(toggle)inner.insertBefore(details,toggle);else inner.appendChild(details);
   });
