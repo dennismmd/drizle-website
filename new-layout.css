@@ -440,3 +440,30 @@ body,button,input,select,textarea{font-family:var(--dz-body)}
  .who-brand{min-height:112px;padding:20px 16px}
  .who-brand strong{font-size:30px}
 }
+
+
+/* Final campaign hierarchy: two short lines, with the callout as the accent. */
+.hero-welcome-panel{width:min(390px,40%);min-height:0;padding:28px 28px 25px 30px}
+.hero-welcome-panel h2{font-size:clamp(25px,2.8vw,37px);line-height:1.12;max-width:15ch}
+.hero-welcome-panel p{display:none!important}
+.hero-welcome-panel>span{
+ display:inline-block;position:relative;margin-top:12px;padding-bottom:7px;
+ color:#e8c77f;font:600 clamp(15px,1.35vw,19px)/1.2 var(--serif);
+ font-style:italic;letter-spacing:.01em
+}
+.hero-welcome-panel>span:after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+ background:linear-gradient(90deg,#e8c77f,rgba(232,199,127,.15));border-radius:2px
+}
+.destination-ticker{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding-top:12px;padding-bottom:13px}
+.destination-ticker .ticker-label{font-size:10px;letter-spacing:.2em}
+.ticker-viewport{width:100%;flex:0 0 auto}
+.ticker-track{animation-duration:48s}
+@media(max-width:650px){
+ .destination-ticker{gap:7px;padding:11px 16px 12px}
+ .destination-ticker .ticker-label{font-size:9px;letter-spacing:.16em}
+ .ticker-group a{font-size:13px}
+ .hero-welcome-panel{right:12px;bottom:56px;width:min(76%,310px);padding:18px 17px 16px 20px}
+ .hero-welcome-panel h2{font-size:24px;max-width:15ch}
+ .hero-welcome-panel>span{font-size:14px;margin-top:9px;padding-bottom:6px}
+}
