@@ -140,3 +140,49 @@ body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="
 .drizle-install-action{border:0;border-radius:999px;padding:10px 17px;background:#EF861F;color:#142D20;font-weight:700;font-size:13px;white-space:nowrap}
 .drizle-install-dismiss{border:0;background:transparent;color:#E7EBDD;font-size:23px;line-height:1;padding:2px 4px}
 @media(max-width:420px){.drizle-install-prompt{gap:8px;padding:11px}.drizle-install-mark{width:34px;height:34px;flex-basis:34px}.drizle-install-copy strong{font-size:12px}.drizle-install-copy small{font-size:10px}.drizle-install-action{padding:9px 12px;font-size:12px}}
+
+
+/* Install invitation: top banner with a clear, always-visible dismiss control. */
+.drizle-install-prompt{
+  top:calc(12px + env(safe-area-inset-top));
+  bottom:auto;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(560px,calc(100vw - 24px));
+  min-height:68px;
+  padding:13px 48px 13px 14px;
+  background:#103B29;
+  background-color:rgba(16,59,41,.98);
+  border:1px solid #D9822B;
+  border-radius:14px;
+  box-shadow:0 8px 28px rgba(0,0,0,.38);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+.drizle-install-copy{align-items:center}
+.drizle-install-copy strong{font-size:14px;letter-spacing:.1px}
+.drizle-install-copy small{color:#E5EBDD;font-size:12px}
+.drizle-install-dismiss{
+  position:absolute;
+  top:7px;
+  right:9px;
+  width:30px;
+  height:30px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+  color:#FFF9ED;
+  font-size:22px;
+  line-height:1;
+  cursor:pointer;
+}
+.drizle-install-dismiss:hover{background:rgba(255,255,255,.22)}
+@media(max-width:420px){
+ .drizle-install-prompt{top:calc(8px + env(safe-area-inset-top));width:calc(100vw - 16px);padding:11px 42px 11px 11px;min-height:62px}
+ .drizle-install-copy{gap:8px}
+ .drizle-install-copy strong{font-size:12px}
+ .drizle-install-copy small{font-size:10px}
+ .drizle-install-dismiss{top:6px;right:6px;width:28px;height:28px}
+}
