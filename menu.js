@@ -1,12 +1,13 @@
-// Use the current circular Drizle emblem as the favicon across all pages.
+// Use the approved new Drizle elephant emblem as the favicon across all pages.
 (function(){
- const href='/favicon.ico?v=7';
- let icon=document.querySelector('link[rel~="icon"]');
- if(!icon){icon=document.createElement('link');icon.rel='icon';document.head.appendChild(icon);}
- icon.type='image/x-icon';icon.href=href;
- let shortcut=document.querySelector('link[rel="shortcut icon"]');
- if(!shortcut){shortcut=document.createElement('link');shortcut.rel='shortcut icon';document.head.appendChild(shortcut);}
- shortcut.type='image/x-icon';shortcut.href=href;
+ const href='/images/drizle-favicon.svg?v=20261228e';
+ document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
+ const icon=document.createElement('link');
+ icon.rel='icon';icon.type='image/svg+xml';icon.href=href;
+ document.head.appendChild(icon);
+ const shortcut=document.createElement('link');
+ shortcut.rel='shortcut icon';shortcut.type='image/svg+xml';shortcut.href=href;
+ document.head.appendChild(shortcut);
 })();
 document.addEventListener('DOMContentLoaded',()=>{
   const homeButton=document.getElementById('menu-toggle');
