@@ -155,3 +155,10 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Watamu beach.jpg — N Beenay, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Watamu_beach.jpg
 - Malindi, Kenya 02.JPG — Ruslik0, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Malindi,_Kenya_02.JPG
 - Malindi Sea.jpg — ordercrazy, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Malindi_Sea.jpg
+
+
+## Homepage destination feature cards
+
+- Lion, Maasai Mara (16161055707).jpg — Mara 1, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Lion,_Maasai_Mara_(16161055707).jpg
+- Diani beaches.jpg — Erick Moiro, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Diani_beaches.jpg
+- Giraffe with bushes in Samburu National Reserve, Kenya.jpg — Daniel Case, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Giraffe_with_bushes_in_Samburu_National_Reserve,_Kenya.jpg
