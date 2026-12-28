@@ -121,16 +121,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   const page=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
   document.body.classList.add('dz-page-'+page);
   const pagePhotos={
-    journal:'/images/travel-with-us-sunset.webp',
-    'journal-archive':'/images/coast-lowtide.webp',
-    partnerships:'/images/community-walk.webp',
-    'partnership-enquiry':'/images/book-with-us-planning.webp',
-    'become-a-partner':'/images/mount-kenya-forest.webp',
-    advertise:'/images/savannah-sunset-buffalo.webp',
-    'our-partners':'/images/accessibility-safari-vehicles.webp',
-    'supplier-registration':'/images/accommodation-tented-camp.webp',
-    tours:'/images/rhino.webp',
-    'corporate-partnerships':'/images/mombasa-old-town.webp'
+    journal:"/images/attractions-kilimanjaro.webp",
+    "journal-archive":"/images/flamingos-dusk.webp",
+    partnerships:"/images/accessibility-safari-vehicles.webp",
+    "partnership-enquiry":"/images/accommodation-tented-camp.webp"
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
