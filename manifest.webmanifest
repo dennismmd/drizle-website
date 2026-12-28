@@ -9,6 +9,6 @@
   "background_color": "#0D2419",
   "theme_color": "#0D2419",
   "icons": [
-    {"src": "/images/drizle-app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+    {"src": "/images/drizle-app-icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any"}
   ]
 }
