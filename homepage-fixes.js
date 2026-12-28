@@ -234,6 +234,79 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
  .brand-promise-inner{grid-template-columns:1fr}
 }
 
+/* APPROVED DRIZLE BRAND CONCEPT — curved forest header + editorial Who We Are panel */
+.site-header{background:#d9edc9!important;border:0!important;border-radius:0!important;box-shadow:0 8px 26px rgba(5,37,24,.12)!important;overflow:visible!important}
+.site-header .header-main{position:relative!important;isolation:isolate!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:clamp(8px,2vw,26px)!important;min-height:154px!important;padding:18px clamp(18px,4.5vw,64px)!important;max-width:none!important;background:#d9edc9!important;overflow:hidden!important}
+.site-header .header-main:before{content:"";position:absolute;z-index:-2;inset:0 auto 0 0;width:75%;background:linear-gradient(112deg,#06452f 0%,#07583b 72%,#0a6743 100%);clip-path:ellipse(92% 180% at 0% 0%)}
+.site-header .header-main:after{content:"";position:absolute;z-index:-1;right:0;top:-30%;width:35%;height:165%;background:url("/images/drizle-emblem.svg?v=20261228d") center/contain no-repeat;opacity:.105;pointer-events:none}
+.site-header .brand{position:relative!important;z-index:1!important;display:flex!important;align-items:center!important;gap:clamp(10px,1.7vw,22px)!important;flex:0 1 auto!important;min-width:0!important;max-width:68%!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.site-header .brand img{display:block!important;width:clamp(64px,8vw,112px)!important;height:clamp(68px,9vw,116px)!important;max-height:none!important;flex:0 0 auto!important;object-fit:contain!important;filter:none!important}
+.site-header .brand-copy{display:flex!important;flex-direction:column!important;gap:5px!important;min-width:0!important}
+.site-header .brand-name{display:flex!important;align-items:baseline!important;gap:5px!important;white-space:nowrap!important;font:italic 600 clamp(29px,3.65vw,52px)/.95 "Cormorant Garamond",Georgia,serif!important;letter-spacing:-.045em!important}
+.site-header .brand-name .brand-drizle{color:#f18a16!important}
+.site-header .brand-name .brand-travels{color:#fff5df!important;font-style:normal!important;font-weight:500!important}
+.site-header .brand-motto{display:block!important;margin:2px 0 0!important;padding:0!important;border:0!important;color:#f3a43a!important;font:600 clamp(8px,.92vw,12px)/1.5 "Montserrat",Arial,sans-serif!important;letter-spacing:.19em!important;text-transform:uppercase!important;white-space:nowrap!important}
+.site-header .search{display:none!important}
+.site-header .header-actions{position:relative!important;z-index:3!important;display:flex!important;align-items:center!important;gap:clamp(14px,3vw,42px)!important;margin:0 0 0 auto!important;flex:0 0 auto!important}
+.site-header .discover-link{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;min-height:58px!important;padding:0 clamp(22px,3vw,42px)!important;border:0!important;border-radius:999px!important;background:#f28b12!important;color:#fff8e9!important;box-shadow:0 8px 20px rgba(118,64,8,.2)!important;font:600 clamp(16px,1.8vw,22px)/1 "Montserrat",Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important}
+.site-header .discover-link:after{content:"→";font-size:1.2em;line-height:1}
+.site-header .discover-link:hover{background:#df7909!important;transform:translateY(-1px)}
+.site-header .discover-compass{display:none!important}
+.site-header .hamburger{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:7px!important;width:48px!important;height:48px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important}
+.site-header .hamburger i{display:block!important;width:35px!important;height:4px!important;border:0!important;border-radius:5px!important;background:#07583b!important}
+.site-header .main-nav{display:none!important}
+.who-section>.who-brand{position:relative!important;isolation:isolate!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:0!important;min-height:610px!important;margin:46px 0 34px!important;padding:115px clamp(32px,7vw,100px) 42px!important;overflow:visible!important;text-align:left!important;color:#f8efd9!important;background:linear-gradient(115deg,#06432f 0%,#075039 62%,#03432f 100%)!important;border:1px solid rgba(232,190,101,.68)!important;border-radius:38px!important;box-shadow:0 20px 48px rgba(2,28,18,.22)!important}
+.who-section>.who-brand:before{content:"";position:absolute;z-index:-1;right:-1px;top:0;width:54%;height:100%;border-radius:0 38px 38px 0;background:url("/images/drizle-emblem.svg?v=20261228d") 78% 48%/contain no-repeat;opacity:.16;pointer-events:none}
+.who-section>.who-brand:after{content:"";position:absolute;z-index:-1;left:0;bottom:0;width:55%;height:23%;background:radial-gradient(ellipse at 20% 100%,rgba(224,166,58,.12),transparent 68%);pointer-events:none}
+.who-section .who-brand-badge{position:absolute!important;z-index:3!important;left:clamp(22px,4vw,54px)!important;top:-64px!important;width:clamp(126px,16vw,190px)!important;height:clamp(126px,16vw,190px)!important;max-width:none!important;margin:0!important;padding:8px!important;object-fit:contain!important;border:3px solid #e7c47a!important;border-radius:50%!important;background:#075039!important;box-shadow:0 9px 24px rgba(0,0,0,.28)!important}
+.who-section .who-brand-name{display:block!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;color:#fff1d3!important;font:italic 500 clamp(58px,7vw,92px)/.95 "Cormorant Garamond",Georgia,serif!important;letter-spacing:-.04em!important}
+.who-section .who-brand-name span{color:#fff1d3!important;font:inherit!important}
+.who-section .who-brand-flourish{margin:22px 0 16px!important;color:#e7bf68!important;font:500 clamp(16px,2vw,24px)/1 Georgia,serif!important;letter-spacing:.12em!important}
+.who-section .who-brand-tagline{margin:0 0 28px!important;color:#e9c77d!important;font:500 clamp(20px,2.4vw,30px)/1.35 "Montserrat",Arial,sans-serif!important;letter-spacing:.015em!important}
+.who-section .who-brand-features{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:min(850px,76%)!important;margin:0!important;padding:0!important;gap:0!important}
+.who-section .who-brand-features>div{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;min-width:0!important;padding:4px clamp(10px,2vw,28px)!important;text-align:center!important;border-right:1px solid rgba(231,196,111,.52)!important}
+.who-section .who-brand-features>div:last-child{border-right:0!important}
+.who-section .who-feature-icon{display:grid!important;place-items:center!important;width:62px!important;height:62px!important;margin:0 0 12px!important;border:1px solid rgba(231,196,111,.6)!important;border-radius:50%!important;color:#e9b84f!important;font:400 34px/1 Georgia,serif!important}
+.who-section .who-brand-features strong{display:block!important;margin:0 0 7px!important;color:#fff1d3!important;font:500 clamp(15px,1.6vw,19px)/1.25 "Cormorant Garamond",Georgia,serif!important}
+.who-section .who-brand-features small{display:block!important;max-width:220px!important;color:#dfd4b5!important;font:400 clamp(10px,1vw,12px)/1.55 "Montserrat",Arial,sans-serif!important}
+.who-section .who-brand-motto{display:block!important;align-self:center!important;margin:30px 0 0!important;padding:0!important;border:0!important;color:#ef941d!important;font:700 clamp(13px,1.6vw,20px)/1.4 "Montserrat",Arial,sans-serif!important;letter-spacing:.2em!important;text-transform:uppercase!important}
+.who-section .who-brand-motto i{font-style:normal!important;padding:0 .45em!important}
+.who-section .who-copy h2{font-family:"Cormorant Garamond",Georgia,serif!important}
+@media(max-width:760px){
+ .site-header .header-main{min-height:94px!important;padding:10px 13px!important;gap:6px!important}
+ .site-header .header-main:before{width:82%;clip-path:ellipse(98% 180% at 0% 0%)}
+ .site-header .header-main:after{right:-5%;width:32%;opacity:.08}
+ .site-header .brand{gap:7px!important;max-width:70%!important}
+ .site-header .brand img{width:clamp(46px,13vw,68px)!important;height:clamp(50px,14vw,72px)!important}
+ .site-header .brand-copy{gap:3px!important}
+ .site-header .brand-name{font-size:clamp(21px,5.7vw,31px)!important;gap:3px!important}
+ .site-header .brand-motto{font-size:clamp(6px,1.65vw,8px)!important;letter-spacing:.1em!important}
+ .site-header .header-actions{gap:7px!important}
+ .site-header .discover-link{min-height:39px!important;padding:0 11px!important;gap:5px!important;font-size:clamp(10px,2.8vw,13px)!important}
+ .site-header .hamburger{width:33px!important;height:38px!important;gap:5px!important}
+ .site-header .hamburger i{width:26px!important;height:3px!important}
+ .who-section>.who-brand{min-height:0!important;margin:58px 0 28px!important;padding:100px 18px 27px!important;border-radius:24px!important}
+ .who-section>.who-brand:before{width:65%!important;opacity:.12!important;background-position:82% 46%!important}
+ .who-section .who-brand-badge{left:20px!important;top:-48px!important;width:112px!important;height:112px!important;padding:6px!important}
+ .who-section .who-brand-name{font-size:clamp(48px,12vw,68px)!important}
+ .who-section .who-brand-flourish{margin:15px 0 11px!important;font-size:16px!important}
+ .who-section .who-brand-tagline{font-size:clamp(16px,4.4vw,21px)!important;margin-bottom:20px!important}
+ .who-section .who-brand-features{width:100%!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .who-section .who-brand-features>div{padding:3px 6px!important}
+ .who-section .who-feature-icon{width:42px!important;height:42px!important;font-size:24px!important;margin-bottom:8px!important}
+ .who-section .who-brand-features strong{font-size:clamp(11px,2.9vw,14px)!important}
+ .who-section .who-brand-features small{font-size:clamp(8px,2.1vw,10px)!important;line-height:1.4!important}
+ .who-section .who-brand-motto{font-size:clamp(10px,2.9vw,13px)!important;letter-spacing:.12em!important;margin-top:22px!important}
+}
+@media(max-width:380px){
+ .site-header .brand img{width:43px!important;height:47px!important}
+ .site-header .brand-name{font-size:20px!important}
+ .site-header .brand-motto{letter-spacing:.07em!important}
+ .site-header .discover-link{padding:0 8px!important}
+ .who-section>.who-brand{padding-inline:13px!important}
+ .who-section .who-brand-features>div{padding-inline:3px!important}
+}
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
