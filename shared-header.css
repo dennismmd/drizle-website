@@ -33,3 +33,99 @@
  .drizle-global-header .hamburger{width:37px!important;height:38px!important;gap:6px!important}
  .drizle-global-header .hamburger i{width:25px!important;height:2px!important}
 }
+
+/* SITE-WIDE BACKGROUND & READABILITY PASS
+   Applied through the shared stylesheet loaded by every page.
+   Hero slideshows and elements with photographic backgrounds are deliberately preserved. */
+:root{
+  --drizle-page:#0D2419;
+  --drizle-panel:#153727;
+  --drizle-panel-raised:#1A4030;
+  --drizle-ivory:#F7F2E7;
+  --drizle-muted:#C9D5CA;
+  --drizle-orange:#EF861F;
+  --drizle-border:#355744;
+}
+html,body{
+  background-color:var(--drizle-page)!important;
+  color:var(--drizle-ivory)!important;
+}
+body{
+  background-color:var(--drizle-page)!important;
+}
+/* Main content regions: recolour surfaces without replacing background photos. */
+body main,
+body main > section:not(.hero):not(.hero-section):not(.page-hero):not(.destination-hero):not(.events-hero):not([class*="hero"]):not([style*="url("]),
+body .page-shell,
+body .page-content,
+body .content-wrap,
+body .content-section,
+body .page-section,
+body .section-wrap,
+body .events-shell,
+body .detail-view,
+body .detail-content,
+body .collection-intro,
+body .guide-content,
+body .experience-content,
+body .editorial-content,
+body .contact-content{
+  background-color:var(--drizle-page)!important;
+  color:var(--drizle-ivory)!important;
+}
+/* Raised content panels and cards share one green surface. */
+body :is(
+  .card,.page-card,.content-card,.info-card,.feature-card,.destination-card,
+  .event-card,.article-card,.article-item,.guide-card,.experience-card,
+  .form-card,.form-accordion,.notice,.event-tools,.quick-access,.quick-grid a,
+  .destination-facts article,.dz-card,.dz-res article,.panel,.surface
+){
+  background-color:var(--drizle-panel)!important;
+  color:var(--drizle-ivory)!important;
+  border-color:var(--drizle-border)!important;
+}
+/* Avoid pale/blue legacy blocks in section wrappers while preserving image heroes. */
+body main > section:not(.hero):not(.hero-section):not(.page-hero):not(.destination-hero):not(.events-hero):not([class*="hero"]):not([style*="url("]) :is(.section-inner,.section-panel,.inner-panel){
+  background-color:transparent!important;
+  color:var(--drizle-ivory)!important;
+}
+/* Typography: readable ivory primary text and muted sage secondary text. */
+body :is(h1,h2,h3,h4,h5,h6,p,li,label,small,figcaption,legend),
+body main :is(h1,h2,h3,h4,h5,h6,p,li,label,small,figcaption){
+  color:var(--drizle-ivory)!important;
+}
+body :is(.muted,.intro,.description,.meta,.caption,.help-text,.eyebrow,.section-kicker,.subtext),
+body main :is(.muted,.intro,.description,.meta,.caption,.help-text,.subtext){
+  color:var(--drizle-muted)!important;
+}
+body a:not(.discover-link):not(.brand):not(.hamburger):not(.menu-close-control){
+  color:#F2B56C!important;
+}
+body a:not(.discover-link):hover{
+  color:#FFD39B!important;
+}
+/* Inputs and controls remain readable on the darker palette. */
+body :is(input,select,textarea){
+  background-color:var(--drizle-panel)!important;
+  color:var(--drizle-ivory)!important;
+  border-color:#55715D!important;
+}
+body :is(input,textarea)::placeholder{
+  color:var(--drizle-muted)!important;
+  opacity:1!important;
+}
+body :is(button,.btn,.gold-btn):not(.hamburger):not(.menu-close-control){
+  color:var(--drizle-ivory);
+}
+body .site-footer,body .page-foot,body .exp-footer,body footer{
+  background-color:#071A12!important;
+  color:var(--drizle-ivory)!important;
+  border-color:var(--drizle-border)!important;
+}
+body footer :is(p,small,li,a){
+  color:#D8E1D5!important;
+}
+/* Preserve natural destination photography and the homepage slideshow. */
+body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="hero"]){
+  background-color:transparent;
+}
