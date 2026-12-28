@@ -235,3 +235,5 @@ These two image assets are served directly from Unsplash. Photographer profile p
 - **Bukusu Heritage — Bukusu hut exhibit** — Ali A. Fazal. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:BukusuHut.jpg) · CC BY 2.5.
 - **Mijikenda Heritage — Bung'o dance** — Dasegrama16. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:A_picture_captured_showcasing_Mijikenda_Bung%27o_Dance.jpg) · CC BY 4.0.
 - **Mijikenda Heritage — Traditional dancers at Kaya** — [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Kenyan_Traditional_Dancers,_Mijikenda_Tribe,_Kaya_11-27-25.jpg); verify current attribution and licence on the file page.
+
+- **Kerio Valley — Iten viewpoint** — Appleslerp. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Iten_kerio_view.jpg) · CC BY-SA 4.0.
