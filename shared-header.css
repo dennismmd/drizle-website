@@ -186,3 +186,6 @@ body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="
  .drizle-install-copy small{font-size:10px}
  .drizle-install-dismiss{top:6px;right:6px;width:28px;height:28px}
 }
+
+/* Use the approved app emblem in the install invitation. */
+.drizle-install-mark{object-fit:contain;padding:3px;background:#0D2419;border:1px solid rgba(239,134,31,.7);border-radius:12px}
