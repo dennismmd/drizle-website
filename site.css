@@ -371,3 +371,14 @@ h1,h2,h3,h4,.site-brand,.page-hero h1,.events-hero h1{font-family:'Inter',Arial,
 .site-brand{display:inline-flex;align-items:center;min-height:52px}
 .site-brand img{display:block;width:clamp(132px,16vw,176px);height:auto;max-height:64px;object-fit:contain}
 @media(max-width:600px){.site-brand img{width:145px;max-height:56px}}
+
+/* Critical dark-theme and jungle-header baseline: prevents the legacy white flash. */
+html{background:#10291F;color-scheme:dark}
+body{background:#10291F}
+.site-head,.site-header{background:#173D2C!important;background-image:none!important;border:0!important;border-bottom:0!important;color:#F3F5EF!important}
+.site-head:before,.site-header:before{display:none!important}
+.site-head .inner{min-height:52px}
+.site-head .site-brand{font-size:20px}
+.site-header .header-main{min-height:68px;padding-top:7px;padding-bottom:7px}
+.site-header .brand-name{color:#fff}
+.site-header .brand-motto{color:#D6E4D7;border:0}
