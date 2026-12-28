@@ -467,3 +467,150 @@ body,button,input,select,textarea{font-family:var(--dz-body)}
  .hero-welcome-panel h2{font-size:24px;max-width:15ch}
  .hero-welcome-panel>span{font-size:14px;margin-top:9px;padding-bottom:6px}
 }
+
+
+/* Focused correction: complete Who We Are signature, hero alignment, and section gap. */
+.who-section{
+ display:grid!important;
+ grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr)!important;
+ grid-template-rows:auto 1fr!important;
+ column-gap:clamp(24px,4vw,48px)!important;
+ row-gap:22px!important;
+ align-items:stretch!important;
+ padding-top:clamp(38px,5vw,62px)!important;
+ padding-bottom:8px!important;
+}
+.who-section>.who-brand{
+ grid-column:1/-1!important;
+ grid-row:1!important;
+ width:100%!important;
+ min-height:0!important;
+ margin:0!important;
+ padding:clamp(26px,3.4vw,40px) 24px!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:11px!important;
+ background:linear-gradient(135deg,#123d31 0%,#092a27 100%)!important;
+ border:1px solid rgba(231,189,105,.55)!important;
+ border-radius:14px!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.2)!important;
+ text-align:center!important;
+}
+.who-section>.who-brand .who-brand-name{
+ display:flex!important;
+ align-items:baseline!important;
+ justify-content:center!important;
+ gap:clamp(9px,1.5vw,18px)!important;
+ width:100%!important;
+}
+.who-section>.who-brand .who-brand-name span:first-child{
+ display:inline!important;
+ color:#c8e0ce!important;
+ font:600 clamp(42px,5vw,68px)/1 "Cormorant Garamond",Georgia,serif!important;
+ font-style:italic!important;
+ letter-spacing:-.04em!important;
+}
+.who-section>.who-brand .who-brand-name span:last-child{
+ display:inline!important;
+ color:#e7bd69!important;
+ font:600 clamp(30px,3.6vw,48px)/1 "Cinzel",Georgia,serif!important;
+ letter-spacing:.035em!important;
+}
+.who-section>.who-brand p.who-brand-motto{
+ display:block!important;
+ visibility:visible!important;
+ opacity:1!important;
+ margin:0!important;
+ color:#f0d69b!important;
+ font:600 clamp(10px,1vw,13px)/1.5 "Montserrat",Arial,sans-serif!important;
+ letter-spacing:.15em!important;
+ text-transform:uppercase!important;
+}
+.who-section>.who-brand p.who-brand-tagline{
+ display:block!important;
+ visibility:visible!important;
+ opacity:1!important;
+ margin:0!important;
+ color:#f5f3ed!important;
+ font:italic 500 clamp(17px,1.7vw,22px)/1.35 "Cormorant Garamond",Georgia,serif!important;
+}
+.who-section>.who-copy{
+ grid-column:1!important;
+ grid-row:2!important;
+ min-width:0!important;
+ align-self:start!important;
+}
+.who-section>.who-copy h2{margin-top:0!important}
+.who-section>.who-image{
+ grid-column:2!important;
+ grid-row:2!important;
+ width:100%!important;
+ height:100%!important;
+ min-height:240px!important;
+ margin:0!important;
+ align-self:stretch!important;
+}
+.who-section>.who-image img{width:100%!important;height:100%!important;min-height:240px!important;object-fit:cover!important}
+.who-section + .featured{
+ padding-top:12px!important;
+ margin-top:0!important;
+}
+.who-section{padding-bottom:0!important}
+.who-section + .featured .section-heading{margin-top:0!important}
+@media(max-width:650px){
+ .who-section{
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:auto auto auto!important;
+  row-gap:18px!important;
+  padding-top:34px!important;
+  padding-bottom:0!important;
+ }
+ .who-section>.who-brand{
+  grid-column:1!important;grid-row:1!important;
+  padding:25px 14px!important;gap:9px!important;
+ }
+ .who-section>.who-brand .who-brand-name{flex-wrap:wrap!important;gap:6px!important}
+ .who-section>.who-brand .who-brand-name span:first-child{font-size:clamp(39px,11vw,52px)!important}
+ .who-section>.who-brand .who-brand-name span:last-child{font-size:clamp(26px,7.5vw,35px)!important}
+ .who-section>.who-brand p.who-brand-motto{font-size:9px!important;letter-spacing:.11em!important}
+ .who-section>.who-brand p.who-brand-tagline{font-size:17px!important}
+ .who-section>.who-copy{grid-column:1!important;grid-row:2!important}
+ .who-section>.who-image{grid-column:1!important;grid-row:3!important;height:170px!important;min-height:170px!important}
+ .who-section>.who-image img{min-height:170px!important}
+ .who-section + .featured{padding-top:10px!important}
+}
+/* The hero message and pagination stay together at the lower-right corner. */
+.hero-stage>.hero-welcome-panel{
+ top:auto!important;
+ right:clamp(18px,4vw,54px)!important;
+ bottom:58px!important;
+ left:auto!important;
+ transform:none!important;
+ width:min(440px,43%)!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:flex-end!important;
+ justify-content:flex-end!important;
+ text-align:right!important;
+}
+.hero-stage>.hero-welcome-panel h2,
+.hero-stage>.hero-welcome-panel p{ text-align:right!important; }
+.hero-stage>.hero-dots{
+ top:auto!important;
+ right:clamp(18px,4vw,54px)!important;
+ bottom:20px!important;
+ left:auto!important;
+ transform:none!important;
+ justify-content:flex-end!important;
+}
+@media(max-width:650px){
+ .hero-stage>.hero-welcome-panel{
+  right:16px!important;left:auto!important;bottom:56px!important;
+  width:min(78%,320px)!important;max-width:calc(100% - 32px)!important;
+ }
+ .hero-stage>.hero-dots{
+  right:16px!important;left:auto!important;bottom:17px!important;
+ }
+}
