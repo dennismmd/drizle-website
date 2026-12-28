@@ -97,7 +97,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   if(!document.querySelector('link[data-drizle-redesign]')){
     const redesign=document.createElement('link');
-    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css?v=20261228b';redesign.dataset.drizleRedesign='true';
+    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css?v=20261228c';redesign.dataset.drizleRedesign='true';
     head.appendChild(redesign);
   }
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
