@@ -120,3 +120,31 @@ body{min-height:100vh}
 @media(prefers-reduced-motion:reduce){
  .hero-dots button,.inner-hero-dots button,.slide-dots button{transition:none!important}
 }
+
+/* Destination experience pages use the same compact jungle-green brand header. */
+.exp-header{min-height:64px;padding:7px clamp(16px,4vw,54px);background:#173D2C!important;color:#fff;gap:18px}
+.exp-brand{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:max-content}
+.exp-brand img{display:none!important}
+.exp-brand strong{font-size:21px;line-height:1.15;font-weight:700;color:#fff}
+.exp-brand span{border:0;padding:0;color:#D6E4D7;font-size:9px;font-weight:600;letter-spacing:.11em;text-transform:uppercase}
+.exp-actions{display:flex;align-items:center;gap:10px}
+.exp-actions .language-switch{position:relative}
+.exp-actions #exp-menu{background:#24543B;border-color:#ffffff55;width:40px;height:40px}
+.exp-header nav{top:calc(100% + 7px);left:50%;right:auto;transform:translateX(-50%);width:min(1100px,calc(100vw - 32px));display:none;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;background:#10291F;border-color:#ffffff35}
+.exp-header nav.open{display:grid}
+.exp-header nav a{display:flex;align-items:center;justify-content:center;text-align:center;padding:9px 6px;color:#f3f5ef}
+.exp-header nav a:hover{background:#24543B;color:#fff}
+.hero-controls,.detail-controls{position:absolute;z-index:4;right:clamp(18px,4vw,54px);bottom:22px;display:flex;align-items:center;justify-content:center;gap:7px}
+.hero-controls button,.detail-controls button{width:13px;height:3px;min-width:0;min-height:0;padding:0;border:0;border-radius:2px;background:#ffffff78;cursor:pointer}
+.hero-controls button[aria-current=true],.detail-controls button[aria-current=true]{width:22px;background:#e5d2a5}
+@media(max-width:700px){
+ .exp-header{display:grid;grid-template-columns:1fr;justify-items:center;gap:7px;padding:8px 14px}
+ .exp-brand{align-items:center}
+ .exp-brand strong{font-size:19px}
+ .exp-actions{justify-content:center}
+ .exp-header nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .exp-header nav a{font-size:10px;padding:7px 4px}
+ .hero-controls,.detail-controls{right:16px;bottom:15px;gap:6px}
+ .hero-controls button,.detail-controls button{width:11px}
+ .hero-controls button[aria-current=true],.detail-controls button[aria-current=true]{width:19px}
+}
