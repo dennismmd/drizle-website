@@ -408,3 +408,6 @@ body,button,input,select,textarea{font-family:var(--dz-body)}
 .site-header .header-main{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important;background:transparent!important}
 .site-header .main-nav{background:transparent!important;padding-bottom:8px!important}
 .site-header:before{display:none!important}
+
+/* Keep the homepage slideshow clean: no previous/next arrow controls. */
+.hero-arrow{display:none!important}
