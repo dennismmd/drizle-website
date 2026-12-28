@@ -371,6 +371,33 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
   background:#07583b!important;box-shadow:none!important;border:0!important;
  }
 
+ /* User-approved final icon: three horizontal green lines, no button fill. */
+ .site-header button.hamburger,
+ .site-header button.hamburger:hover,
+ .site-header button.hamburger:focus,
+ .site-header button.hamburger:focus-visible,
+ .site-header button.hamburger:active,
+ .site-header button.hamburger[aria-expanded="true"]{
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:5px!important;width:42px!important;height:46px!important;padding:0!important;
+  appearance:none!important;-webkit-appearance:none!important;
+  background:transparent!important;background-color:transparent!important;background-image:none!important;
+  border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important;
+ }
+ .site-header button.hamburger i,
+ .site-header button.hamburger:hover i,
+ .site-header button.hamburger:focus i,
+ .site-header button.hamburger:focus-visible i,
+ .site-header button.hamburger:active i{
+  display:block!important;width:29px!important;min-width:29px!important;height:3px!important;min-height:3px!important;
+  border:0!important;border-radius:3px!important;background:#07583b!important;box-shadow:none!important;
+ }
+ @media(max-width:760px){
+  .site-header button.hamburger{width:30px!important;height:38px!important;gap:5px!important}
+  .site-header button.hamburger i{width:25px!important;min-width:25px!important;height:3px!important;min-height:3px!important}
+ }
+
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
