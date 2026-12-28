@@ -200,3 +200,6 @@ The destination directory cards now use a distinct image for each destination. T
 - **Maasai cultural experiences** — [Maasai People Clothing](https://commons.wikimedia.org/wiki/File:Maasai_People_Clothing.jpg).
 
 Unsplash images are served from the Unsplash CDN and are subject to the [Unsplash License](https://unsplash.com/license). For every Wikimedia Commons photograph, verify the file page's current attribution and licence requirements before reusing it elsewhere.
+
+- **Malindi — beach and shoreline** — [Malindi beach Kenya](https://commons.wikimedia.org/wiki/File:Malindi_beach_Kenya.jpg); see the Commons file page for current author and licence details.
+- **Kerio Valley — escarpment landscape** — [Kerio Valley Kenya](https://commons.wikimedia.org/wiki/File:Kerio_Valley_Kenya.jpg); see the Commons file page for current author and licence details.
