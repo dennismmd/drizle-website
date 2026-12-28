@@ -162,3 +162,6 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Lion, Maasai Mara (16161055707).jpg — Mara 1, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Lion,_Maasai_Mara_(16161055707).jpg
 - Diani beaches.jpg — Erick Moiro, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Diani_beaches.jpg
 - Giraffe with bushes in Samburu National Reserve, Kenya.jpg — Daniel Case, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Giraffe_with_bushes_in_Samburu_National_Reserve,_Kenya.jpg
+
+- Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate,_Kenya.jpg
+- Hell's Gate Gorge 01.jpg — Galkey, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_01.jpg
