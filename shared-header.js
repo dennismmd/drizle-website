@@ -40,5 +40,6 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
   });
   /* Show a helpful fallback even when the browser does not expose beforeinstallprompt (for example Safari). */
   window.setTimeout(addInstallPrompt,10000);
+  window.addEventListener('appinstalled',function(){var p=document.getElementById('drizle-install-prompt');if(p)p.remove();});
 })();
 })();
