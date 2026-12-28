@@ -164,4 +164,4 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Giraffe with bushes in Samburu National Reserve, Kenya.jpg — Daniel Case, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Giraffe_with_bushes_in_Samburu_National_Reserve,_Kenya.jpg
 
 - Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate,_Kenya.jpg
-- Hell's Gate Gorge 01.jpg — Galkey, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_01.jpg
+- Hell's Gate Gorge 02.jpg — Galkey, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_02.jpg
