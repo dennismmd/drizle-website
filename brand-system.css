@@ -29,19 +29,6 @@ a,button,input,select,textarea{ -webkit-tap-highlight-color:transparent }
 button,a.btn,.btn{min-height:44px}
 img{max-width:100%}
 
-/* The navigation and footer remain deep navy in both themes so the logo stays legible. */
-.site-header{background-color:#0D1B2A!important;background-image:linear-gradient(90deg,rgba(3,29,35,.88),rgba(3,29,35,.55)),url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Mara-skyline.jpg/1920px-Mara-skyline.jpg?_=20070329084418")!important;background-position:center 48%!important;background-size:cover!important;background-repeat:no-repeat!important;color:#F4F6F8!important}.site-head,.site-footer,.page-foot{background:#0D1B2A!important;color:#F4F6F8!important}
-.site-header:before{background:linear-gradient(90deg,#0D1B2AF2,#102B45D9 58%,#102B458C)!important}
-.site-header a,.site-head a,.site-footer a,.page-foot a{color:#F4F6F8}
-.brand img,.site-brand img,.who-brand img{object-fit:contain}
-.brand img{width:clamp(220px,25vw,330px)!important;height:auto!important;max-height:92px!important}
-.site-brand img{width:clamp(220px,25vw,330px)!important;max-height:92px!important}
-.who-brand img{width:min(100%,350px)!important;height:auto!important;max-height:170px!important}
-@media(max-width:700px){
- .brand img,.site-brand img{width:clamp(160px,44vw,220px)!important;max-height:64px!important}
- .who-brand img{width:min(100%,280px)!important;max-height:125px!important}
-}
-.brand-motto{font-family:'Manrope',Arial,sans-serif!important;font-size:11px!important;letter-spacing:.12em!important;text-transform:uppercase;color:#F4C16B!important}
 
 /* Theme switch control */
 .dz-theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:42px;height:42px;padding:0 12px;border:1px solid #FFFFFF55;border-radius:999px;background:#FFFFFF12;color:#fff;font:700 13px 'Manrope',Arial,sans-serif;cursor:pointer}
@@ -464,3 +451,9 @@ body,button,input,select,textarea{font-family:var(--dz-body),Arial,sans-serif!im
 h1,h2,h3,h4,h5,h6,.page-hero h1,.events-hero h1,.section-heading h2,.who-copy h2,.book-copy h2{font-family:var(--dz-heading),Georgia,serif!important}
 .site-header,.site-head,.main-nav,.brand-motto,.btn{font-family:var(--dz-soft),Arial,sans-serif!important}
 .editorial-serif,.editorial-quote{font-family:var(--dz-editorial),Georgia,serif!important}
+
+/* Shared jungle-green compact header — no scenic photo or orange underline. */
+.site-header,.site-head{background:#173D2C!important;background-image:none!important;border:0!important;box-shadow:0 5px 18px #06170f45!important;color:#F4F6F8!important;min-height:0!important}
+.site-header .header-main,.site-head .inner{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important;background:transparent!important}
+.site-header:before,.site-head:before,.site-header:after,.site-head:after{display:none!important}
+.site-header a,.site-head a{color:#F4F6F8!important}
