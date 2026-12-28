@@ -103,6 +103,11 @@ document.addEventListener('DOMContentLoaded',()=>{
     css.rel='stylesheet';css.href='/brand-system.css';css.dataset.drizleBrandSystem='true';
     head.appendChild(css);
   }
+  if(!document.querySelector('link[data-drizle-redesign]')){
+    const redesign=document.createElement('link');
+    redesign.rel='stylesheet';redesign.href='/drizle-redesign.css';redesign.dataset.drizleRedesign='true';
+    head.appendChild(redesign);
+  }
   /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
   document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
   const icon=document.createElement('link');
