@@ -398,6 +398,39 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
  }
 
 
+ /* Target the actual homepage control by ID as well as class: no filled box. */
+ #menu-toggle,
+ #menu-toggle:hover,
+ #menu-toggle:focus,
+ #menu-toggle:focus-visible,
+ #menu-toggle:active,
+ #menu-toggle[aria-expanded="true"]{
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:5px!important;width:42px!important;height:46px!important;padding:0!important;margin:0!important;
+  appearance:none!important;-webkit-appearance:none!important;
+  background:transparent!important;background-color:transparent!important;background-image:none!important;
+  border:0!important;border-color:transparent!important;border-radius:0!important;
+  outline:0!important;box-shadow:none!important;filter:none!important;
+ }
+ #menu-toggle:before,#menu-toggle:after{
+  content:none!important;display:none!important;background:transparent!important;border:0!important;box-shadow:none!important;
+ }
+ #menu-toggle i,
+ #menu-toggle:hover i,
+ #menu-toggle:focus i,
+ #menu-toggle:focus-visible i,
+ #menu-toggle:active i{
+  display:block!important;flex:0 0 3px!important;width:29px!important;min-width:29px!important;
+  height:3px!important;min-height:3px!important;padding:0!important;margin:0!important;
+  background:#07583b!important;background-color:#07583b!important;
+  border:0!important;border-radius:3px!important;box-shadow:none!important;transform:none!important;
+ }
+ @media(max-width:760px){
+  #menu-toggle{width:30px!important;height:38px!important;gap:5px!important}
+  #menu-toggle i{width:25px!important;min-width:25px!important;height:3px!important;min-height:3px!important}
+ }
+
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
