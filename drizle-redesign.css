@@ -157,3 +157,10 @@ body{min-height:100vh}
  .site-header .brand{padding:6px 9px}
  .site-head .site-brand,.exp-header .exp-brand{padding:6px 10px}
 }
+
+/* Final compact forest-green header across every page. */
+.site-head{background:#173D2C!important;background-image:none!important;border:0!important;padding:7px 14px!important;min-height:0!important}
+.site-head .inner{min-height:56px!important;padding:0!important}
+.site-header{background:#173D2C!important;background-image:none!important;border:0!important;min-height:0!important}
+.site-header .header-main{min-height:68px!important;padding-top:7px!important;padding-bottom:7px!important}
+.site-header:before,.site-head:before,.site-head:after,.site-header:after{display:none!important}
