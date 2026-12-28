@@ -127,3 +127,16 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 - Aberdare National Park, Kenya.jpg — Nina R, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Aberdare_National_Park,_Kenya.jpg
 - Kerio valley.jpg — Mekami, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Kerio_valley.jpg
 - Mt Kenya landscape.jpg — saragoldsmith, Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Mt_Kenya_landscape.jpg
+
+
+## About page slideshow
+
+- Aberdare Falls — local Drizle image asset, `images/aberdare-falls.webp`.
+- Nairobi National Museum — local Drizle image asset, `images/nairobi-museum.webp`.
+- Malindi coastal landmark — local Drizle image asset, `images/malindi-pillar.webp`.
+- Flamingos at dusk — local Drizle image asset, `images/flamingos-dusk.webp`.
+- Mount Kenya forest — local Drizle image asset, `images/mount-kenya-forest.webp`.
+
+## Events page slideshow
+
+- Lamu Boats.jpg — Ali Ahmed, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg
