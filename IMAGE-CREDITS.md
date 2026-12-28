@@ -218,3 +218,10 @@ Unsplash images are served from the Unsplash CDN and are subject to the [Unsplas
 - **Maasai community cultural experience** — Unsplash CDN image `photo-1640119259111-acc19f7c38f2`. [Image asset](https://images.unsplash.com/photo-1640119259111-acc19f7c38f2) · [Unsplash License](https://unsplash.com/license).
 
 These two image assets are served directly from Unsplash. Photographer profile pages were not resolved during this pass; attribution is not required by the Unsplash License, and the CDN asset IDs are retained here for traceability.
+
+
+## Events page image sources
+
+- **Safari Rally Kenya event card** — image hosted by [AS-Web.jp](https://cdn-image.as-web.jp/2025/03/24101950/XPB_1332558_HiRes-660x440.jpg); copyright and reuse permissions remain with the original rights holder.
+- **Lamu dhow race / cultural festival** — [Lamu Boats on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lamu_Boats.jpg); check the file page for attribution and licence terms.
+- **Conservation and live-event feature** — image hosted by [Tusk](https://tusk.org/wp-content/uploads/2025/04/SM19-credit-Bobby-Neptune-91920-1536x1023.jpg); copyright and reuse permissions remain with the original rights holder.
