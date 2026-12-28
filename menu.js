@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     'our-partners':'/images/accessibility-safari-vehicles.webp',
     'supplier-registration':'/images/accommodation-tented-camp.webp',
     tours:'/images/rhino.webp',
-    'corporate-partnerships':'/images/mount-kenya-forest.webp'
+    'corporate-partnerships':'/images/mombasa-old-town.webp'
   };
   const pageCopy={
     journal:['The world of travel, one story at a time.','Fresh perspectives on destinations, hospitality, events and the ideas shaping tourism.'],
