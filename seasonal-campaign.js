@@ -15,13 +15,13 @@
   culture:{title:'Make room for a new adventure.',description:'Discover cultural celebrations, coastlines and fresh travel stories.',label:'Explore experiences'}
  };
  let campaign;
- if(month===11||month===0)campaign=campaigns.festive;
- else if(month===1||month===2)campaign=campaigns.coast;
+ if(month===11)campaign=campaigns.festive;
+ else if(month===0||month===1||month===2)campaign=campaigns.coast;
  else if(month===3||month===4)campaign=campaigns.green;
  else if(month>=5&&month<=9)campaign=campaigns.safari;
  else campaign=campaigns.culture;
  title.textContent=campaign.title;
  description.textContent=campaign.description;
  label.textContent=campaign.label;
- panel.dataset.campaign=month===11||month===0?'festive':month<=2?'coast':month<=4?'green':month<=9?'safari':'culture';
+ panel.dataset.campaign=month===11?'festive':month<=2?'coast':month<=4?'green':month<=9?'safari':'culture';
 })();
