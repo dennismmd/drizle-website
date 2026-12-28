@@ -124,7 +124,7 @@
   .site-header .main-nav>a:nth-child(4),
   .site-header .main-nav>a:nth-child(6){border-left:1px solid rgba(246,227,176,.13)!important}
   .site-header .main-nav>a:nth-child(3){border-left:0!important}
-  .site-header .main-nav>a:nth-child(n+5){grid-row:3!important;min-height:36px!important}
+  .site-header .main-nav>a:nth-child(n+5){grid-row:2!important;min-height:36px!important}
   .site-header .main-nav>a:nth-child(5){grid-column:1!important}
   .site-header .main-nav>a:nth-child(6){grid-column:2!important}
  }
