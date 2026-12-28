@@ -1,13 +1,3 @@
-/* Load the first-party manual language system on every page using the shared menu. */
-(function(){
-  if(document.querySelector('script[data-drizle-language-system]'))return;
-  var script=document.createElement('script');
-  script.src='/language-system.js?v=1';
-  script.dataset.drizleLanguageSystem='true';
-  script.defer=true;
-  document.head.appendChild(script);
-})();
-
 // Use the current circular Drizle emblem as the favicon across all pages.
 (function(){
  const href='/favicon.ico?v=7';
