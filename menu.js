@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     {rel:'icon',type:'image/png',sizes:'512x512',href:'/favicon-512.png?v=7'},
     {rel:'apple-touch-icon',type:'image/png',sizes:'180x180',href:'/apple-touch-icon.png?v=7'}
   ].forEach(item=>{const link=document.createElement('link');Object.assign(link,item);head.appendChild(link);});
-  document.querySelectorAll('.brand img,.site-brand img,.who-brand img,.exp-brand img').forEach(img=>{
+  document.querySelectorAll('.site-brand img,.exp-brand img').forEach(img=>{
     img.src='/logo-ocean.png?v=7';
     img.alt='Drizle Travels — Discover, Connect, Create';
   });
