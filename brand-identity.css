@@ -2,7 +2,7 @@
 .site-header{background:#f4dfbd!important;color:#123d2d!important;box-shadow:0 5px 20px #0a241a24!important;overflow:visible!important}
 .site-header .header-main{position:relative;isolation:isolate;display:flex!important;align-items:center!important;justify-content:space-between!important;min-height:128px!important;padding:14px clamp(18px,4vw,58px)!important;gap:20px!important;background:#f4dfbd!important;overflow:hidden}
 .site-header .header-main:before{content:"";position:absolute;z-index:-2;inset:0 auto 0 0;width:68%;background:linear-gradient(110deg,#063d2d,#075039);clip-path:polygon(0 0,39% 0,42% 5%,46% 16%,50% 30%,55% 48%,60% 67%,65% 85%,69% 100%,0 100%)}
-.site-header .header-main:after{content:"";position:absolute;z-index:-1;right:29%;top:-34px;width:180px;height:190px;background:url("/images/drizle-emblem.svg?v=20261228a") center/contain no-repeat;opacity:.12;pointer-events:none}
+.site-header .header-main:after{content:"";position:absolute;z-index:-1;right:29%;top:-34px;width:180px;height:190px;background:url("/images/drizle-emblem.svg?v=20261228c") center/contain no-repeat;opacity:.12;pointer-events:none}
 .site-header .brand{display:flex!important;align-items:center!important;gap:14px!important;min-width:0!important;max-width:62%!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;position:relative;z-index:1}
 .site-header .brand img{width:94px!important;height:104px!important;max-height:none!important;object-fit:contain!important;flex:0 0 auto}
 .site-header .brand-copy{display:flex!important;flex-direction:column!important;gap:3px!important;min-width:0}
@@ -18,7 +18,7 @@
 .site-header .hamburger i{display:block!important;width:36px!important;height:3px!important;border-radius:4px!important;background:#0b563d!important}
 .site-header .main-nav{display:none!important}
 .who-section>.who-brand{position:relative!important;isolation:isolate;overflow:visible!important;min-height:260px!important;margin:26px 0 22px!important;padding:54px 28px 38px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:10px!important;text-align:center!important;background:linear-gradient(115deg,#073d2d,#0b4936 70%,#063626)!important;border:1.5px solid rgba(242,139,34,.75)!important;border-radius:12px!important;box-shadow:0 16px 36px #061b1430!important}
-.who-section>.who-brand:after{content:"";position:absolute;z-index:-1;right:2%;top:2%;width:min(34%,310px);height:96%;background:url("/images/drizle-emblem.svg?v=20261228a") center/contain no-repeat;opacity:.12;pointer-events:none}
+.who-section>.who-brand:after{content:"";position:absolute;z-index:-1;right:2%;top:2%;width:min(34%,310px);height:96%;background:url("/images/drizle-emblem.svg?v=20261228c") center/contain no-repeat;opacity:.12;pointer-events:none}
 .who-section .who-brand-badge{position:absolute;left:5.5%;top:-52px;width:132px;height:132px;object-fit:contain;padding:9px;background:#073d2d;border:2px solid #f28b22;border-radius:50%;box-shadow:0 8px 22px #0004}
 .who-section .who-brand-name{display:flex!important;align-items:baseline!important;justify-content:center!important;gap:12px!important;margin:14px 0 0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
 .who-section .who-brand-name span:first-child{color:#f28b22!important;font:italic 600 clamp(48px,6vw,78px)/.95 "Cormorant Garamond",Georgia,serif!important;letter-spacing:-.045em!important}
