@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Drizle Travels</title>
+<defs><clipPath id="c"><circle cx="256" cy="256" r="226"/></clipPath></defs>
+<rect width="512" height="512" rx="112" fill="#0D2419"/>
+<circle cx="256" cy="256" r="235" fill="none" stroke="#EF861F" stroke-width="8"/>
+<g clip-path="url(#c)"><image href="/images/drizle-emblem.svg" x="65" y="30" width="382" height="452" preserveAspectRatio="xMidYMid meet"/></g>
+</svg>

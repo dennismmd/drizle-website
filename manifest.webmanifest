@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "Drizle Travels",
+  "short_name": "Drizle",
+  "description": "Discover Kenya's destinations, wildlife, coast, culture and travel experiences.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0D2419",
+  "theme_color": "#0D2419",
+  "icons": [
+    {"src": "/images/drizle-app-icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

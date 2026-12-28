@@ -129,3 +129,14 @@ body footer :is(p,small,li,a){
 body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="hero"]){
   background-color:transparent;
 }
+
+
+/* Drizle Travels install invitation */
+.drizle-install-prompt{position:fixed;z-index:99999;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(540px,calc(100vw - 28px));display:flex;align-items:center;gap:12px;padding:13px 14px;background:#123927;border:1px solid rgba(239,134,31,.48);border-radius:16px;box-shadow:0 16px 48px rgba(0,0,0,.28);color:#F7F2E7;font-family:inherit}
+.drizle-install-copy{display:flex;align-items:center;gap:11px;min-width:0;flex:1}
+.drizle-install-mark{width:40px;height:40px;display:grid;place-items:center;flex:0 0 40px;border-radius:12px;background:#EF861F;color:#123927;font-family:Georgia,serif;font-size:25px;font-weight:700}
+.drizle-install-copy strong{display:block;color:#F7F2E7;font-size:14px;line-height:1.3}
+.drizle-install-copy small{display:block;color:#D5DFD4;font-size:11px;line-height:1.4;margin-top:2px}
+.drizle-install-action{border:0;border-radius:999px;padding:10px 17px;background:#EF861F;color:#142D20;font-weight:700;font-size:13px;white-space:nowrap}
+.drizle-install-dismiss{border:0;background:transparent;color:#E7EBDD;font-size:23px;line-height:1;padding:2px 4px}
+@media(max-width:420px){.drizle-install-prompt{gap:8px;padding:11px}.drizle-install-mark{width:34px;height:34px;flex-basis:34px}.drizle-install-copy strong{font-size:12px}.drizle-install-copy small{font-size:10px}.drizle-install-action{padding:9px 12px;font-size:12px}}

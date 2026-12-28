@@ -6,4 +6,34 @@ header.className='site-header drizle-global-header';
 header.innerHTML='<div class="header-main"><a class="brand" href="/index.html" aria-label="Drizle Travels home"><img src="/images/drizle-emblem.svg?v=20261228d" alt="" aria-hidden="true"><span class="brand-copy"><span class="brand-name"><span class="brand-drizle">Drizle</span><span class="brand-travels">Travels</span></span><span class="brand-motto">Discover · Connect · Create</span></span></a><div class="header-actions"><a class="discover-link" href="/discover.html"><span>Discover</span><span class="discover-arrow" aria-hidden="true">→</span></a>'+(isMenu?'<a class="hamburger menu-close-control" href="/index.html" aria-label="Close navigation" title="Close navigation"><span class="close-mark">×</span></a>':'<button class="hamburger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i></i><i></i><i></i></button>')+'</div></div>'+(isMenu?'':'<nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/destination-guides.html">Destinations</a><a href="/destination-experience.html">Experiences</a><a href="/events.html">Events</a><a href="/journal.html">Stories</a><a href="/our-partners.html">Partners</a><a href="/index.html#contact">Contact</a></nav>');
 const old=document.querySelector('body > header');
 if(old) old.replaceWith(header); else document.body.prepend(header);
+
+/* Current approved elephant emblem favicon + installable Drizle web app. */
+(function(){
+  if(!document.head) return;
+  document.querySelectorAll('link[rel~="icon"],link[rel="manifest"]').forEach(function(n){n.remove();});
+  var icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-app-icon.svg?v=20261229a';document.head.appendChild(icon);
+  var apple=document.createElement('link');apple.rel='apple-touch-icon';apple.href='/images/drizle-app-icon.svg?v=20261229a';document.head.appendChild(apple);
+  var manifest=document.createElement('link');manifest.rel='manifest';manifest.href='/manifest.webmanifest?v=20261229a';document.head.appendChild(manifest);
+  var theme=document.querySelector('meta[name="theme-color"]')||document.createElement('meta');theme.name='theme-color';theme.content='#0D2419';if(!theme.parentNode)document.head.appendChild(theme);
+  if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/service-worker.js').catch(function(){});});}
+  var deferred=null,shown=false;
+  function addInstallPrompt(){
+    if(shown||document.getElementById('drizle-install-prompt'))return;
+    if(window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone)return;
+    shown=true;
+    var wrap=document.createElement('div');wrap.id='drizle-install-prompt';wrap.className='drizle-install-prompt';
+    wrap.innerHTML='<div class="drizle-install-copy"><span class="drizle-install-mark">D</span><span><strong>Install Drizle Travels</strong><small>Keep Kenya\'s destinations one tap away.</small></span></div><button type="button" class="drizle-install-action">Install</button><button type="button" class="drizle-install-dismiss" aria-label="Dismiss">×</button>';
+    document.body.appendChild(wrap);
+    wrap.querySelector('.drizle-install-dismiss').addEventListener('click',function(){wrap.remove();});
+    wrap.querySelector('.drizle-install-action').addEventListener('click',async function(){
+      if(!deferred){wrap.querySelector('small').textContent='Open your browser menu and choose “Install app” or “Add to Home screen”.';return;}
+      deferred.prompt();await deferred.userChoice;deferred=null;wrap.remove();
+    });
+  }
+  window.addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault();deferred=e;
+    window.setTimeout(addInstallPrompt,12000);
+  });
+  window.addEventListener('appinstalled',function(){var p=document.getElementById('drizle-install-prompt');if(p)p.remove();});
+})();
 })();
