@@ -80,54 +80,27 @@
   .site-header .brand-name{font-size:20px!important;gap:4px!important}
   .site-header .brand-motto{font-size:7px!important;letter-spacing:.13em!important}
  }
- /* HAMBURGER: one refined pop-out panel, with plain links rather than pills or tiles.
-    Four primary links share the first row; Partners and Events sit together beneath. */
- .site-header .main-nav{
-  position:absolute!important;top:100%!important;left:auto!important;right:clamp(12px,3vw,38px)!important;
-  width:min(640px,calc(100vw - 28px))!important;max-width:640px!important;
-  margin:0!important;padding:9px 14px 10px!important;
-  display:none!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
-  grid-template-rows:auto auto!important;gap:0!important;
-  background:rgba(15,36,20,.97)!important;color:#f3f5ef!important;
-  border:1px solid rgba(246,227,176,.2)!important;border-top:2px solid rgba(231,196,111,.72)!important;
-  border-radius:0 0 10px 10px!important;box-shadow:0 16px 34px rgba(0,0,0,.28)!important;
-  backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;
-  overflow:hidden!important;z-index:1250!important
- }
- .site-header .main-nav.open{display:grid!important}
- .site-header .main-nav>a{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  min-width:0!important;min-height:42px!important;margin:0!important;padding:9px 8px!important;
-  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
-  color:#edf3e9!important;font:600 11px/1.25 'Poppins',Arial,sans-serif!important;
-  text-align:center!important;white-space:nowrap!important;
-  transition:color .18s ease,background-color .18s ease!important
- }
- .site-header .main-nav>a:nth-child(2),
- .site-header .main-nav>a:nth-child(3),
- .site-header .main-nav>a:nth-child(4){border-left:1px solid rgba(246,227,176,.13)!important}
- .site-header .main-nav>a:nth-child(5),
- .site-header .main-nav>a:nth-child(6){
-  grid-row:2!important;min-height:36px!important;color:#e7c46f!important;
-  font-size:10px!important;letter-spacing:.04em!important
- }
- .site-header .main-nav>a:nth-child(5){grid-column:2!important}
- .site-header .main-nav>a:nth-child(6){grid-column:3!important;border-left:1px solid rgba(246,227,176,.13)!important}
- .site-header .main-nav>a:hover,
- .site-header .main-nav>a:focus-visible,
- .site-header .main-nav>a.active{background:rgba(246,227,176,.08)!important;color:#f6e3b0!important;outline:none!important}
- @media(max-width:700px){
-  .site-header .main-nav{left:12px!important;right:12px!important;width:auto!important;max-width:none!important;
-   grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:7px 9px 9px!important}
-  .site-header .main-nav>a{min-height:40px!important;padding:8px 5px!important;font-size:11px!important;white-space:normal!important}
-  .site-header .main-nav>a:nth-child(2),
-  .site-header .main-nav>a:nth-child(4),
-  .site-header .main-nav>a:nth-child(6){border-left:1px solid rgba(246,227,176,.13)!important}
-  .site-header .main-nav>a:nth-child(3){border-left:0!important}
-  .site-header .main-nav>a:nth-child(n+5){grid-row:2!important;min-height:36px!important}
-  .site-header .main-nav>a:nth-child(5){grid-column:1!important}
-  .site-header .main-nav>a:nth-child(6){grid-column:2!important}
- }
+ 
+/* Brand refresh: the logo artwork leads; navigation controls share one identity. */
+.site-header .brand{flex:0 0 auto;min-width:0}
+.site-header .brand img{display:block;width:clamp(174px,21vw,248px)!important;height:auto!important;max-height:66px!important;object-fit:contain!important}
+.site-header .header-main{min-height:88px!important;padding-top:10px!important;padding-bottom:10px!important;gap:clamp(12px,2vw,28px)!important}
+.site-header .header-actions{margin-left:auto!important;gap:12px!important}
+.site-header .discover-link{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:44px!important;padding:0 17px!important;border:1px solid rgba(231,196,111,.55)!important;border-radius:3px!important;background:rgba(231,196,111,.08)!important;color:#f6e3b0!important;font:600 12px/1 'Poppins',Arial,sans-serif!important;letter-spacing:.08em!important;text-transform:uppercase!important;text-decoration:none!important}
+.site-header .discover-link:hover{background:rgba(231,196,111,.16)!important;border-color:#e7c46f!important}
+.site-header .discover-compass{font-size:18px!important;color:#e7c46f!important}
+.site-header .hamburger{width:48px!important;height:44px!important;border:1px solid #e7c46f!important;border-radius:3px!important;background:#e7c46f!important;display:grid!important;align-content:center!important;justify-items:center!important;gap:5px!important}
+.site-header .hamburger i{width:21px!important;height:2px!important;background:#10291f!important}
+.site-header .main-nav{display:none!important}
+@media(max-width:700px){
+ .site-header .header-main{min-height:76px!important;padding:8px 13px!important;gap:8px!important}
+ .site-header .brand img{width:clamp(132px,42vw,180px)!important;max-height:54px!important}
+ .site-header .header-actions{gap:7px!important}
+ .site-header .discover-link{min-height:40px!important;padding:0 10px!important;gap:5px!important;font-size:10px!important;letter-spacing:.04em!important}
+ .site-header .discover-compass{font-size:16px!important}
+ .site-header .hamburger{width:42px!important;height:40px!important}
+}
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
