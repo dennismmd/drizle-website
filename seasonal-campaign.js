@@ -8,11 +8,11 @@
  const label=panel.querySelector('[data-campaign-label]');
  const month=new Date().getMonth();
  const campaigns={
-  festive:{title:'Celebrate Kenya’s festive season.',description:'Coastal escapes, safari stays and New Year experiences await.',label:'Explore festive Kenya'},
-  coast:{title:'Find your Indian Ocean escape.',description:'Discover warm coastlines, marine experiences and relaxed coastal stays.',label:'Explore the coast'},
-  green:{title:'Discover Kenya at a gentler pace.',description:'Explore green landscapes, living culture and thoughtful off-season journeys.',label:'Discover Kenya'},
-  safari:{title:'Follow the rhythm of the wild.',description:'Plan a safari around Kenya’s remarkable wildlife and migration season.',label:'Explore safari'},
-  culture:{title:'Make room for a new adventure.',description:'Discover cultural celebrations, coastlines and fresh travel stories.',label:'Explore experiences'}
+  festive:{title:'Celebrate Kenya’s festive season.',description:'',label:'Explore festive Kenya'},
+  coast:{title:'Find your Indian Ocean escape.',description:'',label:'Explore the coast'},
+  green:{title:'Discover Kenya at a gentler pace.',description:'',label:'Discover Kenya'},
+  safari:{title:'Follow the rhythm of the wild.',description:'',label:'Explore safari'},
+  culture:{title:'Make room for a new adventure.',description:'',label:'Explore experiences'}
  };
  let campaign;
  if(month===11)campaign=campaigns.festive;
