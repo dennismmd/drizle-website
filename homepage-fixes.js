@@ -65,38 +65,68 @@
   .who-section+.featured{padding:10px 16px 0!important;margin:0!important}
   .who-section+.featured .section-heading{margin-bottom:14px!important}
  }
- /* HAMBURGER: one cohesive rectangular panel with connected navigation cells.
-    No circular pills, no gaps between links, no scattered button appearance. */
- .site-header .main-nav.open{
-  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
-  grid-auto-rows:minmax(40px,auto)!important;gap:0!important;
-  justify-content:stretch!important;justify-items:stretch!important;align-items:stretch!important;
-  max-width:760px!important;margin:0 auto 10px!important;padding:0!important;
-  overflow:hidden!important;border:1px solid rgba(225,235,224,.32)!important;
-  border-radius:7px!important;background:rgba(12,39,27,.97)!important;
-  box-shadow:0 12px 28px rgba(0,0,0,.22)!important;
- }
- .site-header .main-nav.open>a{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  min-width:0!important;min-height:40px!important;margin:0!important;padding:8px 6px!important;
-  border:0!important;border-radius:0!important;background:transparent!important;
-  color:#f3f5ef!important;font:600 11px/1.2 'Montserrat',Arial,sans-serif!important;
-  text-align:center!important;white-space:normal!important;
-  box-shadow:none!important;transition:background .18s ease,color .18s ease!important;
- }
- .site-header .main-nav.open>a:nth-child(2),
- .site-header .main-nav.open>a:nth-child(3),
- .site-header .main-nav.open>a:nth-child(4),
- .site-header .main-nav.open>a:nth-child(6){border-left:1px solid rgba(225,235,224,.2)!important}
- .site-header .main-nav.open>a:nth-child(n+5){border-top:1px solid rgba(225,235,224,.2)!important}
- .site-header .main-nav.open>a:nth-child(5){grid-column:2!important;grid-row:2!important}
- .site-header .main-nav.open>a:nth-child(6){grid-column:3!important;grid-row:2!important}
- .site-header .main-nav.open>a:hover,
- .site-header .main-nav.open>a:focus-visible,
- .site-header .main-nav.open>a.active{background:rgba(220,193,107,.16)!important;color:#f4d58e!important}
+ /* HEADER WORDMARK: editorial typography, not a new logo asset. */
+ .site-header .brand{display:flex!important;align-items:center!important;min-width:0!important;text-decoration:none!important}
+ .site-header .brand-copy{display:flex!important;flex-direction:column!important;gap:2px!important}
+ .site-header .brand-name{display:flex!important;align-items:baseline!important;gap:5px!important;white-space:nowrap!important;
+  font-family:'Playfair Display',Georgia,serif!important;font-size:clamp(21px,2.1vw,27px)!important;
+  font-weight:700!important;line-height:1!important;letter-spacing:-.035em!important;color:#f5f2e9!important}
+ .site-header .brand-name .brand-drizle{color:#f5f2e9!important}
+ .site-header .brand-name .brand-travels{color:#e7c46f!important;font-style:italic!important;font-weight:600!important}
+ .site-header .brand-motto{display:block!important;margin-top:3px!important;padding:0!important;border:0!important;
+  color:#d6e4d7!important;font:600 8px/1.2 'Poppins',Arial,sans-serif!important;
+  letter-spacing:.16em!important;text-transform:uppercase!important;white-space:nowrap!important}
  @media(max-width:700px){
-  .site-header .main-nav.open{grid-template-columns:repeat(4,minmax(0,1fr))!important;max-width:100%!important;margin:0 12px 9px!important}
-  .site-header .main-nav.open>a{min-height:38px!important;padding:7px 3px!important;font-size:10px!important}
+  .site-header .brand-name{font-size:20px!important;gap:4px!important}
+  .site-header .brand-motto{font-size:7px!important;letter-spacing:.13em!important}
+ }
+ /* HAMBURGER: one refined pop-out panel, with plain links rather than pills or tiles.
+    Four primary links share the first row; Partners and Events sit together beneath. */
+ .site-header .main-nav{
+  position:absolute!important;top:100%!important;left:auto!important;right:clamp(12px,3vw,38px)!important;
+  width:min(640px,calc(100vw - 28px))!important;max-width:640px!important;
+  margin:0!important;padding:9px 14px 10px!important;
+  display:none!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  grid-template-rows:auto auto!important;gap:0!important;
+  background:rgba(15,36,20,.97)!important;color:#f3f5ef!important;
+  border:1px solid rgba(246,227,176,.2)!important;border-top:2px solid rgba(231,196,111,.72)!important;
+  border-radius:0 0 10px 10px!important;box-shadow:0 16px 34px rgba(0,0,0,.28)!important;
+  backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;
+  overflow:hidden!important;z-index:1250!important
+ }
+ .site-header .main-nav.open{display:grid!important}
+ .site-header .main-nav>a{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  min-width:0!important;min-height:42px!important;margin:0!important;padding:9px 8px!important;
+  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+  color:#edf3e9!important;font:600 11px/1.25 'Poppins',Arial,sans-serif!important;
+  text-align:center!important;white-space:nowrap!important;
+  transition:color .18s ease,background-color .18s ease!important
+ }
+ .site-header .main-nav>a:nth-child(2),
+ .site-header .main-nav>a:nth-child(3),
+ .site-header .main-nav>a:nth-child(4){border-left:1px solid rgba(246,227,176,.13)!important}
+ .site-header .main-nav>a:nth-child(5),
+ .site-header .main-nav>a:nth-child(6){
+  grid-row:2!important;min-height:36px!important;color:#e7c46f!important;
+  font-size:10px!important;letter-spacing:.04em!important
+ }
+ .site-header .main-nav>a:nth-child(5){grid-column:2!important}
+ .site-header .main-nav>a:nth-child(6){grid-column:3!important;border-left:1px solid rgba(246,227,176,.13)!important}
+ .site-header .main-nav>a:hover,
+ .site-header .main-nav>a:focus-visible,
+ .site-header .main-nav>a.active{background:rgba(246,227,176,.08)!important;color:#f6e3b0!important;outline:none!important}
+ @media(max-width:700px){
+  .site-header .main-nav{left:12px!important;right:12px!important;width:auto!important;max-width:none!important;
+   grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:7px 9px 9px!important}
+  .site-header .main-nav>a{min-height:40px!important;padding:8px 5px!important;font-size:11px!important;white-space:normal!important}
+  .site-header .main-nav>a:nth-child(2),
+  .site-header .main-nav>a:nth-child(4),
+  .site-header .main-nav>a:nth-child(6){border-left:1px solid rgba(246,227,176,.13)!important}
+  .site-header .main-nav>a:nth-child(3){border-left:0!important}
+  .site-header .main-nav>a:nth-child(n+5){grid-row:2!important;min-height:36px!important}
+  .site-header .main-nav>a:nth-child(5){grid-column:1!important}
+  .site-header .main-nav>a:nth-child(6){grid-column:2!important}
  }
  `;
  function apply(){
