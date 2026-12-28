@@ -165,3 +165,38 @@ These four page banners are delivered from the Unsplash image CDN. The links bel
 
 - Hell's Gate, Kenya.jpg — Ninara, Wikimedia Commons, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate,_Kenya.jpg
 - Hell's Gate Gorge 02.jpg — Galkey, Wikimedia Commons, CC BY-SA. https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_02.jpg
+
+
+## Destination-card and experience-category photography — December 2026
+
+The destination directory cards now use a distinct image for each destination. The experience-category landing pages also have their own category-level hero images. Destination card photographs are not shared between different destinations. Individual Commons file pages are the source of truth for authorship and licence terms; retain the source links and attribution required by each file.
+
+### Experience-category heroes
+- **Wildlife & Safari — tented safari camp** — local Drizle image asset: `images/accommodation-tented-camp.webp`.
+- **Coastal Destinations — Indian Ocean beach at Watamu** — Lyfec. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Indian_ocean_beach.jpg) · CC BY-SA 4.0.
+- **Nature & Adventure — Aberdare waterfall** — local Drizle image asset: `images/aberdare-falls.webp`.
+- **Culture & Heritage — Maasai community dance** — Willykamau. [Wikimedia Commons source](https://commons.wikimedia.org/wiki/File:Maasai_community_kenya.jpg) · CC BY-SA 4.0.
+
+### Destination directory cards
+- **Maasai Mara** — Unsplash CDN photo `photo-1671374548654-852c52d72513`.
+- **Amboseli** — Unsplash CDN photo `photo-1489392191049-fc10c97e64b6`.
+- **Tsavo** — Unsplash CDN photo `photo-1732548314474-2aff3b4e8e55`.
+- **Lake Nakuru** — [Flamingoes in Lake Nakuru National Park](https://commons.wikimedia.org/wiki/File:Flamingoes_in_Lake_Nakuru_National_Park.jpg).
+- **Samburu** — Unsplash CDN photo `photo-1591129250837-b40afb3609e1`.
+- **Diani Beach** — Unsplash CDN photo `photo-1633161112703-70b4751e9a97`.
+- **Watamu** — [White-Sand Beach in Watamu](https://commons.wikimedia.org/wiki/File:White-Sand_Beach_in_Watamu.jpg).
+- **Lamu** — [Swahili door and traditional coral walls in Lamu, Kenya](https://commons.wikimedia.org/wiki/File:Swahili_door_and_traditional_coral_walls_in_Lamu,_Kenya.jpg).
+- **Malindi** — [Malindi, Kenya 02](https://commons.wikimedia.org/wiki/File:Malindi,_Kenya_02.JPG).
+- **Mombasa** — [Mama Ngina Drive](https://commons.wikimedia.org/wiki/File:Mama_ngina_drive.jpg).
+- **Kerio Valley** — [Kerio valley](https://commons.wikimedia.org/wiki/File:Kerio_valley.jpg).
+- **Mount Kenya** — [Batian Nelion](https://commons.wikimedia.org/wiki/File:Batian_Nelion.JPG).
+- **Hell's Gate** — [Hell's Gate Gorge 02](https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_Gorge_02.jpg).
+- **Lake Naivasha** — [Hippos in Lake Naivasha (5232663878)](https://commons.wikimedia.org/wiki/File:Hippos_in_Lake_Naivasha_(5232663878).jpg).
+- **Aberdare Ranges** — [Karurur Falls in Aberdare Forest](https://commons.wikimedia.org/wiki/File:Karurur_Falls_in_Aberdare_Forest.png).
+- **Nairobi Museums** — [Exterior of Nairobi National Museum, Kenya](https://commons.wikimedia.org/wiki/File:Exterior_of_Nairobi_National_Museum,_Kenya_(1).jpg).
+- **Lamu Old Town** — [Swahili carved door](https://commons.wikimedia.org/wiki/File:Swahili_carved_door.jpg).
+- **Fort Jesus** — [Fort Jesus Mombasa](https://commons.wikimedia.org/wiki/File:Fort_Jesus_Mombasa.jpg).
+- **Bomas of Kenya** — [Traditional musical performances](https://commons.wikimedia.org/wiki/File:Traditional_musical_performances.jpg).
+- **Maasai cultural experiences** — [Maasai People Clothing](https://commons.wikimedia.org/wiki/File:Maasai_People_Clothing.jpg).
+
+Unsplash images are served from the Unsplash CDN and are subject to the [Unsplash License](https://unsplash.com/license). For every Wikimedia Commons photograph, verify the file page's current attribution and licence requirements before reusing it elsewhere.
