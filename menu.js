@@ -1,13 +1,3 @@
-/* Load the first-party manual language system on every page using the shared menu. */
-(function(){
-  if(document.querySelector('script[data-drizle-language-system]'))return;
-  var script=document.createElement('script');
-  script.src='/language-system.js?v=1';
-  script.dataset.drizleLanguageSystem='true';
-  script.defer=true;
-  document.head.appendChild(script);
-})();
-
 // Use the current circular Drizle emblem as the favicon across all pages.
 (function(){
  const href='/favicon.ico?v=7';
@@ -24,15 +14,16 @@ document.addEventListener('DOMContentLoaded',()=>{
   const pageButton=document.querySelector('.menu-toggle');
   const pagePanel=document.getElementById('drizle-menu');
   document.querySelectorAll('.site-head .inner').forEach(inner=>{
-    if(inner.querySelector('.language-switch'))return;
+    if(inner.querySelector('.discover-switch'))return;
     const details=document.createElement('details');
-    details.className='language-switch';
+    details.className='discover-switch';
+    details.innerHTML='<summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span><span class="discover-chevron" aria-hidden="true">⌄</span></summary><div class="discover-options"><a href="/discover.html">Discover hub<small>Explore everything</small></a><a href="/destination-guides.html">Destinations<small>Places and guides</small></a><a href="/events.html">Events<small>What\'s happening</small></a><a href="/journal.html">Travel stories<small>News and inspiration</small></a><a href="/tours.html">Plan a journey<small>Tours and experiences</small></a></div>';
     const toggle=inner.querySelector('.menu-toggle');
-    if(toggle)inner.insertBefore(details,toggle);
+    if(toggle)inner.insertBefore(details,toggle);else inner.appendChild(details);
   });
-  document.querySelectorAll('.language-switch').forEach(selector=>{
-    selector.innerHTML='<summary aria-label="Choose language">EN <span aria-hidden="true">⌄</span></summary><div class="language-options"><button type="button" data-language="en">English</button><button type="button" data-language="sw">Kiswahili</button><button type="button" data-language="de">Deutsch</button><button type="button" data-language="fr">Français</button></div>';
-  });
+  if(!document.getElementById('drizle-discover-menu')){
+    const style=document.createElement('style');style.id='drizle-discover-menu';style.textContent="\n.discover-switch{position:relative;color:#fff;font-size:12px;font-weight:700;z-index:1400;flex:0 0 auto}\n.discover-switch summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;border:1px solid #ffffff55;border-radius:999px;padding:9px 13px;min-height:40px;background:#24543B;color:#fff}\n.discover-switch summary::-webkit-details-marker{display:none}\n.discover-switch summary:hover,.discover-switch[open] summary{border-color:#D8C18A;background:#2c6244}\n.discover-compass{font-size:20px;line-height:1;color:#E5D2A5}\n.discover-chevron{color:#D6E4D7}\n.discover-options{position:absolute;right:0;top:calc(100% + 9px);display:grid;gap:3px;width:min(270px,calc(100vw - 28px));padding:8px;background:#10291F;border:1px solid #ffffff35;border-radius:14px;box-shadow:0 16px 38px #0008}\n.discover-options a{display:block;padding:10px 11px;border-radius:9px;color:#F3F5EF!important;text-decoration:none;font-size:13px}\n.discover-options a:hover,.discover-options a:focus-visible{background:#24543B}\n.discover-options small{display:block;color:#C2D0C5;font-size:10px;font-weight:500;margin-top:1px}\n.site-head .discover-switch{margin-left:auto}\n@media(max-width:700px){.discover-switch summary{padding:8px 10px;min-height:38px}.discover-options{right:-48px}}\n";document.head.appendChild(style);
+  }
 
   function wire(button,panel){
     if(!button||!panel)return;

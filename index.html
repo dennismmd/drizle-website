@@ -58,6 +58,20 @@
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1DRG4Y4749"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-1DRG4Y4749');</script>
+<style id="drizle-discover-menu">
+.discover-switch{position:relative;color:#fff;font-size:12px;font-weight:700;z-index:1400;flex:0 0 auto}
+.discover-switch summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;border:1px solid #ffffff55;border-radius:999px;padding:9px 13px;min-height:40px;background:#24543B;color:#fff}
+.discover-switch summary::-webkit-details-marker{display:none}
+.discover-switch summary:hover,.discover-switch[open] summary{border-color:#D8C18A;background:#2c6244}
+.discover-compass{font-size:20px;line-height:1;color:#E5D2A5}
+.discover-chevron{color:#D6E4D7}
+.discover-options{position:absolute;right:0;top:calc(100% + 9px);display:grid;gap:3px;width:min(270px,calc(100vw - 28px));padding:8px;background:#10291F;border:1px solid #ffffff35;border-radius:14px;box-shadow:0 16px 38px #0008}
+.discover-options a{display:block;padding:10px 11px;border-radius:9px;color:#F3F5EF!important;text-decoration:none;font-size:13px}
+.discover-options a:hover,.discover-options a:focus-visible{background:#24543B}
+.discover-options small{display:block;color:#C2D0C5;font-size:10px;font-weight:500;margin-top:1px}
+.site-head .discover-switch{margin-left:auto}
+@media(max-width:700px){.discover-switch summary{padding:8px 10px;min-height:38px}.discover-options{right:-48px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -66,7 +80,7 @@
   <a class="brand" href="index.html" aria-label="Drizle Travels home"><span class="brand-copy"><span class="brand-name">Drizle Travels</span><span class="brand-motto">Discover · Connect &amp; Create</span></span></a>
   <form class="search" id="site-search"><input id="destination-search" type="search" placeholder="Search destinations..." aria-label="Search destinations"><button aria-label="Search" type="submit">⌕</button></form>
   <div class="header-actions">
-   <details class="language-switch"><summary aria-label="Language: English">EN <span aria-hidden="true">⌄</span></summary><div class="language-options"><span aria-current="true">English</span><span>Deutsch <small>Coming soon</small></span><span>Français <small>Coming soon</small></span><span>Nederlands <small>Coming soon</small></span><span>Kiswahili <small>Coming soon</small></span><span>Italiano <small>Coming soon</small></span><span>Português (Brasil) <small>Coming soon</small></span></div></details>
+   <details class="discover-switch"><summary aria-label="Open Drizle Discover"><span class="discover-compass" aria-hidden="true">⌖</span><span>Discover</span><span class="discover-chevron" aria-hidden="true">⌄</span></summary><div class="discover-options"><a href="discover.html">Discover hub <small>Explore everything</small></a><a href="destination-guides.html">Destinations <small>Places and guides</small></a><a href="events.html">Events <small>What's happening</small></a><a href="journal.html">Travel stories <small>News and inspiration</small></a><a href="tours.html">Plan a journey <small>Tours and experiences</small></a></div></details>
    <button class="hamburger" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i></i><i></i><i></i></button>
   </div>
  </div>
