@@ -51,6 +51,7 @@
     document.dispatchEvent(new CustomEvent('drizle:languagechange',{detail:{language:lang}}));
   }
   function applyLanguage(lang){
+    activeLanguage=lang;
     const dict=translations[lang]||{};
     document.documentElement.lang=lang==='sw'?'sw':lang;
     document.querySelectorAll('[placeholder]').forEach(el=>{const value=el.getAttribute('placeholder');if(dict[value]){el.dataset.originalPlaceholder=el.dataset.originalPlaceholder||value;el.setAttribute('placeholder',dict[value])}else if(el.dataset.originalPlaceholder)el.setAttribute('placeholder',el.dataset.originalPlaceholder)});
@@ -60,11 +61,49 @@
     nodes.forEach(node=>{if(!node.datasetOriginalText)node.datasetOriginalText=node.nodeValue;const original=node.datasetOriginalText.trim();const translated=dict[original];if(translated){const lead=node.datasetOriginalText.match(/^\s*/)[0],tail=node.datasetOriginalText.match(/\s*$/)[0];node.nodeValue=lead+translated+tail}else node.nodeValue=node.datasetOriginalText});
     const title=document.querySelector('title');if(title){const base=title.dataset.originalTitle||title.textContent;title.dataset.originalTitle=base;const titleMap={'Drizle Travels | Kenya, Beautifully Discovered':{sw:'Drizle Travels | Kenya, kwa Uzuri',de:'Drizle Travels | Kenia, wunderschön entdeckt',fr:'Drizle Travels | Le Kenya, magnifiquement révélé'}};title.textContent=lang==='en'?base:(titleMap[base]||{})[lang]||base}
   }
+  function installStyles(){
+    if(document.getElementById('drizle-language-styles'))return;
+    const style=document.createElement('style');
+    style.id='drizle-language-styles';
+    style.textContent='.language-options button{display:block;width:100%;text-align:left;background:transparent;border:0;color:#f3f5ef;padding:8px 10px;border-radius:7px;font:inherit;font-size:12px;cursor:pointer}.language-options button:hover,.language-options button.is-active{background:#24543B}.language-options button:focus-visible{outline:2px solid #D4B36A;outline-offset:2px}';
+    document.head.appendChild(style);
+  }
   function init(){
+    installStyles();
     document.querySelectorAll('.language-switch').forEach(el=>{
       el.querySelectorAll('[data-language]').forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.language)));
     });
     setLanguage(getLanguage());
+    if(window.MutationObserver){
+      const observer=new MutationObserver(records=>{
+        if(!activeLanguage||activeLanguage==='en')return;
+        const dict=translations[activeLanguage]||{};
+        records.forEach(record=>record.addedNodes.forEach(node=>{
+          if(node.nodeType===Node.TEXT_NODE){
+            const original=node.nodeValue.trim();
+            if(dict[original])node.nodeValue=node.nodeValue.replace(original,dict[original]);
+          }else if(node.nodeType===Node.ELEMENT_NODE&&!node.closest('script,style,noscript,.language-switch')){
+            translateSubtree(node,dict);
+          }
+        }));
+      });
+      observer.observe(document.body,{childList:true,subtree:true});
+    }
+  }
+  let activeLanguage='en';
+  function translateSubtree(root,dict){
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(node){
+      if(!node.nodeValue.trim())return NodeFilter.FILTER_REJECT;
+      const p=node.parentElement;
+      if(!p||p.closest('script,style,noscript,textarea,option,.language-switch'))return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(node=>{
+      if(!node.datasetOriginalText)node.datasetOriginalText=node.nodeValue;
+      const original=node.datasetOriginalText.trim(),translated=dict[original];
+      if(translated){const lead=node.datasetOriginalText.match(/^\\s*/)[0],tail=node.datasetOriginalText.match(/\\s*$/)[0];node.nodeValue=lead+translated+tail}
+    });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
   window.DrizleLanguage={setLanguage,getLanguage,translations};
