@@ -215,3 +215,13 @@ body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="
   background:transparent!important;
   box-shadow:none!important;
 }
+
+
+/* Keep the shared hamburger transparent even when legacy page styles target the generic button. */
+html body header.site-header.drizle-global-header .header-main .header-actions button#menu-toggle,
+html body header.site-header.drizle-global-header .header-main .header-actions #menu-toggle.hamburger,
+html body header.site-header.drizle-global-header .header-main .header-actions #menu-toggle:hover,
+html body header.site-header.drizle-global-header .header-main .header-actions #menu-toggle:focus,
+html body header.site-header.drizle-global-header .header-main .header-actions #menu-toggle:active{
+  appearance:none!important;-webkit-appearance:none!important;background:transparent!important;background-color:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;
+}
