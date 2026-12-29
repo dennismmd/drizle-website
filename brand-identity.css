@@ -46,3 +46,15 @@
  .who-section .who-brand-tagline{font-size:17px!important}
  .who-section>.who-brand:after{right:0;width:42%;opacity:.09}
 }
+
+/* Image clarity, solid orange calls-to-action and consistent Discover controls. */
+.hero-stage .hero-slide>img{filter:none!important;image-rendering:auto;transform:translateZ(0);backface-visibility:hidden}
+.hero-stage .hero-copy .gold-btn,
+.hero-stage .hero-copy a.gold-btn{background:#f28b16!important;background-image:none!important;opacity:1!important;color:#fff!important;border:0!important;box-shadow:0 5px 16px rgba(73,35,8,.3)!important}
+.hero-stage .hero-copy .gold-btn:hover,
+.hero-stage .hero-copy a.gold-btn:hover{background:#df760c!important;color:#fff!important}
+.site-header .discover-link:after{content:none!important;display:none!important}
+.site-header .discover-link .discover-arrow{display:inline-block!important;margin-left:4px!important;font-size:1.05em!important;line-height:1!important}
+.hero-arrow{background:rgba(9,28,21,.78)!important;border:1px solid rgba(255,255,255,.82)!important;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.22)!important}
+.hero-arrow:hover{background:#f28b16!important;border-color:#f28b16!important}
+@media(max-width:700px){.hero-stage .hero-copy .gold-btn{min-height:42px!important}}
