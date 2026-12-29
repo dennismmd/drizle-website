@@ -13,7 +13,7 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
   document.querySelectorAll('link[rel~="icon"],link[rel="manifest"]').forEach(function(n){n.remove();});
   var icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.href='/images/drizle-app-icon.svg?v=20261229a';document.head.appendChild(icon);
   var apple=document.createElement('link');apple.rel='apple-touch-icon';apple.href='/images/drizle-app-icon.svg?v=20261229a';document.head.appendChild(apple);
-  var manifest=document.createElement('link');manifest.rel='manifest';manifest.href='/manifest.webmanifest?v=20261229a';document.head.appendChild(manifest);
+  var manifest=document.createElement('link');manifest.rel='manifest';manifest.href='/manifest.webmanifest?v=20261229d';document.head.appendChild(manifest);
   var theme=document.querySelector('meta[name="theme-color"]')||document.createElement('meta');theme.name='theme-color';theme.content='#0D2419';if(!theme.parentNode)document.head.appendChild(theme);
   if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/service-worker.js').catch(function(){});});}
   var deferred=null,shown=false;

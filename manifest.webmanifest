@@ -1,7 +1,7 @@
 {
   "id": "/",
   "name": "Drizle Travels",
-  "short_name": "Drizle",
+  "short_name": "Drizle Travels",
   "description": "Discover Kenya's destinations, wildlife, coast, culture and travel experiences.",
   "start_url": "/?source=pwa",
   "scope": "/",
