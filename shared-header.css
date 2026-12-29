@@ -189,3 +189,29 @@ body :is(.hero,.hero-section,.page-hero,.destination-hero,.events-hero,[class*="
 
 /* Use the approved app emblem in the install invitation. */
 .drizle-install-mark{object-fit:contain;padding:3px;background:#0D2419;border:1px solid rgba(239,134,31,.7);border-radius:12px}
+
+
+/* Final hamburger reset: prevent legacy page button rules from adding a coloured tile. */
+.site-header.drizle-global-header .header-actions > .hamburger,
+.site-header.drizle-global-header button.hamburger,
+.site-header.drizle-global-header a.hamburger,
+.site-header.drizle-global-header .hamburger:hover,
+.site-header.drizle-global-header .hamburger:focus,
+.site-header.drizle-global-header .hamburger:active{
+  appearance:none!important;
+  -webkit-appearance:none!important;
+  background:transparent!important;
+  background-color:transparent!important;
+  background-image:none!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  padding:0!important;
+}
+.site-header.drizle-global-header .hamburger:focus-visible{
+  outline:2px solid #EF861F!important;
+  outline-offset:4px!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
