@@ -15,9 +15,11 @@ header.innerHTML='<div class="header-main"><a class="brand" href="/index.html" a
     seen.add(img);
     img.decoding='async';
     const rect=img.getBoundingClientRect();
-    const near=rect.top<(window.innerHeight||800)*1.25&&rect.bottom>0;
+    const inactive=!!img.closest('.hero-slide:not(.active),.inner-hero-slide:not(.active),.category-slides img:not(.active),.guide-gallery img:not(.is-active)');
+    const near=!inactive&&rect.top<(window.innerHeight||800)*1.25&&rect.bottom>0;
     img.loading=near?'eager':'lazy';
-    if(near&&!document.querySelector('img[fetchpriority="high"]'))img.fetchPriority='high';
+    const brand=img.closest('.brand,.site-brand,.footer-brand,.who-brand');
+    if(near&&!brand&&!document.querySelector('img[fetchpriority="high"]'))img.fetchPriority='high';
   }
   function scan(root){
     if(root&&root.tagName==='IMG')prepare(root);
