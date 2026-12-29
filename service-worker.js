@@ -5,5 +5,14 @@ self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys
 self.addEventListener('fetch',event=>{
  const req=event.request;
  if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
+ const resourceUrl=new URL(req.url);
+ if(req.destination==='script'&&resourceUrl.pathname==='/shared-header.js'){
+  event.respondWith(fetch(new Request(req,{cache:'reload'})));
+  return;
+ }
+ if(req.destination==='style'&&resourceUrl.pathname==='/shared-header.css'){
+  event.respondWith(fetch(new Request(req,{cache:'reload'})));
+  return;
+ }
  if(req.mode==='navigate'){event.respondWith(fetch(req).then(response=>{const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(req,copy));return response;}).catch(()=>caches.match(req).then(hit=>hit||caches.match('/'))));}
 });
