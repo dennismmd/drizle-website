@@ -1,6 +1,6 @@
 // Use the approved new Drizle elephant emblem as the favicon across all pages.
 (function(){
- const href='/images/drizle-favicon.svg?v=20261228e';
+ const href='/images/drizle-favicon.svg?v=20261230a';
  document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
  const icon=document.createElement('link');
  icon.rel='icon';icon.type='image/svg+xml';icon.href=href;
@@ -102,20 +102,8 @@ document.addEventListener('DOMContentLoaded',()=>{
     redesign.rel='stylesheet';redesign.href='/drizle-redesign.css?v=20261228c';redesign.dataset.drizleRedesign='true';
     head.appendChild(redesign);
   }
-  /* Keep the approved PNG brand assets; do not replace them with legacy SVG files. */
-  document.querySelectorAll('link[rel~="icon"],link[rel="shortcut icon"]').forEach(el=>el.remove());
-  const icon=document.createElement('link');
-  [
-    {rel:'icon',type:'image/x-icon',sizes:'any',href:'/favicon.ico?v=7'},
-    {rel:'icon',type:'image/png',sizes:'32x32',href:'/favicon-32.png?v=7'},
-    {rel:'icon',type:'image/png',sizes:'192x192',href:'/favicon-192.png?v=7'},
-    {rel:'icon',type:'image/png',sizes:'512x512',href:'/favicon-512.png?v=7'},
-    {rel:'apple-touch-icon',type:'image/png',sizes:'180x180',href:'/apple-touch-icon.png?v=7'}
-  ].forEach(item=>{const link=document.createElement('link');Object.assign(link,item);head.appendChild(link);});
-  document.querySelectorAll('.site-brand img,.exp-brand img').forEach(img=>{
-    img.src='/logo-ocean.png?v=7';
-    img.alt='Drizle Travels — Discover, Connect, Create';
-  });
+  /* The shared header owns the approved brand mark and canonical favicon.
+     Do not reinsert legacy ocean logos or pre-refresh PNG favicon files here. */
 
   if(!document.querySelector('[data-drizle-logo-style]')){
     const style=document.createElement('style');
