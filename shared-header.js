@@ -22,7 +22,7 @@ if(menuToggle){
 (function(){
   if(!document.head) return;
   document.querySelectorAll('link[rel~="icon"],link[rel="manifest"]').forEach(function(n){n.remove();});
-  var icon=document.createElement('link');icon.rel='icon';icon.type='image/png';icon.sizes='128x128';icon.href='/images/drizle-favicon.svg?v=20261230a';document.head.appendChild(icon);
+  var icon=document.createElement('link');icon.rel='icon';icon.type='image/svg+xml';icon.sizes='128x128';icon.href='/images/drizle-favicon.svg?v=20261230a';document.head.appendChild(icon);
   var apple=document.createElement('link');apple.rel='apple-touch-icon';apple.href='/images/drizle-favicon.svg?v=20261230a';document.head.appendChild(apple);
   var manifest=document.createElement('link');manifest.rel='manifest';manifest.href='/manifest.webmanifest?v=20261230a';document.head.appendChild(manifest);
   var theme=document.querySelector('meta[name="theme-color"]')||document.createElement('meta');theme.name='theme-color';theme.content='#0D2419';if(!theme.parentNode)document.head.appendChild(theme);
