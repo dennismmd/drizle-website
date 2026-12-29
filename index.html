@@ -3,6 +3,28 @@
 <head>
 <script src="/shared-header.js?v=20261229b" defer></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+(function(){
+  try {
+    var standalone = window.matchMedia && window.matchMedia('(display-mode: standalone)').matches;
+    if (!standalone && !window.navigator.standalone) return;
+    var started = Date.now(), finished = false, overlay;
+    var style = document.createElement('style');
+    style.textContent = '#drizle-app-splash{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:#0D2419;color:#F7F2E7;opacity:1;visibility:visible;transition:opacity .35s ease,visibility .35s ease;font-family:Montserrat,Arial,sans-serif;padding:24px}#drizle-app-splash .splash-inner{display:flex;flex-direction:column;align-items:center;gap:25px;text-align:center}#drizle-app-splash .splash-emblem{width:174px;height:174px;border:2px solid #EF861F;border-radius:50%;background:radial-gradient(circle,#173d2b 0%,#0D2419 72%);display:grid;place-items:center;overflow:hidden;padding:18px;box-shadow:0 0 0 9px #EF861F12,0 18px 60px #0005}#drizle-app-splash img{width:100%;height:100%;object-fit:contain}#drizle-app-splash h1{margin:0;font-size:clamp(22px,5vw,29px);font-weight:600;letter-spacing:.015em}#drizle-app-splash.is-leaving{opacity:0;visibility:hidden}@media(prefers-reduced-motion:reduce){#drizle-app-splash{transition:none}}';
+    document.head.appendChild(style);
+    overlay = document.createElement('div'); overlay.id='drizle-app-splash'; overlay.setAttribute('role','status'); overlay.setAttribute('aria-label','Welcome to Drizle Travels');
+    overlay.innerHTML='<div class="splash-inner"><div class="splash-emblem"><img src="/images/drizle-emblem.svg?v=20261229a" alt=""></div><h1>Welcome to Drizle Travels</h1></div>';
+    document.documentElement.appendChild(overlay);
+    function dismiss(){
+      if(finished)return; finished=true;
+      var wait=Math.max(0,1100-(Date.now()-started));
+      window.setTimeout(function(){if(overlay){overlay.classList.add('is-leaving');window.setTimeout(function(){if(overlay)overlay.remove();style.remove();},400);}},wait);
+    }
+    window.addEventListener('load',dismiss,{once:true});
+    window.setTimeout(dismiss,6500);
+  } catch(e) {}
+})();
+</script>
 <meta name="theme-color" content="#0B1B18"><meta name="color-scheme" content="dark">
 <title>Drizle Travels | Kenya, Beautifully Discovered</title>
 <meta name="description" content="Discover Kenya with Drizle Travels. Explore wildlife safaris, coastal escapes, nature adventures, culture, events and travel experiences.">
