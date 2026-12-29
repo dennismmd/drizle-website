@@ -6,6 +6,29 @@ const returnTo=requestedReturn.startsWith('/')&&!requestedReturn.startsWith('//'
 const header=document.createElement('header');
 header.className='site-header drizle-global-header';
 header.innerHTML='<div class="header-main"><a class="brand" href="/index.html" aria-label="Drizle Travels home"><img src="/images/drizle-emblem.svg?v=20261228d" alt="" aria-hidden="true"><span class="brand-copy"><span class="brand-name"><span class="brand-drizle">Drizle</span><span class="brand-travels">Travels</span></span><span class="brand-motto">Discover · Connect · Create</span></span></a><div class="header-actions"><a class="discover-link" href="/discover.html"><span>Discover</span><span class="discover-arrow" aria-hidden="true">→</span></a>'+(isMenu?'<a class="hamburger menu-close-control" href="'+returnTo+'" aria-label="Back to previous page" title="Back to previous page"><span class="close-mark">×</span></a>':'<button class="hamburger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i></i><i></i><i></i></button>')+'</div></div>'+(isMenu?'':'<nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/destination-guides.html">Destinations</a><a href="/destination-experience.html">Experiences</a><a href="/events.html">Events</a><a href="/journal.html">Stories</a><a href="/our-partners.html">Partners</a><a href="/index.html#contact">Contact</a></nav>');
+/* Site-wide image delivery: decode asynchronously, load the first in-view
+   editorial image promptly, and defer off-screen photography until needed. */
+(function(){
+  const seen=new WeakSet();
+  function prepare(img){
+    if(!img||seen.has(img))return;
+    seen.add(img);
+    img.decoding='async';
+    const rect=img.getBoundingClientRect();
+    const near=rect.top<(window.innerHeight||800)*1.25&&rect.bottom>0;
+    img.loading=near?'eager':'lazy';
+    if(near&&!document.querySelector('img[fetchpriority="high"]'))img.fetchPriority='high';
+  }
+  function scan(root){
+    if(root&&root.tagName==='IMG')prepare(root);
+    if(root&&root.querySelectorAll)root.querySelectorAll('img').forEach(prepare);
+  }
+  scan(document);
+  if('MutationObserver' in window){
+    const observer=new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(scan)));
+    observer.observe(document.documentElement,{childList:true,subtree:true});
+  }
+})();
 const old=document.querySelector('body > header');
 if(old) old.replaceWith(header); else document.body.prepend(header);
 
