@@ -37,7 +37,7 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
 /* Full-width search strip: positioned below the header without adding to its height. */
 const searchStrip=document.createElement('div');
 searchStrip.className='drizle-header-search';
-searchStrip.innerHTML='<form class="drizle-header-search-form" action="/destination-guides.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true">⌕</span><input type="search" name="q" aria-label="Search Kenya destinations" placeholder="Search destinations, places and experiences..." autocomplete="off"><button type="submit" aria-label="Search">Search <span aria-hidden="true">→</span></button></form>';
+searchStrip.innerHTML='<form class="drizle-header-search-form" action="/search.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true">⌕</span><input type="search" name="q" aria-label="Search all of Drizle Travels" placeholder="Search destinations, events, shop, currency and more..." autocomplete="off"><button type="submit" aria-label="Search">Search <span aria-hidden="true">→</span></button></form>';
 header.appendChild(searchStrip);
 
 /* One working navigation trigger on every page using the shared header. */
