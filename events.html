@@ -57,11 +57,42 @@
 </div>
 <p class="events-empty" id="events-empty">No matching events are listed right now. Try another category or location, or check again later.</p>
 <div class="events-note"><strong>Important:</strong> DRIZLE is an event discovery and information platform, not the event organiser or ticket seller unless a listing clearly says otherwise. Dates, venues, prices and availability can change. Always confirm with the organiser or authorised ticket seller. Where a ticket link is provided, it should take you to the seller; DRIZLE does not collect ticket payments through this calendar.</div>
-<section class="events-footer"><h2>Organising an event?</h2><p>Event organisers, venues, universities, county teams and community groups can submit public event information for editorial review. Listings may be updated, archived or declined if details cannot be verified.</p><a class="btn" href="partnership-enquiry.html">Share an event with us</a> <a class="btn alt" href="destination-guides.html">Explore destination guides</a></section>
+
+<section class="events-footer" id="submit-event">
+<h2>Organising an event?</h2>
+<p>Event organisers, venues, universities, county teams, clubs and community groups can submit public event information for editorial review. Individuals can also share events they have discovered. Every submission is reviewed before publication; submitting an event does not guarantee listing.</p>
+<form data-no-accordion name="event-submission" method="POST" data-netlify="true" data-subject="New event submission for Drizle Travels">
+<input type="hidden" name="form-name" value="event-submission">
+<div class="event-search-grid">
+<label>Event name *<input name="event_name" required maxlength="140" placeholder="Name of the event"></label>
+<label>Category *<select name="event_category" required><option value="">Choose category</option><option>Concerts & music</option><option>Culture & festivals</option><option>Sports</option><option>Business & learning</option><option>Exhibitions</option><option>Activities & outdoors</option><option>Family & community</option><option>Seasonal celebration</option></select></label>
+<label>Town / county *<input name="event_location" required placeholder="e.g. Eldoret, Uasin Gishu"></label>
+<label>Venue *<input name="event_venue" required placeholder="Venue or area"></label>
+<label>Start date *<input type="date" name="event_start_date" required></label>
+<label>End date<input type="date" name="event_end_date"></label>
+<label>Start time<input type="time" name="event_time"></label>
+<label>Ticket price / entry<input name="event_price" placeholder="Free, KSh 500, or not announced"></label>
+</div>
+<label>Event description *<textarea name="event_description" required rows="4" maxlength="1800" placeholder="What is happening, who is it for, and what should visitors know?"></textarea></label>
+<div class="event-search-grid">
+<label>Organiser / host *<input name="organiser_name" required placeholder="Organisation or person"></label>
+<label>Organiser email *<input type="email" name="organiser_email" required placeholder="Contact email"></label>
+<label>Phone / WhatsApp<input name="organiser_phone" type="tel" placeholder="Optional contact number"></label>
+<label>Ticket / booking link<input name="booking_url" type="url" placeholder="https://..."></label>
+</div>
+<label>Official event or source link *<input name="source_url" type="url" required placeholder="Official announcement, venue or organiser page"></label>
+<label>Submitted by<input name="submitted_by" placeholder="Your name or organisation"></label>
+<label><input type="checkbox" name="editorial_consent" value="yes" required> I confirm these details are accurate to the best of my knowledge and understand Drizle will review them before publication.</label>
+<button class="btn" type="submit">Submit event for review</button>
+<p class="small-print" role="note">Please do not submit private, misleading, unsafe or unverified claims. Drizle may contact the organiser to confirm details. Your event will not appear automatically.</p>
+</form>
+<a class="btn alt" href="destination-guides.html">Explore destination guides</a>
+</section>
 <p class="small-print">Listing dates shown here are editorial leads and may require confirmation. The calendar is currently updated manually; it does not yet automatically collect every event or guarantee real-time ticket availability.</p>
 </main>
 <footer class="page-foot"><div class="inner"><strong>DRIZLE Travels · Kenya, Beautifully Discovered</strong><p><a href="index.html">Home</a><a href="destination-guides.html">Destination Guides</a><a href="journal.html">Journal</a><a href="our-partners.html">Partners</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></p><small>© 2026 DRIZLE Travels. Event information should always be confirmed with organisers.</small></div></footer>
 <script src="menu.js" defer></script>
+<script src="forms.js" defer></script>
 <script>
 (()=>{const cards=[...document.querySelectorAll(".event-card")],search=document.getElementById("event-search"),locationSelect=document.getElementById("event-location"),period=document.getElementById("event-period"),nearMe=document.getElementById("near-me"),buttons=[...document.querySelectorAll("[data-filter]")],count=document.getElementById("event-count"),empty=document.getElementById("events-empty");let category="all";
 const today=new Date();today.setHours(0,0,0,0);const parse=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
