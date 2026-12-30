@@ -431,6 +431,61 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
  }
 
 
+
+ /* Keep the homepage's injected search strip identical to the shared hamburger-page strip.
+    The homepage presentation layer loads late, so explicitly restate the shared component
+    styles here to prevent legacy homepage form rules from changing its appearance. */
+ html body header.site-header.drizle-global-header .drizle-header-search{
+  position:absolute!important;z-index:5!important;top:100%!important;left:0!important;right:0!important;
+  width:100%!important;box-sizing:border-box!important;padding:11px clamp(14px,3.2vw,48px)!important;
+  margin:0!important;background:rgba(244,223,189,.96)!important;
+  border-top:1px solid rgba(7,75,49,.12)!important;box-shadow:0 8px 18px rgba(5,35,23,.12)!important;
+  backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form{
+  display:flex!important;position:relative!important;align-items:center!important;gap:12px!important;
+  width:100%!important;max-width:none!important;min-height:44px!important;height:auto!important;
+  margin:0!important;padding:0 8px 0 16px!important;box-sizing:border-box!important;
+  border:1px solid rgba(7,75,49,.24)!important;border-radius:999px!important;
+  background:#fffaf1!important;box-shadow:0 3px 10px rgba(13,45,30,.07)!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form .drizle-search-icon{
+  display:block!important;flex:0 0 auto!important;color:#176044!important;
+  font:400 27px/1 Arial,sans-serif!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form input{
+  display:block!important;flex:1 1 auto!important;min-width:0!important;width:100%!important;
+  max-width:none!important;height:42px!important;min-height:0!important;margin:0!important;padding:0!important;
+  border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;
+  background:transparent!important;color:#173D2C!important;
+  font:500 13px/1.3 "Montserrat",Arial,sans-serif!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form input::placeholder{
+  color:#65796B!important;opacity:1!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form button{
+  display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;
+  gap:8px!important;min-width:0!important;min-height:36px!important;height:auto!important;
+  margin:0!important;padding:0 17px!important;border:0!important;border-radius:999px!important;
+  background:#0B573B!important;background-color:#0B573B!important;color:#FFF8E9!important;
+  font:600 12px/1 "Montserrat",Arial,sans-serif!important;box-shadow:none!important;cursor:pointer!important;
+ }
+ html body header.site-header.drizle-global-header .drizle-header-search-form button:hover{
+  background:#0E6A48!important;background-color:#0E6A48!important;
+ }
+ @media(max-width:700px){
+  html body header.site-header.drizle-global-header .drizle-header-search{padding:8px 10px!important}
+  html body header.site-header.drizle-global-header .drizle-header-search-form{
+   min-height:42px!important;gap:8px!important;padding-left:12px!important;
+  }
+  html body header.site-header.drizle-global-header .drizle-header-search-form input{
+   height:40px!important;font-size:11px!important;
+  }
+  html body header.site-header.drizle-global-header .drizle-header-search-form button{
+   min-height:34px!important;padding:0 12px!important;font-size:11px!important;
+  }
+ }
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
