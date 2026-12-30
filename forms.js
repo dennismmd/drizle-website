@@ -51,7 +51,7 @@
         success.className = 'form-success';
         success.setAttribute('role', 'status');
         success.setAttribute('aria-live', 'polite');
-        success.innerHTML = form.getAttribute('name') === 'community-review' ? '<p class="eyebrow">Review received</p><h3>Asante sana!</h3><p>Your experience has been received. DRIZLE will check it against the community review standards before deciding whether to publish it. We may contact you if clarification is needed.</p>' : '<p class="eyebrow">Message received</p><h3>Asante sana!</h3><p>Your submission has been received. DRIZLE will review your message and aims to get back to you within 48 hours.</p><p>Thank you for reaching out and being part of the journey.</p>';
+        success.innerHTML = form.getAttribute('name') === 'community-review' ? '<p class="eyebrow">Review received</p><h3>Asante sana!</h3><p>Your experience has been received. DRIZLE will check it against the community review standards before deciding whether to publish it. We may contact you if clarification is needed.</p>' : form.getAttribute('name') === 'event-submission' ? '<p class="eyebrow">Event submitted</p><h3>Thank you for sharing it.</h3><p>Your event details have been received for editorial review. The event will not appear on the public calendar unless Drizle verifies and approves the listing. We may contact the organiser for clarification.</p>' : '<p class="eyebrow">Message received</p><h3>Asante sana!</h3><p>Your submission has been received. DRIZLE will review your message and aims to get back to you within 48 hours.</p><p>Thank you for reaching out and being part of the journey.</p>';
         if (panel) {
           panel.replaceChildren(success);
           panel.open = true;
