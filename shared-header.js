@@ -37,7 +37,7 @@ if(old) old.replaceWith(header); else document.body.prepend(header);
 /* Integrated compact search: lives inside the right-hand header column on every page. */
 const searchStrip=document.createElement('div');
 searchStrip.className='drizle-header-search';
-searchStrip.innerHTML='<form class="drizle-header-search-form" action="/search.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true">⌕</span><input type="search" name="q" aria-label="Search all of Drizle Travels" placeholder="Search Drizle..." autocomplete="off"><button type="submit" aria-label="Search">Search</button></form>';
+searchStrip.innerHTML='<form class="drizle-header-search-form" action="/search.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true"></span><input type="search" name="q" aria-label="Search all of Drizle Travels" placeholder="Search destinations, events & more" autocomplete="off"><button type="submit" aria-label="Search">Search</button></form>';
 header.querySelector('.header-actions').appendChild(searchStrip);
 
 /* One working navigation trigger on every page using the shared header. */
