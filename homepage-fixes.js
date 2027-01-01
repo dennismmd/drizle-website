@@ -506,16 +506,7 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
   .hero-stage .hero-copy{bottom:72px!important}
  }
 
- `;
- function apply(){
-  let style=document.getElementById('drizle-homepage-final-layer');
-  if(!style){style=document.createElement('style');style.id='drizle-homepage-final-layer';document.head.appendChild(style);}
-  style.textContent=css;
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply,{once:true});
- else apply();
-
- /* Final homepage override for the integrated header search. This must remain
+  /* Final homepage override for the integrated header search. This must remain
     after legacy homepage presentation rules so no old full-width strip can win. */
  html body header.site-header.drizle-global-header .header-main{
   display:grid!important;grid-template-columns:minmax(0,1fr) minmax(300px,43%)!important;
@@ -583,5 +574,14 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
   html body header.site-header.drizle-global-header .drizle-header-search-form input{height:26px!important;font-size:10px!important}
   html body header.site-header.drizle-global-header .drizle-header-search-form button{height:24px!important;min-height:24px!important;font-size:10px!important}
  }
+`;
+ function apply(){
+  let style=document.getElementById('drizle-homepage-final-layer');
+  if(!style){style=document.createElement('style');style.id='drizle-homepage-final-layer';document.head.appendChild(style);}
+  style.textContent=css;
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply,{once:true});
+ else apply();
+
 
 })();
