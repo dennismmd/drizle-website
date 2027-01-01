@@ -34,11 +34,11 @@ header.innerHTML='<div class="header-main"><a class="brand" href="/index.html" a
 const old=document.querySelector('body > header');
 if(old) old.replaceWith(header); else document.body.prepend(header);
 
-/* Full-width search strip: positioned below the header without adding to its height. */
+/* Integrated compact search: lives inside the right-hand header column on every page. */
 const searchStrip=document.createElement('div');
 searchStrip.className='drizle-header-search';
-searchStrip.innerHTML='<form class="drizle-header-search-form" action="/search.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true">⌕</span><input type="search" name="q" aria-label="Search all of Drizle Travels" placeholder="Search destinations, events, shop, currency and more..." autocomplete="off"><button type="submit" aria-label="Search">Search <span aria-hidden="true">→</span></button></form>';
-header.appendChild(searchStrip);
+searchStrip.innerHTML='<form class="drizle-header-search-form" action="/search.html" method="get" role="search"><span class="drizle-search-icon" aria-hidden="true">⌕</span><input type="search" name="q" aria-label="Search all of Drizle Travels" placeholder="Search Drizle..." autocomplete="off"><button type="submit" aria-label="Search">Search</button></form>';
+header.querySelector('.header-actions').appendChild(searchStrip);
 
 /* One working navigation trigger on every page using the shared header. */
 const menuToggle=header.querySelector('#menu-toggle');
