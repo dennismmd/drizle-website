@@ -486,6 +486,26 @@ html body{background:var(--drizle-forest)!important;color:var(--drizle-ivory)!im
   }
  }
 
+
+ /* Final responsive homepage hero tuning. Preserve editorial slide content while
+    giving each photograph a predictable, full-bleed frame on desktop and mobile. */
+ .hero-stage{position:relative!important;min-height:clamp(470px,66vh,720px)!important;height:clamp(470px,66vh,720px)!important;overflow:hidden!important}
+ .hero-stage>.hero-slides{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+ .hero-stage .hero-slide{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important}
+ .hero-stage .hero-slide>img{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;object-fit:cover!important;object-position:center 48%!important}
+ @media(max-width:700px){
+  .hero-stage{height:clamp(500px,76svh,650px)!important;min-height:500px!important}
+  .hero-stage .hero-slide>img{object-position:center center!important}
+  .hero-stage .hero-copy{max-width:min(86%,420px)!important;left:18px!important;right:18px!important;bottom:76px!important}
+  .hero-stage .hero-copy h1,.hero-stage .hero-copy h2{font-size:clamp(34px,9vw,48px)!important;line-height:1.02!important}
+  .hero-stage .hero-copy>p:not(.eyebrow){font-size:13px!important;line-height:1.5!important;max-width:32ch!important}
+  .hero-stage .hero-copy .gold-btn{min-height:40px!important;padding:10px 17px!important;font-size:12px!important}
+ }
+ @media(max-width:390px){
+  .hero-stage{height:540px!important;min-height:540px!important}
+  .hero-stage .hero-copy{bottom:72px!important}
+ }
+
  `;
  function apply(){
   let style=document.getElementById('drizle-homepage-final-layer');
