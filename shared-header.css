@@ -424,3 +424,113 @@ body .hero-stage .hero-copy a.gold-btn b{color:inherit!important}
   .drizle-install-copy small{font-size:9px!important}
   .drizle-install-action{padding:7px 10px!important;font-size:10px!important}
 }
+
+
+/* 2027 integrated compact header — shared by every page using shared-header.js. */
+.site-header.drizle-global-header .header-main{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(300px,43%)!important;
+  align-items:center!important;
+  gap:clamp(12px,2.4vw,34px)!important;
+  min-height:104px!important;
+  padding:8px clamp(16px,3.2vw,48px)!important;
+  background:#f4dfbd!important;
+}
+.site-header.drizle-global-header .header-main:before{width:62%!important}
+.site-header.drizle-global-header .header-main:after{
+  right:3%!important;top:-15px!important;width:190px!important;height:132px!important;
+  opacity:.23!important;z-index:0!important;
+}
+.site-header.drizle-global-header .brand{
+  max-width:100%!important;gap:12px!important;z-index:1!important;
+}
+.site-header.drizle-global-header .brand img{
+  width:76px!important;height:82px!important;
+}
+.site-header.drizle-global-header .brand-name{font-size:clamp(25px,2.8vw,36px)!important}
+.site-header.drizle-global-header .header-actions{
+  display:grid!important;grid-template-columns:1fr!important;grid-template-rows:auto auto!important;
+  justify-items:stretch!important;align-content:center!important;gap:5px!important;
+  width:100%!important;max-width:560px!important;margin-left:auto!important;z-index:2!important;
+}
+.site-header.drizle-global-header .header-actions>.discover-link,
+.site-header.drizle-global-header .header-actions>.hamburger{
+  grid-row:1!important;
+}
+.site-header.drizle-global-header .header-actions>.discover-link{justify-self:end!important}
+.site-header.drizle-global-header .header-actions>.hamburger{justify-self:end!important;position:absolute!important;right:0!important;top:0!important}
+.site-header.drizle-global-header .header-actions{
+  position:relative!important;padding-top:0!important;padding-right:52px!important;
+}
+.site-header.drizle-global-header .discover-link{
+  min-height:37px!important;padding:0 18px!important;font-size:17px!important;
+  background:#f28b16!important;color:#fff8ed!important;
+}
+.site-header.drizle-global-header .hamburger{height:37px!important;width:42px!important}
+.site-header.drizle-global-header .hamburger i{width:28px!important;height:2.5px!important}
+.site-header.drizle-global-header .drizle-header-search{
+  position:relative!important;inset:auto!important;z-index:3!important;
+  width:100%!important;margin:0!important;padding:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form{
+  display:flex!important;align-items:center!important;gap:8px!important;
+  width:100%!important;min-height:31px!important;height:31px!important;
+  margin:0!important;padding:0 2px!important;box-sizing:border-box!important;
+  border:0!important;border-bottom:1px solid rgba(12,76,52,.42)!important;
+  border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form .drizle-search-icon{
+  flex:0 0 auto!important;color:#d97716!important;font:400 21px/1 Arial,sans-serif!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form input{
+  flex:1 1 auto!important;min-width:0!important;width:100%!important;height:29px!important;
+  margin:0!important;padding:0!important;border:0!important;outline:0!important;
+  background:transparent!important;color:#173d2c!important;box-shadow:none!important;
+  font:500 12px/1.2 "Montserrat",Arial,sans-serif!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form input::placeholder{
+  color:#486456!important;opacity:1!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form button{
+  flex:0 0 auto!important;min-height:26px!important;height:26px!important;
+  margin:0!important;padding:0 3px!important;border:0!important;border-radius:0!important;
+  background:transparent!important;color:#d97716!important;box-shadow:none!important;
+  font:700 11px/1 "Montserrat",Arial,sans-serif!important;cursor:pointer!important;
+}
+.site-header.drizle-global-header .drizle-header-search-form button:hover{
+  background:transparent!important;color:#a94e0b!important;text-decoration:underline!important;
+}
+@media(max-width:700px){
+ .site-header.drizle-global-header .header-main{
+  grid-template-columns:minmax(0,1fr) minmax(0,47%)!important;
+  min-height:96px!important;padding:7px 10px!important;gap:7px!important;
+ }
+ .site-header.drizle-global-header .header-main:before{
+  width:61%!important;clip-path:polygon(0 0,40% 0,45% 12%,51% 30%,58% 54%,65% 78%,71% 100%,0 100%)!important;
+ }
+ .site-header.drizle-global-header .header-main:after{
+  right:1%!important;top:-4px!important;width:105px!important;height:98px!important;opacity:.25!important;
+ }
+ .site-header.drizle-global-header .brand{gap:6px!important;max-width:100%!important}
+ .site-header.drizle-global-header .brand img{width:48px!important;height:58px!important}
+ .site-header.drizle-global-header .brand-name{font-size:clamp(16px,4.5vw,21px)!important;gap:3px!important}
+ .site-header.drizle-global-header .brand-motto{font-size:5.5px!important;letter-spacing:.07em!important;white-space:normal!important}
+ .site-header.drizle-global-header .header-actions{padding-right:34px!important;gap:3px!important}
+ .site-header.drizle-global-header .discover-link{min-height:30px!important;padding:0 10px!important;font-size:14px!important;gap:4px!important}
+ .site-header.drizle-global-header .discover-arrow{font-size:14px!important}
+ .site-header.drizle-global-header .hamburger{width:29px!important;height:30px!important;right:0!important}
+ .site-header.drizle-global-header .hamburger i{width:21px!important;height:2px!important}
+ .site-header.drizle-global-header .drizle-header-search-form{min-height:27px!important;height:27px!important;gap:4px!important}
+ .site-header.drizle-global-header .drizle-header-search-form .drizle-search-icon{font-size:17px!important}
+ .site-header.drizle-global-header .drizle-header-search-form input{height:25px!important;font-size:10px!important}
+ .site-header.drizle-global-header .drizle-header-search-form input::placeholder{font-size:10px!important}
+ .site-header.drizle-global-header .drizle-header-search-form button{min-height:24px!important;height:24px!important;font-size:9px!important}
+}
+@media(max-width:370px){
+ .site-header.drizle-global-header .brand img{width:42px!important;height:52px!important}
+ .site-header.drizle-global-header .brand-name{font-size:15px!important}
+ .site-header.drizle-global-header .brand-motto{font-size:5px!important}
+ .site-header.drizle-global-header .header-main{grid-template-columns:minmax(0,1fr) minmax(0,49%)!important}
+}
